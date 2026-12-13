@@ -1,0 +1,54 @@
+{
+ "case_id": "case_415",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_166@scope_185",
+  "ad_67@scope_185"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_415",
+  "ad_166",
+  "ad_67",
+  "case_415",
+  "delivery_611",
+  "delivery_612",
+  "outcome-report_1278",
+  "outcome-report_1280",
+  "scope_185",
+  "scope_186",
+  "secondary-report_703",
+  "secondary-report_704"
+ ],
+ "final_row": {
+  "case_id": "case_415",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_166\",\"scope\":{\"scope_id\":\"scope_185\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_185\"},\"spend_usd\":584.94,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.96,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":7.29,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_166\",\"scope\":{\"scope_id\":\"scope_185\"},\"spend_usd\":584.94,\"qualifying_outcomes\":138,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.24,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.6,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_415\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Check participating retailers for the featured multipack before the holidays.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_67; delivery_611): $584.94 spend, 84 qualifying outcomes ($6.96 each); 42 of 576 = 7.29% (meets the <= 8% limit). arm_02 (ad_166; delivery_612): $584.94 spend, 138 qualifying outcomes ($4.24 each); 42 of 636 = 6.6% (meets the <= 8% limit). Only one thing differs (copy: added “Check participating retailers for the featured multipack before the holidays.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-GB.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_415\",\"detail\":\"cost per outcome on fulfilled featured multipack order; budget $145; cutoff Dec 19; stock related cancellation rate <= 8%\"},{\"source_id\":\"scope_185\",\"detail\":\"Eligible placement in Greater London (Shoppers adding drinks to a festive grocery order, instagram_feed); spend cap $145.\"},{\"source_id\":\"outcome-report_1278\",\"detail\":\"Greater London ad_67 (delivery_611): 84 qualifying outcomes, reported Dec 4.\"},{\"source_id\":\"secondary-report_703\",\"detail\":\"Greater London ad_67 (delivery_611): stock related cancellation rate 42 of 576 over 3 days.\"},{\"source_id\":\"outcome-report_1280\",\"detail\":\"Greater London ad_166 (delivery_612): 138 qualifying outcomes, reported Dec 4.\"},{\"source_id\":\"secondary-report_704\",\"detail\":\"Greater London ad_166 (delivery_612): stock related cancellation rate 42 of 636 over 3 days.\"},{\"source_id\":\"delivery_612\",\"detail\":\"ad_166 ran in Greater London on Nov 29 and spent $584.94.\"},{\"source_id\":\"ab-test_415\",\"detail\":\"Completed A/B comparison: copy: added “Check participating retailers for the featured multipack before the holidays.”\"}]",
+  "rationale": "Fund $145 to ad_166 in Greater London. ad_166 has the best cost per outcome ($4.24) with stock related cancellation rate 6.6% against the <= 8% limit."
+ }
+}

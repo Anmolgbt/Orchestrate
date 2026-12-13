@@ -1,0 +1,55 @@
+{
+ "case_id": "case_517",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_33@scope_1328",
+  "ad_34@scope_1328"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_517",
+  "delivery_2301",
+  "delivery_2302",
+  "delivery_2304",
+  "outcome-report_4833",
+  "outcome-report_4835",
+  "outcome-report_4839",
+  "outcome-report_4840",
+  "scope_1327",
+  "scope_1328",
+  "scope_1329",
+  "secondary-report_2320",
+  "secondary-report_2321"
+ ],
+ "final_row": {
+  "case_id": "case_517",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1328\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1328\"},\"spend_usd\":658.62,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.66,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1328\"},\"spend_usd\":658.62,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.57,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.82,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_517\",\"detail\":\"cost per outcome on retained eligible stack case order; budget $150; cutoff May 17; eligible case return rate <= 10%\"},{\"source_id\":\"scope_1328\",\"detail\":\"Eligible placement in Mumbai (Compatible iPhone owners checking delivery by PIN code, facebook_feed); spend cap $150.\"},{\"source_id\":\"outcome-report_4833\",\"detail\":\"Mumbai ad_33 (delivery_2301): 180 qualifying outcomes, reported May 13.\"},{\"source_id\":\"secondary-report_2320\",\"detail\":\"Mumbai ad_33 (delivery_2301): eligible case return rate 18 of 297 over 7 days.\"},{\"source_id\":\"outcome-report_4835\",\"detail\":\"Mumbai ad_34 (delivery_2302): 144 qualifying outcomes, reported May 13.\"},{\"source_id\":\"secondary-report_2321\",\"detail\":\"Mumbai ad_34 (delivery_2302): eligible case return rate 27 of 396 over 7 days.\"},{\"source_id\":\"delivery_2301\",\"detail\":\"ad_33 ran in Mumbai on May 6 and spent $658.62.\"},{\"source_id\":\"delivery_2304\",\"detail\":\"Named in the request: ad_33 in scope_1327 (eligible=0) on Apr 15, $622.08 spent; not a usable benchmark: scope scope_1327 is not eligible for this booking; it does not report the qualifying event (landing_engaged_session, landing_page_session); \"}]",
+  "rationale": "Fund $150 to ad_33 in Mumbai. ad_33 has the best cost per outcome ($3.66) with eligible case return rate 6.06% against the <= 10% limit."
+ }
+}

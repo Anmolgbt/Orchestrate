@@ -1,0 +1,52 @@
+{
+ "case_id": "case_238",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": 9,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: minimum confirmed outcomes"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_97@scope_444",
+  "ad_98@scope_444"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_95",
+  "case_238",
+  "delivery_989",
+  "delivery_990",
+  "outcome-report_2033",
+  "outcome-report_2034",
+  "outcome-report_2035",
+  "scope_444",
+  "secondary-report_1058",
+  "secondary-report_1059"
+ ],
+ "final_row": {
+  "case_id": "case_238",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_444\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_444\"},\"spend_usd\":120.13,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.01,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_444\"},\"spend_usd\":120.13,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.92,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.95,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_238\",\"detail\":\"cost per outcome on fulfilled first app order from new install; budget $130; cutoff Oct 14; seven day uninstall rate <= 10%\"},{\"source_id\":\"scope_444\",\"detail\":\"Eligible placement in Colorado (Early-access subscribers with no PUMA app purchase, google_display); spend cap $130.\"},{\"source_id\":\"outcome-report_2035\",\"detail\":\"Colorado ad_97 (delivery_989): 20 qualifying outcomes, reported Oct 13.\"},{\"source_id\":\"secondary-report_1058\",\"detail\":\"Colorado ad_97 (delivery_989): seven day uninstall rate 5 of 69 over 7 days.\"},{\"source_id\":\"outcome-report_2033\",\"detail\":\"Colorado ad_98 (delivery_990): 11 qualifying outcomes, reported Oct 7.\"},{\"source_id\":\"secondary-report_1059\",\"detail\":\"Colorado ad_98 (delivery_990): seven day uninstall rate 7 of 88 over 7 days.\"},{\"source_id\":\"delivery_989\",\"detail\":\"ad_97 ran in Colorado on Oct 3 and spent $120.13.\"}]",
+  "rationale": "Fund $130 to ad_97 in Colorado. ad_97 has the best cost per outcome ($6.01) with seven day uninstall rate 7.25% against the <= 10% limit. 2 more bad event(s) in ad_97's cohort of 69 would break the limit."
+ }
+}

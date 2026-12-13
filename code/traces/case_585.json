@@ -1,0 +1,57 @@
+{
+ "case_id": "case_585",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_118@scope_1035",
+  "ad_117@scope_1035",
+  "ad_118@scope_1036"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_458",
+  "ad-limit_459",
+  "case_585",
+  "delivery_1885",
+  "delivery_1886",
+  "delivery_1887",
+  "outcome-report_3964",
+  "outcome-report_3966",
+  "outcome-report_3968",
+  "scope_1035",
+  "scope_1036",
+  "secondary-report_1954",
+  "secondary-report_1955",
+  "secondary-report_1956"
+ ],
+ "final_row": {
+  "case_id": "case_585",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1035\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1036\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "40",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1035\"},\"spend_usd\":838.11,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.37,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.59,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1035\"},\"spend_usd\":838.11,\"qualifying_outcomes\":234,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.58,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1036\"},\"spend_usd\":890.5,\"qualifying_outcomes\":117,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.61,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.28,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_585\",\"detail\":\"cost per outcome on retained eligible soundgear clips order; budget $150; cutoff Jul 15; eligible soundgear clips return rate <= 10%\"},{\"source_id\":\"scope_1035\",\"detail\":\"Eligible placement in California (JBL shoppers who opened the clips fit guide, instagram_stories); spend cap $75.\"},{\"source_id\":\"scope_1036\",\"detail\":\"Eligible placement in Florida (JBL shoppers who opened the clips fit guide, instagram_stories); spend cap $35.\"},{\"source_id\":\"outcome-report_3966\",\"detail\":\"California ad_117 (delivery_1886): 156 qualifying outcomes, reported Jul 5.\"},{\"source_id\":\"secondary-report_1955\",\"detail\":\"California ad_117 (delivery_1886): eligible soundgear clips return rate 55 of 725 over 7 days.\"},{\"source_id\":\"outcome-report_3964\",\"detail\":\"California ad_118 (delivery_1885): 234 qualifying outcomes, reported Jul 5.\"},{\"source_id\":\"secondary-report_1954\",\"detail\":\"California ad_118 (delivery_1885): eligible soundgear clips return rate 22 of 330 over 7 days.\"},{\"source_id\":\"outcome-report_3968\",\"detail\":\"Florida ad_118 (delivery_1887): 117 qualifying outcomes, reported Jul 5.\"},{\"source_id\":\"secondary-report_1956\",\"detail\":\"Florida ad_118 (delivery_1887): eligible soundgear clips return rate 55 of 755 over 7 days.\"},{\"source_id\":\"ad-limit_458\",\"detail\":\"Limit in force for ad_118 in California: cap $75.\"},{\"source_id\":\"delivery_1885\",\"detail\":\"ad_118 ran in California on Jun 28 and spent $838.11.\"},{\"source_id\":\"delivery_1887\",\"detail\":\"ad_118 ran in Florida on Jun 28 and spent $890.50.\"}]",
+  "rationale": "Fund $75 to ad_118 in California and $35 to ad_118 in Florida. $40 stays unallocated. ad_118 has the best cost per outcome ($3.58) with eligible soundgear clips return rate 6.67% against the <= 10% limit."
+ }
+}

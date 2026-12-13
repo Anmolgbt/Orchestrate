@@ -1,0 +1,57 @@
+{
+ "case_id": "case_441",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_47@scope_921",
+  "ad_46@scope_921",
+  "ad_47@scope_922"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_344",
+  "ad-limit_345",
+  "case_441",
+  "delivery_1722",
+  "delivery_1723",
+  "delivery_1724",
+  "outcome-report_3619",
+  "outcome-report_3621",
+  "outcome-report_3623",
+  "scope_921",
+  "scope_922",
+  "secondary-report_1791",
+  "secondary-report_1792",
+  "secondary-report_1793"
+ ],
+ "final_row": {
+  "case_id": "case_441",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_921\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_922\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "25",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_921\"},\"spend_usd\":206.07,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.28,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_921\"},\"spend_usd\":206.07,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.62,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.84,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_922\"},\"spend_usd\":218.94,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.3,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":4.84,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_441\",\"detail\":\"cost per outcome on unique confirmed ai factory guide download; budget $120; cutoff Aug 20; failed guide delivery rate <= 8%\"},{\"source_id\":\"scope_921\",\"detail\":\"Eligible placement in Northeast (Infrastructure teams pricing their first DGX deployment, linkedin_feed); spend cap $60.\"},{\"source_id\":\"scope_922\",\"detail\":\"Eligible placement in West Coast (Infrastructure teams pricing their first DGX deployment, linkedin_feed); spend cap $35.\"},{\"source_id\":\"outcome-report_3619\",\"detail\":\"Northeast ad_46 (delivery_1722): 39 qualifying outcomes, reported Aug 7.\"},{\"source_id\":\"secondary-report_1791\",\"detail\":\"Northeast ad_46 (delivery_1722): failed guide delivery rate 6 of 99 over 3 days.\"},{\"source_id\":\"outcome-report_3621\",\"detail\":\"Northeast ad_47 (delivery_1723): 57 qualifying outcomes, reported Aug 7.\"},{\"source_id\":\"secondary-report_1792\",\"detail\":\"Northeast ad_47 (delivery_1723): failed guide delivery rate 8 of 137 over 3 days.\"},{\"source_id\":\"outcome-report_3623\",\"detail\":\"West Coast ad_47 (delivery_1724): 30 qualifying outcomes, reported Aug 7.\"},{\"source_id\":\"secondary-report_1793\",\"detail\":\"West Coast ad_47 (delivery_1724): failed guide delivery rate 6 of 124 over 3 days.\"},{\"source_id\":\"ad-limit_345\",\"detail\":\"Limit in force for ad_47 in Northeast: cap $60.\"},{\"source_id\":\"delivery_1723\",\"detail\":\"ad_47 ran in Northeast on Aug 4 and spent $206.07.\"},{\"source_id\":\"delivery_1724\",\"detail\":\"ad_47 ran in West Coast on Aug 4 and spent $218.94.\"}]",
+  "rationale": "Fund $60 to ad_47 in Northeast and $35 to ad_47 in West Coast. $25 stays unallocated. ad_47 has the best cost per outcome ($3.62) with failed guide delivery rate 5.84% against the <= 8% limit."
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "case_id": "case_257",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [
+   {
+    "requirement": "the shipped creative uses Battle Royale first-session explainer"
+   }
+  ],
+  "verify_creatives": false,
+  "notes": "rules: question-level creative requirement"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_63@scope_1192",
+  "ad_64@scope_1192"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad_63",
+  "case_257",
+  "delivery_2116",
+  "delivery_2117",
+  "outcome-report_4445",
+  "outcome-report_4447",
+  "scope_1192",
+  "scope_1193",
+  "secondary-report_2164",
+  "secondary-report_2165"
+ ],
+ "final_row": {
+  "case_id": "case_257",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1192\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1192\"},\"spend_usd\":604.38,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.75,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":1.67,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1192\"},\"spend_usd\":604.38,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.75,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.27,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_63\",\"element\":\"approved creative (keep)\",\"proposed_change\":\"Keep the delivered image and the “Install Now” button unchanged.\",\"reference\":\"“Want to see how Battle Royale works?”\",\"source_id\":\"ad_63\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_257\",\"detail\":\"cost per outcome on eligible attributed first app open; budget $140; cutoff Sep 17; install eligibility rejection rate <= 5%\"},{\"source_id\":\"scope_1192\",\"detail\":\"Eligible placement in designated area A (Eligible first-time app users following football, facebook_feed); spend cap $140.\"},{\"source_id\":\"outcome-report_4445\",\"detail\":\"designated area A ad_63 (delivery_2116): 78 qualifying outcomes, reported Aug 14.\"},{\"source_id\":\"secondary-report_2164\",\"detail\":\"designated area A ad_63 (delivery_2116): install eligibility rejection rate 6 of 360 over 3 days.\"},{\"source_id\":\"outcome-report_4447\",\"detail\":\"designated area A ad_64 (delivery_2117): 78 qualifying outcomes, reported Aug 14.\"},{\"source_id\":\"secondary-report_2165\",\"detail\":\"designated area A ad_64 (delivery_2117): install eligibility rejection rate 6 of 264 over 3 days.\"},{\"source_id\":\"delivery_2116\",\"detail\":\"ad_63 ran in designated area A on Aug 11 and spent $604.38.\"},{\"source_id\":\"ad_63\",\"detail\":\"Keep the delivered image and the “Install Now” button unchanged.\"}]",
+  "rationale": "Fund $140 to ad_63 in designated area A. ad_63 has the best cost per outcome ($7.75) with install eligibility rejection rate 1.67% against the <= 5% limit."
+ }
+}

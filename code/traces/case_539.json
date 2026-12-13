@@ -1,0 +1,54 @@
+{
+ "case_id": "case_539",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_143@scope_127",
+  "ad_01@scope_127"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_539",
+  "ad_01",
+  "ad_143",
+  "case_539",
+  "delivery_523",
+  "delivery_524",
+  "outcome-report_1102",
+  "outcome-report_1104",
+  "scope_127",
+  "scope_128",
+  "secondary-report_612",
+  "secondary-report_613"
+ ],
+ "final_row": {
+  "case_id": "case_539",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_143\",\"scope\":{\"scope_id\":\"scope_127\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_127\"},\"spend_usd\":668.01,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.95,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":10.71,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_143\",\"scope\":{\"scope_id\":\"scope_127\"},\"spend_usd\":668.01,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.67,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":11.02,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_539\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Check your dresser model before requesting the free anchoring kit.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_01; delivery_523): $668.01 spend, 84 qualifying outcomes ($7.95 each); 63 of 588 = 10.71% (meets the <= 12% limit). arm_02 (ad_143; delivery_524): $668.01 spend, 182 qualifying outcomes ($3.67 each); 78 of 708 = 11.02% (meets the <= 12% limit). Only one thing differs (copy: added “Check your dresser model before requesting the free anchoring kit.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_539\",\"detail\":\"cost per outcome on confirmed eligible kit request; budget $120; cutoff Jan 30; kit eligibility rejection rate <= 12%\"},{\"source_id\":\"scope_127\",\"detail\":\"Eligible placement in New York City (Dresser owners looking up anchoring instructions, instagram_feed); spend cap $120.\"},{\"source_id\":\"outcome-report_1102\",\"detail\":\"New York City ad_01 (delivery_523): 84 qualifying outcomes, reported Dec 9.\"},{\"source_id\":\"secondary-report_612\",\"detail\":\"New York City ad_01 (delivery_523): kit eligibility rejection rate 63 of 588 over 3 days.\"},{\"source_id\":\"outcome-report_1104\",\"detail\":\"New York City ad_143 (delivery_524): 182 qualifying outcomes, reported Dec 9.\"},{\"source_id\":\"secondary-report_613\",\"detail\":\"New York City ad_143 (delivery_524): kit eligibility rejection rate 78 of 708 over 3 days.\"},{\"source_id\":\"delivery_524\",\"detail\":\"ad_143 ran in New York City on Dec 6 and spent $668.01.\"},{\"source_id\":\"ab-test_539\",\"detail\":\"Completed A/B comparison: copy: added “Check your dresser model before requesting the free anchoring kit.”\"}]",
+  "rationale": "Fund $120 to ad_143 in New York City. ad_143 has the best cost per outcome ($3.67) with kit eligibility rejection rate 11.02% against the <= 12% limit."
+ }
+}

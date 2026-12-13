@@ -1,0 +1,56 @@
+{
+ "case_id": "case_599",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [
+   {
+    "requirement": "the shipped creative uses calendar-first text proof with no checklist"
+   }
+  ],
+  "verify_creatives": false,
+  "notes": "rules: question-level creative requirement"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_58@scope_1358",
+  "ad_61@scope_1358"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad_58",
+  "case_599",
+  "delivery_2342",
+  "delivery_2343",
+  "outcome-report_4918",
+  "outcome-report_4920",
+  "scope_1358",
+  "scope_1359",
+  "secondary-report_2356",
+  "secondary-report_2357"
+ ],
+ "final_row": {
+  "case_id": "case_599",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1358\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1358\"},\"spend_usd\":581.98,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.54,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":9.68,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1358\"},\"spend_usd\":581.98,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.54,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":8.2,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"approved creative (keep)\",\"proposed_change\":\"Keep the delivered text-only copy and the “Schedule a test post” button unchanged.\",\"reference\":\"“Schedule a test post”\",\"source_id\":\"ad_58\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_599\",\"detail\":\"cost per outcome on first confirmed two channel cross post; budget $135; cutoff Apr 9; two channel publication failure rate <= 12%\"},{\"source_id\":\"scope_1358\",\"detail\":\"Eligible placement in US Eastern (Teams checking the preview before publishing to both channels, workspace_prompt); spend cap $135.\"},{\"source_id\":\"outcome-report_4918\",\"detail\":\"US Eastern ad_58 (delivery_2342): 105 qualifying outcomes, reported Feb 22.\"},{\"source_id\":\"secondary-report_2356\",\"detail\":\"US Eastern ad_58 (delivery_2342): two channel publication failure rate 42 of 434 over 3 days.\"},{\"source_id\":\"outcome-report_4920\",\"detail\":\"US Eastern ad_61 (delivery_2343): 105 qualifying outcomes, reported Feb 22.\"},{\"source_id\":\"secondary-report_2357\",\"detail\":\"US Eastern ad_61 (delivery_2343): two channel publication failure rate 35 of 427 over 3 days.\"},{\"source_id\":\"delivery_2342\",\"detail\":\"ad_58 ran in US Eastern on Feb 19 and spent $581.98.\"},{\"source_id\":\"ad_58\",\"detail\":\"Keep the delivered text-only copy and the “Schedule a test post” button unchanged.\"}]",
+  "rationale": "Fund $135 to ad_58 in US Eastern. ad_58 has the best cost per outcome ($5.54) with two channel publication failure rate 9.68% against the <= 12% limit."
+ }
+}

@@ -1,0 +1,12 @@
+# Generated / private — keep out of version control (AGENTS.md, SUBMISSION.md)
+log.txt
+/output.csv
+*.zip
+agent-trace/
+submission-stage/
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+code/cache/
+code/evaluation/runs/

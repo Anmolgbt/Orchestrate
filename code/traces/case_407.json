@@ -1,0 +1,56 @@
+{
+ "case_id": "case_407",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [
+   {
+    "requirement": "the shipped creative uses Country Home play-focused creative"
+   }
+  ],
+  "verify_creatives": false,
+  "notes": "rules: question-level creative requirement"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_50@scope_1279",
+  "ad_51@scope_1279"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad_50",
+  "case_407",
+  "delivery_2235",
+  "delivery_2236",
+  "outcome-report_4697",
+  "outcome-report_4699",
+  "scope_1279",
+  "scope_1280",
+  "secondary-report_2263",
+  "secondary-report_2264"
+ ],
+ "final_row": {
+  "case_id": "case_407",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1279\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1279\"},\"spend_usd\":686.49,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":1315.51,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.77,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1279\"},\"spend_usd\":686.49,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":1315.51,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.92,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_50\",\"element\":\"approved creative (keep)\",\"proposed_change\":\"Keep the delivered video and the “Shop now” button unchanged.\",\"reference\":\"“Shopping for a Calico Critters fan?”\",\"source_id\":\"ad_50\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_407\",\"detail\":\"net value on retained eligible playset order; budget $125; cutoff Dec 18; late gift delivery rate <= 8%\"},{\"source_id\":\"scope_1279\",\"detail\":\"Eligible placement in Northeast (Adults comparing Cozy Cottage and Country Home as gifts, instagram_feed); spend cap $125.\"},{\"source_id\":\"outcome-report_4697\",\"detail\":\"Northeast ad_50 (delivery_2235): 77 qualifying outcomes, reported Dec 12.\"},{\"source_id\":\"secondary-report_2263\",\"detail\":\"Northeast ad_50 (delivery_2235): late gift delivery rate 21 of 364 over 3 days.\"},{\"source_id\":\"outcome-report_4699\",\"detail\":\"Northeast ad_51 (delivery_2236): 77 qualifying outcomes, reported Dec 12.\"},{\"source_id\":\"secondary-report_2264\",\"detail\":\"Northeast ad_51 (delivery_2236): late gift delivery rate 21 of 427 over 3 days.\"},{\"source_id\":\"delivery_2235\",\"detail\":\"ad_50 ran in Northeast on Dec 5 and spent $686.49.\"},{\"source_id\":\"ad_50\",\"detail\":\"Keep the delivered video and the “Shop now” button unchanged.\"}]",
+  "rationale": "Fund $125 to ad_50 in Northeast. ad_50 has the best net value ($1,315.51) with late gift delivery rate 5.77% against the <= 8% limit."
+ }
+}

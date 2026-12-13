@@ -1,0 +1,52 @@
+{
+ "case_id": "case_408",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_113@scope_536": "secondary 11.0% fails <= 10.0%"
+ },
+ "ranked": [
+  "ad_114@scope_536"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_408",
+  "delivery_1130",
+  "delivery_1131",
+  "outcome-report_2356",
+  "outcome-report_2358",
+  "scope_536",
+  "scope_537",
+  "secondary-report_1199",
+  "secondary-report_1200"
+ ],
+ "final_row": {
+  "case_id": "case_408",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_536\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_536\"},\"spend_usd\":518.4,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.55,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":11.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_536\"},\"spend_usd\":518.4,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_408\",\"detail\":\"cost per outcome on verified first published working project; budget $145; cutoff Feb 8; post publish verification failure rate <= 10%\"},{\"source_id\":\"scope_536\",\"detail\":\"Eligible placement in Northeast (New Lovable users with a draft they have yet to publish, linkedin_feed); no scope cap.\"},{\"source_id\":\"outcome-report_2356\",\"detail\":\"Northeast ad_113 (delivery_1130): 114 qualifying outcomes, reported Sep 26.\"},{\"source_id\":\"secondary-report_1199\",\"detail\":\"Northeast ad_113 (delivery_1130): post publish verification failure rate 66 of 600 over 3 days.\"},{\"source_id\":\"outcome-report_2358\",\"detail\":\"Northeast ad_114 (delivery_1131): 84 qualifying outcomes, reported Sep 26.\"},{\"source_id\":\"secondary-report_1200\",\"detail\":\"Northeast ad_114 (delivery_1131): post publish verification failure rate 40 of 500 over 3 days.\"},{\"source_id\":\"delivery_1131\",\"detail\":\"ad_114 ran in Northeast on Sep 22 and spent $518.40.\"}]",
+  "rationale": "Fund $145 to ad_114 in Northeast. ad_114 has the best cost per outcome ($6.17) with post publish verification failure rate 8% against the <= 10% limit. Not funded: ad_113 in Northeast (secondary 11.0% fails <= 10.0%)."
+ }
+}

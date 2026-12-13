@@ -1,0 +1,54 @@
+{
+ "case_id": "case_142",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_127@scope_1136",
+  "ad_128@scope_1136"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_142",
+  "delivery_2036",
+  "delivery_2037",
+  "delivery_2039",
+  "outcome-report_4279",
+  "outcome-report_4281",
+  "outcome-report_4285",
+  "scope_1135",
+  "scope_1136",
+  "scope_1137",
+  "secondary-report_2095",
+  "secondary-report_2096"
+ ],
+ "final_row": {
+  "case_id": "case_142",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"spend_usd\":1563.3,\"qualifying_outcomes\":330,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.74,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":8.11,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1136\"},\"spend_usd\":1563.3,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.79,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.81,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_142\",\"detail\":\"cost per outcome on retained order with featured creme bar; budget $160; cutoff May 9; featured bar substitution rate <= 10%\"},{\"source_id\":\"scope_1136\",\"detail\":\"Eligible placement in Northeast (Chocolate shoppers comparing Salted Caramel and Affogato, facebook_feed); spend cap $160.\"},{\"source_id\":\"outcome-report_4279\",\"detail\":\"Northeast ad_127 (delivery_2036): 330 qualifying outcomes, reported May 3.\"},{\"source_id\":\"secondary-report_2095\",\"detail\":\"Northeast ad_127 (delivery_2036): featured bar substitution rate 45 of 555 over 3 days.\"},{\"source_id\":\"outcome-report_4281\",\"detail\":\"Northeast ad_128 (delivery_2037): 270 qualifying outcomes, reported May 3.\"},{\"source_id\":\"secondary-report_2096\",\"detail\":\"Northeast ad_128 (delivery_2037): featured bar substitution rate 75 of 960 over 3 days.\"},{\"source_id\":\"delivery_2036\",\"detail\":\"ad_127 ran in Northeast on Apr 28 and spent $1,563.30.\"},{\"source_id\":\"delivery_2039\",\"detail\":\"Named in the request: ad_127 in scope_1135 (eligible=0) on Apr 7, $1,476.60 spent; not a usable benchmark: scope scope_1135 is not eligible for this booking; it does not report the qualifying event (outbound_click); measurement definition: Paid ou\"}]",
+  "rationale": "Fund $160 to ad_127 in Northeast. ad_127 has the best cost per outcome ($4.74) with featured bar substitution rate 8.11% against the <= 10% limit."
+ }
+}

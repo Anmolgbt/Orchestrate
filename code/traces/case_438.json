@@ -1,0 +1,54 @@
+{
+ "case_id": "case_438",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_163@scope_179",
+  "ad_58@scope_179"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_438",
+  "ad_163",
+  "ad_58",
+  "case_438",
+  "delivery_602",
+  "delivery_603",
+  "outcome-report_1260",
+  "outcome-report_1262",
+  "scope_179",
+  "scope_180",
+  "secondary-report_694",
+  "secondary-report_695"
+ ],
+ "final_row": {
+  "case_id": "case_438",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_163\",\"scope\":{\"scope_id\":\"scope_179\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_179\"},\"spend_usd\":597.9,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.3,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":11.24,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_163\",\"scope\":{\"scope_id\":\"scope_179\"},\"spend_usd\":597.9,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.83,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":10.81,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_438\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Open the preview and check both publishing destinations.”\",\"CTA “Schedule a test post” → “Learn More”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"arm_01 (ad_58; delivery_602): $597.90 spend, 72 qualifying outcomes ($8.30 each); 60 of 534 = 11.24% (meets the <= 12% limit). arm_02 (ad_163; delivery_603): $597.90 spend, 156 qualifying outcomes ($3.83 each); 72 of 666 = 10.81% (meets the <= 12% limit). The arms differ in copy: added “Open the preview and check both publishing destinations.”; CTA “Schedule a test post” → “Learn More”. More than one element changed, so the result compares the whole ads and no single element can be credited. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_438\",\"detail\":\"cost per outcome on first confirmed two channel cross post; budget $135; cutoff Apr 10; two channel publication failure rate <= 12%\"},{\"source_id\":\"scope_179\",\"detail\":\"Eligible placement in US Eastern (Small marketing teams writing their first cross-post, workspace_home_prompt); spend cap $135.\"},{\"source_id\":\"outcome-report_1260\",\"detail\":\"US Eastern ad_58 (delivery_602): 72 qualifying outcomes, reported Oct 2.\"},{\"source_id\":\"secondary-report_694\",\"detail\":\"US Eastern ad_58 (delivery_602): two channel publication failure rate 60 of 534 over 3 days.\"},{\"source_id\":\"outcome-report_1262\",\"detail\":\"US Eastern ad_163 (delivery_603): 156 qualifying outcomes, reported Oct 2.\"},{\"source_id\":\"secondary-report_695\",\"detail\":\"US Eastern ad_163 (delivery_603): two channel publication failure rate 72 of 666 over 3 days.\"},{\"source_id\":\"delivery_603\",\"detail\":\"ad_163 ran in US Eastern on Sep 29 and spent $597.90.\"},{\"source_id\":\"ab-test_438\",\"detail\":\"Completed A/B comparison: copy: added “Open the preview and check both publishing destinations.”; CTA “Schedule a test post” → “Learn More”\"}]",
+  "rationale": "Fund $135 to ad_163 in US Eastern. ad_163 has the best cost per outcome ($3.83) with two channel publication failure rate 10.81% against the <= 12% limit."
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "case_id": "case_207",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [
+   {
+    "ads": [
+     "ad_131",
+     "ad_132"
+    ],
+    "cap_usd": 105.0
+   }
+  ],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: shared cap in force at the cutoff"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_131@scope_1394",
+  "ad_132@scope_1395"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_513",
+  "ad-limit_514",
+  "ad-limit_515",
+  "case_207",
+  "delivery_2393",
+  "delivery_2394",
+  "outcome-report_5022",
+  "outcome-report_5024",
+  "scope_1394",
+  "scope_1395",
+  "secondary-report_2404",
+  "secondary-report_2405"
+ ],
+ "final_row": {
+  "case_id": "case_207",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1394\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1395\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "15",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1394\"},\"spend_usd\":733.8,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.82,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1395\"},\"spend_usd\":733.8,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":6.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_131\",\"ad_131 with the proposed edit\"],\"varied\":[\"should the draft-to-publish step appear before the high-level benefit\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and first sandbox publish failure rate stays at or below 10% once both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_207\",\"detail\":\"cost per outcome on verified first sandbox campaign published; budget $120; cutoff Aug 25; first sandbox publish failure rate <= 10%\"},{\"source_id\":\"scope_1394\",\"detail\":\"Eligible placement in Texas (New advertiser teams who opened the setup checklist, linkedin_feed); spend cap $105.\"},{\"source_id\":\"scope_1395\",\"detail\":\"Eligible placement in New York (New advertiser teams who opened the setup checklist, linkedin_feed); spend cap $85.\"},{\"source_id\":\"outcome-report_5022\",\"detail\":\"Texas ad_131 (delivery_2393): 126 qualifying outcomes, reported Jan 26.\"},{\"source_id\":\"secondary-report_2404\",\"detail\":\"Texas ad_131 (delivery_2393): first sandbox publish failure rate 30 of 360 over 3 days.\"},{\"source_id\":\"outcome-report_5024\",\"detail\":\"New York ad_132 (delivery_2394): 90 qualifying outcomes, reported Jan 26.\"},{\"source_id\":\"secondary-report_2405\",\"detail\":\"New York ad_132 (delivery_2394): first sandbox publish failure rate 30 of 432 over 3 days.\"},{\"source_id\":\"ad-limit_514\",\"detail\":\"Limit in force for ad_131 in Texas: cap $70.\"},{\"source_id\":\"delivery_2393\",\"detail\":\"ad_131 ran in Texas on Jan 22 and spent $733.80.\"},{\"source_id\":\"ad-limit_515\",\"detail\":\"Limit in force for ad_132 in New York: cap $50.\"},{\"source_id\":\"delivery_2394\",\"detail\":\"ad_132 ran in New York on Jan 22 and spent $733.80.\"}]",
+  "rationale": "Fund $70 to ad_131 in Texas and $35 to ad_132 in New York. $15 stays unallocated. ad_131 has the best cost per outcome ($5.82) with first sandbox publish failure rate 8.33% against the <= 10% limit."
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "case_id": "case_639",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_188@scope_1455",
+  "ad_71@scope_1455"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_639",
+  "ad_188",
+  "ad_71",
+  "case_639",
+  "delivery_2472",
+  "delivery_2473",
+  "delivery_2475",
+  "outcome-report_5180",
+  "outcome-report_5182",
+  "outcome-report_5186",
+  "scope_1455",
+  "scope_1456",
+  "scope_1457",
+  "secondary-report_2483",
+  "secondary-report_2484",
+  "secondary-report_2486"
+ ],
+ "final_row": {
+  "case_id": "case_639",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_188\",\"scope\":{\"scope_id\":\"scope_1455\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1455\"},\"spend_usd\":115.62,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.23,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":9.17,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_188\",\"scope\":{\"scope_id\":\"scope_1455\"},\"spend_usd\":115.62,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.28,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_639\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy translated: Latin-script text → Devanagari-script text\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"destination\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_71; delivery_2472): $115.62 spend, 16 qualifying outcomes ($7.23 each); 10 of 109 = 9.17% (meets the <= 10% limit). arm_02 (ad_188; delivery_2473, delivery_2475): $115.62 spend, 27 qualifying outcomes ($4.28 each); 9 of 107 = 8.41% (meets the <= 10% limit). Only one thing differs (copy translated: Latin-script text → Devanagari-script text), so the difference can be credited to it. Copy scripts: Devanagari, Latin; audience language setting: mr-IN.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_639\",\"detail\":\"cost per outcome on verified eligible in store purchase; budget $150; cutoff May 22; invalid campaign code rate <= 10%\"},{\"source_id\":\"scope_1455\",\"detail\":\"Eligible placement in Nashik (shoppers near participating parlours. Preferred language: Marathi, facebook_feed); spend cap $150.\"},{\"source_id\":\"outcome-report_5180\",\"detail\":\"Nashik ad_71 (delivery_2472): 16 qualifying outcomes, reported May 14.\"},{\"source_id\":\"secondary-report_2483\",\"detail\":\"Nashik ad_71 (delivery_2472): invalid campaign code rate 10 of 109 over 3 days.\"},{\"source_id\":\"outcome-report_5182\",\"detail\":\"Nashik ad_188 (delivery_2473): 8 qualifying outcomes, reported May 14.\"},{\"source_id\":\"secondary-report_2484\",\"detail\":\"Nashik ad_188 (delivery_2473): invalid campaign code rate 5 of 60 over 3 days.\"},{\"source_id\":\"outcome-report_5186\",\"detail\":\"Nashik ad_188 (delivery_2475): 19 qualifying outcomes, reported May 14.\"},{\"source_id\":\"secondary-report_2486\",\"detail\":\"Nashik ad_188 (delivery_2475): invalid campaign code rate 4 of 47 over 3 days.\"},{\"source_id\":\"delivery_2473\",\"detail\":\"ad_188 ran in Nashik on May 11 and spent $69.37.\"},{\"source_id\":\"delivery_2475\",\"detail\":\"ad_188 ran in Nashik on May 11 and spent $46.25.\"},{\"source_id\":\"ab-test_639\",\"detail\":\"Completed A/B comparison: copy translated: Latin-script text → Devanagari-script text\"}]",
+  "rationale": "Fund $150 to ad_188 in Nashik. ad_188 has the best cost per outcome ($4.28) with invalid campaign code rate 8.41% against the <= 10% limit. 2 more bad event(s) in ad_188's cohort of 107 would break the limit."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "case_id": "case_565",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_184@scope_239",
+  "ad_131@scope_239"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_565",
+  "ad_131",
+  "ad_184",
+  "case_565",
+  "delivery_693",
+  "delivery_694",
+  "delivery_695",
+  "outcome-report_1442",
+  "outcome-report_1444",
+  "outcome-report_1446",
+  "scope_239",
+  "scope_240",
+  "secondary-report_791",
+  "secondary-report_792",
+  "secondary-report_793"
+ ],
+ "final_row": {
+  "case_id": "case_565",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_184\",\"scope\":{\"scope_id\":\"scope_239\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_239\"},\"spend_usd\":615.9,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":11.2,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.89,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_184\",\"scope\":{\"scope_id\":\"scope_239\"},\"spend_usd\":615.9,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.6,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.77,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_565\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Create a draft in the sandbox, then publish your first test campaign.”\"],\"held_fixed\":[],\"finding\":\"arm_01 (ad_131; delivery_693): $615.90 spend, 55 qualifying outcomes ($11.20 each); 28 of 315 = 8.89% (meets the <= 10% limit). arm_02 (ad_184; delivery_694, delivery_695): $615.90 spend, 110 qualifying outcomes ($5.60 each); 50 of 570 = 8.77% (meets the <= 10% limit). Only one thing differs (copy: added “Create a draft in the sandbox, then publish your first test campaign.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_565\",\"detail\":\"cost per outcome on verified first sandbox campaign published; budget $120; cutoff Aug 28; first sandbox publish failure rate <= 10%\"},{\"source_id\":\"scope_239\",\"detail\":\"Eligible placement in Texas (B2B marketers building their first Campaign Manager draft, linkedin_feed); spend cap $120.\"},{\"source_id\":\"outcome-report_1442\",\"detail\":\"Texas ad_131 (delivery_693): 55 qualifying outcomes, reported May 27.\"},{\"source_id\":\"secondary-report_791\",\"detail\":\"Texas ad_131 (delivery_693): first sandbox publish failure rate 28 of 315 over 3 days.\"},{\"source_id\":\"outcome-report_1444\",\"detail\":\"Texas ad_184 (delivery_694): 25 qualifying outcomes, reported May 27.\"},{\"source_id\":\"secondary-report_792\",\"detail\":\"Texas ad_184 (delivery_694): first sandbox publish failure rate 30 of 355 over 3 days.\"},{\"source_id\":\"outcome-report_1446\",\"detail\":\"Texas ad_184 (delivery_695): 85 qualifying outcomes, reported May 27.\"},{\"source_id\":\"secondary-report_793\",\"detail\":\"Texas ad_184 (delivery_695): first sandbox publish failure rate 20 of 215 over 3 days.\"},{\"source_id\":\"delivery_694\",\"detail\":\"ad_184 ran in Texas on May 23 and spent $369.55.\"},{\"source_id\":\"delivery_695\",\"detail\":\"ad_184 ran in Texas on May 23 and spent $246.35.\"},{\"source_id\":\"ab-test_565\",\"detail\":\"Completed A/B comparison: copy: added “Create a draft in the sandbox, then publish your first test campaign.”\"}]",
+  "rationale": "Fund $120 to ad_184 in Texas. ad_184 has the best cost per outcome ($5.60) with first sandbox publish failure rate 8.77% against the <= 10% limit."
+ }
+}

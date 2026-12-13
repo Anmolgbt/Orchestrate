@@ -1,0 +1,57 @@
+{
+ "case_id": "case_316",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_24@scope_840",
+  "ad_25@scope_843",
+  "ad_24@scope_841"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_316",
+  "delivery_1604",
+  "delivery_1605",
+  "delivery_1607",
+  "outcome-report_3373",
+  "outcome-report_3375",
+  "outcome-report_3379",
+  "scope_840",
+  "scope_841",
+  "scope_842",
+  "scope_843",
+  "secondary-report_1673",
+  "secondary-report_1674",
+  "secondary-report_1676"
+ ],
+ "final_row": {
+  "case_id": "case_316",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_843\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_840\"},\"spend_usd\":269.55,\"qualifying_outcomes\":115,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":2.34,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_841\"},\"spend_usd\":269.55,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.59,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_843\"},\"spend_usd\":269.55,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":2.57,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_316\",\"detail\":\"cost per outcome on unique confirmed intended guide download; budget $140; cutoff Feb 21; failed guide delivery rate <= 8%\"},{\"source_id\":\"scope_840\",\"detail\":\"Eligible placement in United States (Platform leads building a shortlist for their API catalog, facebook_feed); spend cap $0.\"},{\"source_id\":\"scope_841\",\"detail\":\"Eligible placement in United States (Platform leads building a shortlist for their API catalog, facebook_feed); spend cap $140.\"},{\"source_id\":\"scope_843\",\"detail\":\"Eligible placement in Canada (Platform leads building a shortlist for their API catalog, facebook_feed); spend cap $140.\"},{\"source_id\":\"outcome-report_3373\",\"detail\":\"United States ad_24 (delivery_1604): 115 qualifying outcomes, reported Feb 8.\"},{\"source_id\":\"secondary-report_1673\",\"detail\":\"United States ad_24 (delivery_1604): failed guide delivery rate 20 of 315 over 3 days.\"},{\"source_id\":\"outcome-report_3375\",\"detail\":\"United States ad_24 (delivery_1605): 75 qualifying outcomes, reported Feb 8.\"},{\"source_id\":\"secondary-report_1674\",\"detail\":\"United States ad_24 (delivery_1605): failed guide delivery rate 25 of 450 over 3 days.\"},{\"source_id\":\"outcome-report_3379\",\"detail\":\"Canada ad_25 (delivery_1607): 105 qualifying outcomes, reported Feb 8.\"},{\"source_id\":\"secondary-report_1676\",\"detail\":\"Canada ad_25 (delivery_1607): failed guide delivery rate 25 of 500 over 3 days.\"},{\"source_id\":\"delivery_1607\",\"detail\":\"ad_25 ran in Canada on Feb 5 and spent $269.55.\"}]",
+  "rationale": "Fund $140 to ad_25 in Canada. ad_25 has the best cost per outcome ($2.57) with failed guide delivery rate 5% against the <= 8% limit."
+ }
+}

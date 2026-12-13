@@ -1,0 +1,54 @@
+{
+ "case_id": "case_72",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_85@scope_1097",
+  "ad_86@scope_1097"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_72",
+  "delivery_1981",
+  "delivery_1982",
+  "delivery_1984",
+  "outcome-report_4163",
+  "outcome-report_4165",
+  "outcome-report_4169",
+  "outcome-report_4170",
+  "scope_1097",
+  "scope_1098",
+  "secondary-report_2047",
+  "secondary-report_2048"
+ ],
+ "final_row": {
+  "case_id": "case_72",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.23,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.46,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":6.9,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_72\",\"detail\":\"cost per outcome on first paid delivered eligible app order; budget $120; cutoff Nov 21; first order delivery failure rate <= 10%\"},{\"source_id\":\"scope_1097\",\"detail\":\"Eligible placement in Hyderabad (First-time app shoppers browsing clothes with the welcome offer, facebook_feed); spend cap $120.\"},{\"source_id\":\"outcome-report_4163\",\"detail\":\"Hyderabad ad_85 (delivery_1981): 147 qualifying outcomes, reported Nov 15.\"},{\"source_id\":\"secondary-report_2047\",\"detail\":\"Hyderabad ad_85 (delivery_1981): first order delivery failure rate 14 of 224 over 3 days.\"},{\"source_id\":\"outcome-report_4165\",\"detail\":\"Hyderabad ad_86 (delivery_1982): 119 qualifying outcomes, reported Nov 15.\"},{\"source_id\":\"secondary-report_2048\",\"detail\":\"Hyderabad ad_86 (delivery_1982): first order delivery failure rate 28 of 406 over 3 days.\"},{\"source_id\":\"delivery_1981\",\"detail\":\"ad_85 ran in Hyderabad on Nov 10 and spent $768.74.\"},{\"source_id\":\"delivery_1984\",\"detail\":\"Named in the request: ad_91 in scope_1096 (eligible=None) on Nov 10, $1,387.82 spent; not a usable benchmark: peer or other-campaign scope; measurement definition: All counted interactions, including clicks and reactions. Reporting window 2026-10-28 \"}]",
+  "rationale": "Fund $120 to ad_85 in Hyderabad. ad_85 has the best cost per outcome ($5.23) with first order delivery failure rate 6.25% against the <= 10% limit."
+ }
+}

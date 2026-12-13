@@ -1,0 +1,54 @@
+{
+ "case_id": "case_317",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_151@scope_148",
+  "ad_28@scope_148"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_317",
+  "ad_151",
+  "ad_28",
+  "case_317",
+  "delivery_555",
+  "delivery_556",
+  "outcome-report_1166",
+  "outcome-report_1168",
+  "scope_148",
+  "scope_149",
+  "secondary-report_645",
+  "secondary-report_646"
+ ],
+ "final_row": {
+  "case_id": "case_317",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_148\"},\"spend_usd\":475.56,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.57,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"spend_usd\":475.56,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.4,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":8.73,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_317\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Check all four devices before you start switching your household.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_28; delivery_555): $475.56 spend, 52 qualifying outcomes ($9.15 each); 24 of 280 = 8.57% (meets the <= 10% limit). arm_02 (ad_151; delivery_556): $475.56 spend, 108 qualifying outcomes ($4.40 each); 44 of 504 = 8.73% (meets the <= 10% limit). Only one thing differs (copy: added “Check all four devices before you start switching your household.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_317\",\"detail\":\"cost per outcome on four distinct lines active and ports complete; budget $145; cutoff Mar 14; number transfer failure rate <= 10%\"},{\"source_id\":\"scope_148\",\"detail\":\"Eligible placement in Dallas–Fort Worth (Households checking whether four unlocked phones can switch, instagram_feed); spend cap $145.\"},{\"source_id\":\"outcome-report_1166\",\"detail\":\"Dallas–Fort Worth ad_28 (delivery_555): 52 qualifying outcomes, reported Mar 7.\"},{\"source_id\":\"secondary-report_645\",\"detail\":\"Dallas–Fort Worth ad_28 (delivery_555): number transfer failure rate 24 of 280 over 3 days.\"},{\"source_id\":\"outcome-report_1168\",\"detail\":\"Dallas–Fort Worth ad_151 (delivery_556): 108 qualifying outcomes, reported Mar 7.\"},{\"source_id\":\"secondary-report_646\",\"detail\":\"Dallas–Fort Worth ad_151 (delivery_556): number transfer failure rate 44 of 504 over 3 days.\"},{\"source_id\":\"delivery_556\",\"detail\":\"ad_151 ran in Dallas–Fort Worth on Feb 27 and spent $475.56.\"},{\"source_id\":\"ab-test_317\",\"detail\":\"Completed A/B comparison: copy: added “Check all four devices before you start switching your household.”\"}]",
+  "rationale": "Fund $145 to ad_151 in Dallas–Fort Worth. ad_151 has the best cost per outcome ($4.40) with number transfer failure rate 8.73% against the <= 10% limit."
+ }
+}

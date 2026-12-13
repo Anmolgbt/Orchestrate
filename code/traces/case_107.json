@@ -1,0 +1,57 @@
+{
+ "case_id": "case_107",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_156@scope_160",
+  "ad_41@scope_160"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_107",
+  "ad_156",
+  "ad_41",
+  "case_107",
+  "delivery_573",
+  "delivery_574",
+  "delivery_575",
+  "outcome-report_1202",
+  "outcome-report_1204",
+  "outcome-report_1206",
+  "scope_160",
+  "scope_161",
+  "secondary-report_664",
+  "secondary-report_665",
+  "secondary-report_666"
+ ],
+ "final_row": {
+  "case_id": "case_107",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.28,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":8.7,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"spend_usd\":582.48,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.47,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":8.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_107\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “See what happens to your group chats when you switch to the Fold8.”\"],\"held_fixed\":[],\"finding\":\"arm_01 (ad_41; delivery_573): $582.48 spend, 80 qualifying outcomes ($7.28 each); 48 of 552 = 8.7% (meets the <= 10% limit). arm_02 (ad_156; delivery_574, delivery_575): $582.48 spend, 168 qualifying outcomes ($3.47 each); 80 of 936 = 8.55% (meets the <= 10% limit). Only one thing differs (copy: added “See what happens to your group chats when you switch to the Fold8.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_107\",\"detail\":\"cost per outcome on retained eligible fold8 switcher order; budget $160; cutoff Mar 27; eligible fold8 return rate <= 10%\"},{\"source_id\":\"scope_160\",\"detail\":\"Eligible placement in California (People switching to Fold8 who want to keep their chats, facebook_feed); spend cap $160.\"},{\"source_id\":\"outcome-report_1202\",\"detail\":\"California ad_41 (delivery_573): 80 qualifying outcomes, reported Mar 21.\"},{\"source_id\":\"secondary-report_664\",\"detail\":\"California ad_41 (delivery_573): eligible fold8 return rate 48 of 552 over 7 days.\"},{\"source_id\":\"outcome-report_1204\",\"detail\":\"California ad_156 (delivery_574): 40 qualifying outcomes, reported Mar 21.\"},{\"source_id\":\"secondary-report_665\",\"detail\":\"California ad_156 (delivery_574): eligible fold8 return rate 48 of 600 over 7 days.\"},{\"source_id\":\"outcome-report_1206\",\"detail\":\"California ad_156 (delivery_575): 128 qualifying outcomes, reported Mar 21.\"},{\"source_id\":\"secondary-report_666\",\"detail\":\"California ad_156 (delivery_575): eligible fold8 return rate 32 of 336 over 7 days.\"},{\"source_id\":\"delivery_574\",\"detail\":\"ad_156 ran in California on Mar 13 and spent $349.44.\"},{\"source_id\":\"delivery_575\",\"detail\":\"ad_156 ran in California on Mar 13 and spent $233.04.\"},{\"source_id\":\"ab-test_107\",\"detail\":\"Completed A/B comparison: copy: added “See what happens to your group chats when you switch to the Fold8.”\"}]",
+  "rationale": "Fund $160 to ad_156 in California. ad_156 has the best cost per outcome ($3.47) with eligible fold8 return rate 8.55% against the <= 10% limit."
+ }
+}

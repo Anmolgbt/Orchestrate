@@ -1,0 +1,60 @@
+{
+ "case_id": "case_211",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_51@scope_770",
+  "ad_50@scope_769",
+  "ad_51@scope_769",
+  "ad_50@scope_770"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_211",
+  "delivery_1490",
+  "delivery_1491",
+  "delivery_1492",
+  "delivery_1493",
+  "outcome-report_3135",
+  "outcome-report_3137",
+  "outcome-report_3139",
+  "outcome-report_3141",
+  "scope_769",
+  "scope_770",
+  "scope_771",
+  "secondary-report_1559",
+  "secondary-report_1560",
+  "secondary-report_1561",
+  "secondary-report_1562"
+ ],
+ "final_row": {
+  "case_id": "case_211",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_770\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_769\"},\"spend_usd\":1570.38,\"qualifying_outcomes\":308,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":6437.62,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":3.57,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_769\"},\"spend_usd\":1570.38,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":3525.62,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_770\"},\"spend_usd\":1570.38,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":3161.62,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.02,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_770\"},\"spend_usd\":1570.38,\"qualifying_outcomes\":364,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":7893.62,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.55,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_211\",\"detail\":\"net value on retained eligible playset order; budget $125; cutoff Dec 19; late gift delivery rate <= 8%\"},{\"source_id\":\"scope_769\",\"detail\":\"Eligible placement in Northeast (Gift buyers who saved a Calico Critters playset, facebook_feed); spend cap $0.\"},{\"source_id\":\"scope_770\",\"detail\":\"Eligible placement in Northeast (Gift buyers who saved a Calico Critters playset, facebook_feed); spend cap $125.\"},{\"source_id\":\"outcome-report_3135\",\"detail\":\"Northeast ad_50 (delivery_1490): 308 qualifying outcomes, reported Dec 11.\"},{\"source_id\":\"secondary-report_1559\",\"detail\":\"Northeast ad_50 (delivery_1490): late gift delivery rate 26 of 728 over 3 days.\"},{\"source_id\":\"outcome-report_3137\",\"detail\":\"Northeast ad_51 (delivery_1491): 196 qualifying outcomes, reported Dec 11.\"},{\"source_id\":\"secondary-report_1560\",\"detail\":\"Northeast ad_51 (delivery_1491): late gift delivery rate 42 of 714 over 3 days.\"},{\"source_id\":\"outcome-report_3139\",\"detail\":\"Northeast ad_50 (delivery_1492): 182 qualifying outcomes, reported Dec 11.\"},{\"source_id\":\"secondary-report_1561\",\"detail\":\"Northeast ad_50 (delivery_1492): late gift delivery rate 120 of 1992 over 3 days.\"},{\"source_id\":\"outcome-report_3141\",\"detail\":\"Northeast ad_51 (delivery_1493): 364 qualifying outcomes, reported Dec 11.\"},{\"source_id\":\"secondary-report_1562\",\"detail\":\"Northeast ad_51 (delivery_1493): late gift delivery rate 42 of 924 over 3 days.\"},{\"source_id\":\"delivery_1493\",\"detail\":\"ad_51 ran in Northeast on Dec 4 and spent $1,570.38.\"}]",
+  "rationale": "Fund $125 to ad_51 in Northeast. ad_51 has the best net value ($7,893.62) with late gift delivery rate 4.55% against the <= 8% limit."
+ }
+}

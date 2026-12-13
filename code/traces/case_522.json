@@ -1,0 +1,52 @@
+{
+ "case_id": "case_522",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": 8,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: minimum confirmed outcomes"
+ },
+ "excluded": {
+  "ad_92@scope_600": "primary pending"
+ },
+ "ranked": [
+  "ad_93@scope_600"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_116",
+  "case_522",
+  "delivery_1227",
+  "delivery_1228",
+  "outcome-report_2569",
+  "outcome-report_2570",
+  "scope_600",
+  "secondary-report_1296",
+  "secondary-report_1297"
+ ],
+ "final_row": {
+  "case_id": "case_522",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_600\"},\"allocation_usd\":62}]",
+  "unallocated_budget_usd": "63",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_600\"},\"spend_usd\":81.98,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.89,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_600\"},\"spend_usd\":81.98,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.2,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_522\",\"detail\":\"cost per outcome on retained eligible air monarch iv order; budget $125; cutoff Sep 23; eligible air monarch iv return rate <= 10%\"},{\"source_id\":\"scope_600\",\"detail\":\"Eligible placement in California (Air Monarch IV visitors who opened the size guide, facebook_feed); no scope cap.\"},{\"source_id\":\"outcome-report_2570\",\"detail\":\"California ad_92 (delivery_1227): outcome count pending (settles 2026-09-27), reported Sep 20.\"},{\"source_id\":\"secondary-report_1296\",\"detail\":\"California ad_92 (delivery_1227): eligible air monarch iv return rate 6 of 76 over 7 days.\"},{\"source_id\":\"outcome-report_2569\",\"detail\":\"California ad_93 (delivery_1228): 10 qualifying outcomes, reported Sep 20.\"},{\"source_id\":\"secondary-report_1297\",\"detail\":\"California ad_93 (delivery_1228): eligible air monarch iv return rate 4 of 52 over 7 days.\"},{\"source_id\":\"ad-limit_116\",\"detail\":\"Limit in force for ad_93 in California: cap $62.\"},{\"source_id\":\"delivery_1228\",\"detail\":\"ad_93 ran in California on Sep 12 and spent $81.98.\"}]",
+  "rationale": "Fund $62 to ad_93 in California. $63 stays unallocated. ad_93 has the best cost per outcome ($8.20) with eligible air monarch iv return rate 7.69% against the <= 10% limit. 2 more bad event(s) in ad_93's cohort of 52 would break the limit."
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "case_id": "case_457",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_167@scope_189",
+  "ad_71@scope_189"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_457",
+  "ad-limit_705",
+  "ad-limit_706",
+  "ad_167",
+  "ad_71",
+  "case_457",
+  "delivery_617",
+  "delivery_618",
+  "delivery_619",
+  "outcome-report_1290",
+  "outcome-report_1292",
+  "outcome-report_1294",
+  "scope_189",
+  "scope_190",
+  "secondary-report_710",
+  "secondary-report_711",
+  "secondary-report_712"
+ ],
+ "final_row": {
+  "case_id": "case_457",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_189\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_189\"},\"spend_usd\":352.23,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.34,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":9.17,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_189\"},\"spend_usd\":352.23,\"qualifying_outcomes\":81,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.35,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.41,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_457\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Visit the Panchvati parlour in Nashik for this campaign.”\"],\"held_fixed\":[],\"finding\":\"arm_01 (ad_71; delivery_617): $352.23 spend, 48 qualifying outcomes ($7.34 each); 30 of 327 = 9.17% (meets the <= 10% limit). arm_02 (ad_167; delivery_618, delivery_619): $352.23 spend, 81 qualifying outcomes ($4.35 each); 27 of 321 = 8.41% (meets the <= 10% limit). Only one thing differs (copy: added “Visit the Panchvati parlour in Nashik for this campaign.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-IN.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_457\",\"detail\":\"cost per outcome on verified eligible in store purchase; budget $150; cutoff May 22; invalid campaign code rate <= 10%\"},{\"source_id\":\"scope_189\",\"detail\":\"Eligible placement in Nashik (Shoppers living near a participating Amul parlour, facebook_feed); spend cap $150.\"},{\"source_id\":\"outcome-report_1290\",\"detail\":\"Nashik ad_71 (delivery_617): 48 qualifying outcomes, reported Mar 24.\"},{\"source_id\":\"secondary-report_710\",\"detail\":\"Nashik ad_71 (delivery_617): invalid campaign code rate 30 of 327 over 3 days.\"},{\"source_id\":\"outcome-report_1292\",\"detail\":\"Nashik ad_167 (delivery_618): 24 qualifying outcomes, reported Mar 24.\"},{\"source_id\":\"secondary-report_711\",\"detail\":\"Nashik ad_167 (delivery_618): invalid campaign code rate 15 of 180 over 3 days.\"},{\"source_id\":\"outcome-report_1294\",\"detail\":\"Nashik ad_167 (delivery_619): 57 qualifying outcomes, reported Mar 24.\"},{\"source_id\":\"secondary-report_712\",\"detail\":\"Nashik ad_167 (delivery_619): invalid campaign code rate 12 of 141 over 3 days.\"},{\"source_id\":\"ad-limit_706\",\"detail\":\"Limit in force for ad_167 in Nashik: cap $150.\"},{\"source_id\":\"delivery_618\",\"detail\":\"ad_167 ran in Nashik on Mar 21 and spent $211.32.\"},{\"source_id\":\"delivery_619\",\"detail\":\"ad_167 ran in Nashik on Mar 21 and spent $140.91.\"},{\"source_id\":\"ab-test_457\",\"detail\":\"Completed A/B comparison: copy: added “Visit the Panchvati parlour in Nashik for this campaign.”\"}]",
+  "rationale": "Fund $150 to ad_167 in Nashik. ad_167 has the best cost per outcome ($4.35) with invalid campaign code rate 8.41% against the <= 10% limit."
+ }
+}

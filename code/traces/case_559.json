@@ -1,0 +1,52 @@
+{
+ "case_id": "case_559",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": 11,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: minimum confirmed outcomes"
+ },
+ "excluded": {
+  "ad_50@scope_622": "primary pending"
+ },
+ "ranked": [
+  "ad_51@scope_622"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_121",
+  "case_559",
+  "delivery_1262",
+  "delivery_1263",
+  "outcome-report_2650",
+  "outcome-report_2651",
+  "scope_622",
+  "secondary-report_1331",
+  "secondary-report_1332"
+ ],
+ "final_row": {
+  "case_id": "case_559",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"allocation_usd\":62}]",
+  "unallocated_budget_usd": "63",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_622\"},\"spend_usd\":115.06,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.06,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"spend_usd\":115.06,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":222.94,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":5.68,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_559\",\"detail\":\"net value on retained eligible playset order; budget $125; cutoff Dec 16; late gift delivery rate <= 8%\"},{\"source_id\":\"scope_622\",\"detail\":\"Eligible placement in Northeast (Adults comparing Cozy Cottage and Country Home as gifts, youtube_in_feed); spend cap $125.\"},{\"source_id\":\"outcome-report_2651\",\"detail\":\"Northeast ad_50 (delivery_1262): outcome count pending (settles 2026-12-20), reported Dec 13.\"},{\"source_id\":\"secondary-report_1331\",\"detail\":\"Northeast ad_50 (delivery_1262): late gift delivery rate 6 of 99 over 3 days.\"},{\"source_id\":\"outcome-report_2650\",\"detail\":\"Northeast ad_51 (delivery_1263): 13 qualifying outcomes, reported Dec 12.\"},{\"source_id\":\"secondary-report_1332\",\"detail\":\"Northeast ad_51 (delivery_1263): late gift delivery rate 5 of 88 over 3 days.\"},{\"source_id\":\"ad-limit_121\",\"detail\":\"Limit in force for ad_51 in Northeast: cap $62.\"},{\"source_id\":\"delivery_1263\",\"detail\":\"ad_51 ran in Northeast on Dec 5 and spent $115.06.\"}]",
+  "rationale": "Fund $62 to ad_51 in Northeast. $63 stays unallocated. ad_51 has the best net value ($222.94) with late gift delivery rate 5.68% against the <= 8% limit. 3 more bad event(s) in ad_51's cohort of 88 would break the limit."
+ }
+}

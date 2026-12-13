@@ -1,0 +1,54 @@
+{
+ "case_id": "case_47",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_162@scope_177",
+  "ad_58@scope_177"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_47",
+  "ad_162",
+  "ad_58",
+  "case_47",
+  "delivery_599",
+  "delivery_600",
+  "outcome-report_1254",
+  "outcome-report_1256",
+  "scope_177",
+  "scope_178",
+  "secondary-report_691",
+  "secondary-report_692"
+ ],
+ "final_row": {
+  "case_id": "case_47",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_162\",\"scope\":{\"scope_id\":\"scope_177\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_177\"},\"spend_usd\":453.12,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.44,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":11.24,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_162\",\"scope\":{\"scope_id\":\"scope_177\"},\"spend_usd\":453.12,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.36,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\",\"value\":10.75,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_47\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Open the preview and check both publishing destinations.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_58; delivery_599): $453.12 spend, 48 qualifying outcomes ($9.44 each); 40 of 356 = 11.24% (meets the <= 12% limit). arm_02 (ad_162; delivery_600): $453.12 spend, 104 qualifying outcomes ($4.36 each); 40 of 372 = 10.75% (meets the <= 12% limit). Only one thing differs (copy: added “Open the preview and check both publishing destinations.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_47\",\"detail\":\"cost per outcome on first confirmed two channel cross post; budget $135; cutoff Apr 10; two channel publication failure rate <= 12%\"},{\"source_id\":\"scope_177\",\"detail\":\"Eligible placement in US Eastern (Small marketing teams writing their first cross-post, workspace_home_prompt); spend cap $135.\"},{\"source_id\":\"outcome-report_1254\",\"detail\":\"US Eastern ad_58 (delivery_599): 48 qualifying outcomes, reported Oct 14.\"},{\"source_id\":\"secondary-report_691\",\"detail\":\"US Eastern ad_58 (delivery_599): two channel publication failure rate 40 of 356 over 3 days.\"},{\"source_id\":\"outcome-report_1256\",\"detail\":\"US Eastern ad_162 (delivery_600): 104 qualifying outcomes, reported Oct 14.\"},{\"source_id\":\"secondary-report_692\",\"detail\":\"US Eastern ad_162 (delivery_600): two channel publication failure rate 40 of 372 over 3 days.\"},{\"source_id\":\"delivery_600\",\"detail\":\"ad_162 ran in US Eastern on Oct 11 and spent $453.12.\"},{\"source_id\":\"ab-test_47\",\"detail\":\"Completed A/B comparison: copy: added “Open the preview and check both publishing destinations.”\"}]",
+  "rationale": "Fund $135 to ad_162 in US Eastern. ad_162 has the best cost per outcome ($4.36) with two channel publication failure rate 10.75% against the <= 12% limit."
+ }
+}

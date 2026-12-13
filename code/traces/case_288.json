@@ -1,0 +1,55 @@
+{
+ "case_id": "case_288",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_28@scope_1220",
+  "ad_29@scope_1220"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_288",
+  "delivery_2152",
+  "delivery_2153",
+  "delivery_2155",
+  "outcome-report_4520",
+  "outcome-report_4522",
+  "outcome-report_4526",
+  "outcome-report_4527",
+  "scope_1219",
+  "scope_1220",
+  "scope_1221",
+  "secondary-report_2194",
+  "secondary-report_2195"
+ ],
+ "final_row": {
+  "case_id": "case_288",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"spend_usd\":566.5,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.4,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1220\"},\"spend_usd\":566.5,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.66,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_288\",\"detail\":\"cost per outcome on four distinct lines active and ports complete; budget $145; cutoff Mar 15; number transfer failure rate <= 10%\"},{\"source_id\":\"scope_1220\",\"detail\":\"Eligible placement in Dallas–Fort Worth (Family plan shoppers comparing four-line costs, facebook_feed); spend cap $145.\"},{\"source_id\":\"outcome-report_4520\",\"detail\":\"Dallas–Fort Worth ad_28 (delivery_2152): 105 qualifying outcomes, reported Mar 12.\"},{\"source_id\":\"secondary-report_2194\",\"detail\":\"Dallas–Fort Worth ad_28 (delivery_2152): number transfer failure rate 15 of 225 over 3 days.\"},{\"source_id\":\"outcome-report_4522\",\"detail\":\"Dallas–Fort Worth ad_29 (delivery_2153): 85 qualifying outcomes, reported Mar 12.\"},{\"source_id\":\"secondary-report_2195\",\"detail\":\"Dallas–Fort Worth ad_29 (delivery_2153): number transfer failure rate 20 of 300 over 3 days.\"},{\"source_id\":\"delivery_2152\",\"detail\":\"ad_28 ran in Dallas–Fort Worth on Mar 4 and spent $566.50.\"},{\"source_id\":\"delivery_2155\",\"detail\":\"Named in the request: ad_28 in scope_1219 (eligible=0) on Feb 11, $535 spent; not a usable benchmark: scope scope_1219 is not eligible for this booking; it does not report the qualifying event (landing_engaged_session, landing_page_session); \"}]",
+  "rationale": "Fund $145 to ad_28 in Dallas–Fort Worth. ad_28 has the best cost per outcome ($5.40) with number transfer failure rate 6.67% against the <= 10% limit."
+ }
+}

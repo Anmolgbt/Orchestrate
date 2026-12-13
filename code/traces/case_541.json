@@ -1,0 +1,58 @@
+{
+ "case_id": "case_541",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_139@scope_250",
+  "ad_187@scope_250"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_541",
+  "ad_139",
+  "ad_187",
+  "case_541",
+  "delivery_711",
+  "delivery_712",
+  "delivery_713",
+  "outcome-report_1478",
+  "outcome-report_1480",
+  "outcome-report_1482",
+  "scope_250",
+  "scope_251",
+  "scope_252",
+  "secondary-report_809",
+  "secondary-report_810",
+  "secondary-report_811"
+ ],
+ "final_row": {
+  "case_id": "case_541",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_250\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_250\"},\"spend_usd\":425.85,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.55,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.87,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_250\"},\"spend_usd\":255.5,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.52,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":11.11,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_541\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Verify the assigned workflow result before finishing the exercise.”\",\"assignment: arm_02 also pooled scope_252 (eligible=0)\"],\"held_fixed\":[],\"finding\":\"arm_01 (ad_139; delivery_711): $425.85 spend, 65 qualifying outcomes ($6.55 each); 30 of 276 = 10.87% (meets the <= 12% limit). arm_02 (ad_187; delivery_712, delivery_713): $425.85 spend, 120 qualifying outcomes ($3.55 each); 55 of 525 = 10.48% (meets the <= 12% limit). The arms differ in copy: added “Verify the assigned workflow result before finishing the exercise.”; assignment: arm_02 also pooled scope_252 (eligible=0). More than one element changed, so the result compares the whole ads and no single element can be credited. Copy scripts: Latin; audience language setting: en-US. Clean pool on the scopes both arms share: arm_01 (ad_139; delivery_711): $425.85 spend, 65 qualifying outcomes ($6.55 each); 30 of 276 = 10.87% (meets the <= 12% limit). arm_02 (ad_187; delivery_712): $255.50 spend, 30 qualifying outcomes ($8.52 each); 30 of 270 = 11.11% (meets the <= 12% limit). The assignment was not clean, so the test needs a clean rerun before any credit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_541\",\"detail\":\"cost per outcome on first verified assigned workflow after install; budget $130; cutoff Nov 14; workflow verification failure rate <= 12%\"},{\"source_id\":\"scope_250\",\"detail\":\"Eligible placement in Northeast (Developers working through their first Copilot app workflow, youtube_in_feed); spend cap $130.\"},{\"source_id\":\"outcome-report_1478\",\"detail\":\"Northeast ad_139 (delivery_711): 65 qualifying outcomes, reported Oct 31.\"},{\"source_id\":\"secondary-report_809\",\"detail\":\"Northeast ad_139 (delivery_711): workflow verification failure rate 30 of 276 over 3 days.\"},{\"source_id\":\"outcome-report_1480\",\"detail\":\"Northeast ad_187 (delivery_712): 30 qualifying outcomes, reported Oct 31.\"},{\"source_id\":\"secondary-report_810\",\"detail\":\"Northeast ad_187 (delivery_712): workflow verification failure rate 30 of 270 over 3 days.\"},{\"source_id\":\"delivery_711\",\"detail\":\"ad_139 ran in Northeast on Oct 27 and spent $425.85.\"},{\"source_id\":\"ab-test_541\",\"detail\":\"Completed A/B comparison: copy: added “Verify the assigned workflow result before finishing the exercise.”; assignment: arm_02 also pooled scope_252 (eligible=0)\"}]",
+  "rationale": "Fund $130 to ad_139 in Northeast. ad_139 has the best cost per outcome ($6.55) with workflow verification failure rate 10.87% against the <= 12% limit."
+ }
+}

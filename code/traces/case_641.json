@@ -1,0 +1,54 @@
+{
+ "case_id": "case_641",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_190@scope_1460",
+  "ad_85@scope_1460"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_641",
+  "ad_190",
+  "ad_85",
+  "case_641",
+  "delivery_2479",
+  "delivery_2480",
+  "outcome-report_5194",
+  "outcome-report_5196",
+  "scope_1460",
+  "scope_1461",
+  "secondary-report_2490",
+  "secondary-report_2491"
+ ],
+ "final_row": {
+  "case_id": "case_641",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_190\",\"scope\":{\"scope_id\":\"scope_1460\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1460\"},\"spend_usd\":723.84,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.46,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_190\",\"scope\":{\"scope_id\":\"scope_1460\"},\"spend_usd\":723.84,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.23,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":8.85,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_641\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy translated: Latin-script text → Telugu-script text\",\"CTA “Shop Now” → “Learn More”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"destination\",\"total arm spend\"],\"finding\":\"arm_01 (ad_85; delivery_2479): $723.84 spend, 112 qualifying outcomes ($6.46 each); 72 of 792 = 9.09% (meets the <= 10% limit). arm_02 (ad_190; delivery_2480): $723.84 spend, 224 qualifying outcomes ($3.23 each); 80 of 904 = 8.85% (meets the <= 10% limit). The arms differ in copy translated: Latin-script text → Telugu-script text; CTA “Shop Now” → “Learn More”. More than one element changed, so the result compares the whole ads and no single element can be credited. Copy scripts: Latin, Telugu; audience language setting: te-IN.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_641\",\"detail\":\"cost per outcome on first paid delivered eligible app order; budget $120; cutoff Nov 20; first order delivery failure rate <= 10%\"},{\"source_id\":\"scope_1460\",\"detail\":\"Eligible placement in Hyderabad (New Flipkart app shoppers checking PIN-code delivery (Telugu preferred), instagram_feed); spend cap $120.\"},{\"source_id\":\"outcome-report_5194\",\"detail\":\"Hyderabad ad_85 (delivery_2479): 112 qualifying outcomes, reported Oct 31.\"},{\"source_id\":\"secondary-report_2490\",\"detail\":\"Hyderabad ad_85 (delivery_2479): first order delivery failure rate 72 of 792 over 3 days.\"},{\"source_id\":\"outcome-report_5196\",\"detail\":\"Hyderabad ad_190 (delivery_2480): 224 qualifying outcomes, reported Oct 31.\"},{\"source_id\":\"secondary-report_2491\",\"detail\":\"Hyderabad ad_190 (delivery_2480): first order delivery failure rate 80 of 904 over 3 days.\"},{\"source_id\":\"delivery_2480\",\"detail\":\"ad_190 ran in Hyderabad on Oct 26 and spent $723.84.\"},{\"source_id\":\"ab-test_641\",\"detail\":\"Completed A/B comparison: copy translated: Latin-script text → Telugu-script text; CTA “Shop Now” → “Learn More”\"}]",
+  "rationale": "Fund $120 to ad_190 in Hyderabad. ad_190 has the best cost per outcome ($3.23) with first order delivery failure rate 8.85% against the <= 10% limit."
+ }
+}

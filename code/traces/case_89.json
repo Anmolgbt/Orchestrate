@@ -1,0 +1,55 @@
+{
+ "case_id": "case_89",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_153@scope_154": "secondary pending"
+ },
+ "ranked": [
+  "ad_33@scope_154"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_89",
+  "ad_153",
+  "ad_33",
+  "case_89",
+  "delivery_564",
+  "delivery_565",
+  "outcome-report_1184",
+  "outcome-report_1186",
+  "scope_154",
+  "scope_155",
+  "secondary-report_654",
+  "secondary-report_655"
+ ],
+ "final_row": {
+  "case_id": "case_89",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_154\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_154\"},\"spend_usd\":686.16,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":8.74,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_154\"},\"spend_usd\":686.16,\"qualifying_outcomes\":138,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.97,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_89\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Check your iPhone model before choosing a Stack Leatherette color.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_33; delivery_564): $686.16 spend, 84 qualifying outcomes ($8.17 each); 54 of 618 = 8.74% (meets the <= 10% limit). arm_02 (ad_153; delivery_565): $686.16 spend, 138 qualifying outcomes ($4.97 each); secondary pending. Only one thing differs (copy: added “Check your iPhone model before choosing a Stack Leatherette color.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-IN.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_89\",\"detail\":\"cost per outcome on retained eligible stack case order; budget $150; cutoff May 16; eligible case return rate <= 10%\"},{\"source_id\":\"scope_154\",\"detail\":\"Eligible placement in Mumbai (iPhone owners browsing Stack Leatherette colors, instagram_feed); spend cap $150.\"},{\"source_id\":\"outcome-report_1184\",\"detail\":\"Mumbai ad_33 (delivery_564): 84 qualifying outcomes, reported May 12.\"},{\"source_id\":\"secondary-report_654\",\"detail\":\"Mumbai ad_33 (delivery_564): eligible case return rate 54 of 618 over 7 days.\"},{\"source_id\":\"outcome-report_1186\",\"detail\":\"Mumbai ad_153 (delivery_565): 138 qualifying outcomes, reported May 12.\"},{\"source_id\":\"secondary-report_655\",\"detail\":\"Mumbai ad_153 (delivery_565): eligible case return rate pending, expected May 19.\"},{\"source_id\":\"delivery_564\",\"detail\":\"ad_33 ran in Mumbai on May 4 and spent $686.16.\"},{\"source_id\":\"ab-test_89\",\"detail\":\"Completed A/B comparison: copy: added “Check your iPhone model before choosing a Stack Leatherette color.”\"}]",
+  "rationale": "Fund $150 to ad_33 in Mumbai. ad_33 has the best cost per outcome ($8.17) with eligible case return rate 8.74% against the <= 10% limit. Not funded: ad_153 in Mumbai (secondary pending)."
+ }
+}

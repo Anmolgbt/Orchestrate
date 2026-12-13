@@ -1,0 +1,54 @@
+{
+ "case_id": "case_380",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_23@scope_521": "secondary 81.67% fails >= 85.0%"
+ },
+ "ranked": [
+  "ad_21@scope_521"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_380",
+  "delivery_1107",
+  "delivery_1108",
+  "outcome-report_2303",
+  "outcome-report_2305",
+  "outcome-report_2306",
+  "scope_521",
+  "scope_522",
+  "secondary-report_2513",
+  "secondary-report_2514",
+  "secondary-report_2515"
+ ],
+ "final_row": {
+  "case_id": "case_380",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_521\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_521\"},\"spend_usd\":538.79,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.62,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":88.33,\"status\":\"confirmed\",\"limit\":85.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_521\"},\"spend_usd\":538.79,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.41,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"value\":81.67,\"status\":\"confirmed\",\"limit\":85.0,\"operator\":\">=\",\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_380\",\"detail\":\"cost per outcome on confirmed eligible gift claim; budget $135; cutoff Dec 11; approved poster share of qr entries >= 85%\"},{\"source_id\":\"scope_521\",\"detail\":\"Eligible placement in Greater London (Adults near a participating poster who viewed the claim instructions, youtube_in_feed); spend cap $135.\"},{\"source_id\":\"outcome-report_2306\",\"detail\":\"Greater London ad_21 (delivery_1107): 56 qualifying outcomes, reported Dec 5.\"},{\"source_id\":\"secondary-report_2513\",\"detail\":\"Greater London ad_21 (delivery_1107): approved poster share of qr entries 106 of 120 over 7 days.\"},{\"source_id\":\"outcome-report_2305\",\"detail\":\"Greater London ad_23 (delivery_1108): 84 qualifying outcomes, reported Nov 28.\"},{\"source_id\":\"secondary-report_2514\",\"detail\":\"Greater London ad_23 (delivery_1108): approved poster share of qr entries 98 of 120 over 7 days.\"},{\"source_id\":\"delivery_1107\",\"detail\":\"ad_21 ran in Greater London on Nov 25 and spent $538.79.\"}]",
+  "rationale": "Fund $135 to ad_21 in Greater London. ad_21 has the best cost per outcome ($9.62) with approved poster share of qr entries 88.33% against the >= 85% limit. Not funded: ad_23 in Greater London (secondary 81.67% fails >= 85.0%)."
+ }
+}

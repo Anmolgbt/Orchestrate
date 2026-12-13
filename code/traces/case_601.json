@@ -1,0 +1,54 @@
+{
+ "case_id": "case_601",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_13@scope_1361",
+  "ad_12@scope_1361"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_601",
+  "delivery_2345",
+  "delivery_2346",
+  "delivery_2348",
+  "outcome-report_4924",
+  "outcome-report_4926",
+  "outcome-report_4930",
+  "outcome-report_4931",
+  "scope_1361",
+  "scope_1362",
+  "secondary-report_2359",
+  "secondary-report_2360"
+ ],
+ "final_row": {
+  "case_id": "case_601",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1361\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1361\"},\"spend_usd\":732.72,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.72,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1361\"},\"spend_usd\":732.72,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.58,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.52,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_601\",\"detail\":\"cost per outcome on first fulfilled attributed app order; budget $130; cutoff Jun 6; seven day uninstall rate <= 10%\"},{\"source_id\":\"scope_1361\",\"detail\":\"Eligible placement in Seattle (New iPhone customers checking the Starbucks Rewards offer, facebook_feed); spend cap $130.\"},{\"source_id\":\"outcome-report_4926\",\"detail\":\"Seattle ad_12 (delivery_2346): 128 qualifying outcomes, reported May 30.\"},{\"source_id\":\"secondary-report_2360\",\"detail\":\"Seattle ad_12 (delivery_2346): seven day uninstall rate 31 of 403 over 7 days.\"},{\"source_id\":\"outcome-report_4924\",\"detail\":\"Seattle ad_13 (delivery_2345): 160 qualifying outcomes, reported May 30.\"},{\"source_id\":\"secondary-report_2359\",\"detail\":\"Seattle ad_13 (delivery_2345): seven day uninstall rate 24 of 368 over 7 days.\"},{\"source_id\":\"delivery_2345\",\"detail\":\"ad_13 ran in Seattle on May 26 and spent $732.72.\"},{\"source_id\":\"delivery_2348\",\"detail\":\"Named in the request: ad_17 in scope_1360 (eligible=None) on May 26, $486.43 spent; not a usable benchmark: peer or other-campaign scope; measurement definition: Paid outbound clicks. Reporting window 2026-05-20 through 2026-05-26.\"}]",
+  "rationale": "Fund $130 to ad_13 in Seattle. ad_13 has the best cost per outcome ($4.58) with seven day uninstall rate 6.52% against the <= 10% limit."
+ }
+}

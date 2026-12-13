@@ -1,0 +1,58 @@
+{
+ "case_id": "case_374",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_34@scope_305": "secondary 12.73% fails <= 10.0%"
+ },
+ "ranked": [
+  "ad_33@scope_305",
+  "ad_34@scope_306"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_36",
+  "ad-limit_37",
+  "case_374",
+  "delivery_777",
+  "delivery_778",
+  "delivery_779",
+  "outcome-report_1553",
+  "outcome-report_1555",
+  "outcome-report_1557",
+  "scope_305",
+  "scope_306",
+  "secondary-report_846",
+  "secondary-report_847",
+  "secondary-report_848"
+ ],
+ "final_row": {
+  "case_id": "case_374",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_305\"},\"allocation_usd\":88},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_306\"},\"allocation_usd\":82}]",
+  "unallocated_budget_usd": "37",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_305\"},\"spend_usd\":100.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.0,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_305\"},\"spend_usd\":100.0,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.7,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":12.73,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_306\"},\"spend_usd\":100.0,\"qualifying_outcomes\":14,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.14,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":6.82,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_33\",\"ad_33 with one creative edit\"],\"varied\":[\"one creative element\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and eligible case return rate stays at or below 10% once both arms settle.\",\"estimated_cost_usd\":40.0,\"available_for_test_usd\":37.0,\"fits_budget\":false}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_374\",\"detail\":\"cost per outcome on retained eligible stack case order; budget $207; cutoff May 13; eligible case return rate <= 10%\"},{\"source_id\":\"scope_305\",\"detail\":\"Eligible placement in Mumbai (shoppers with compatible iPhones, facebook_feed); spend cap $106.\"},{\"source_id\":\"scope_306\",\"detail\":\"Eligible placement in Delhi NCR (shoppers with compatible iPhones, facebook_feed); spend cap $82.\"},{\"source_id\":\"outcome-report_1553\",\"detail\":\"Mumbai ad_33 (delivery_777): 20 qualifying outcomes, reported May 9.\"},{\"source_id\":\"secondary-report_846\",\"detail\":\"Mumbai ad_33 (delivery_777): eligible case return rate 3 of 47 over 7 days.\"},{\"source_id\":\"outcome-report_1557\",\"detail\":\"Mumbai ad_34 (delivery_779): 27 qualifying outcomes, reported May 9.\"},{\"source_id\":\"secondary-report_848\",\"detail\":\"Mumbai ad_34 (delivery_779): eligible case return rate 7 of 55 over 7 days.\"},{\"source_id\":\"outcome-report_1555\",\"detail\":\"Delhi NCR ad_34 (delivery_778): 14 qualifying outcomes, reported May 9.\"},{\"source_id\":\"secondary-report_847\",\"detail\":\"Delhi NCR ad_34 (delivery_778): eligible case return rate 3 of 44 over 7 days.\"},{\"source_id\":\"ad-limit_37\",\"detail\":\"Limit in force for ad_33 in Mumbai: cap $88.\"},{\"source_id\":\"delivery_777\",\"detail\":\"ad_33 ran in Mumbai on May 2 and spent $100.\"},{\"source_id\":\"delivery_778\",\"detail\":\"ad_34 ran in Delhi NCR on May 2 and spent $100.\"}]",
+  "rationale": "Fund $88 to ad_33 in Mumbai and $82 to ad_34 in Delhi NCR. $37 stays unallocated. ad_33 has the best cost per outcome ($5) with eligible case return rate 6.38% against the <= 10% limit. Not funded: ad_34 in Mumbai (secondary 12.73% fails <= 10.0%)."
+ }
+}

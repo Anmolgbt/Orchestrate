@@ -1,0 +1,55 @@
+{
+ "case_id": "case_62",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_135@scope_674": "ad limit in force allows no spend"
+ },
+ "ranked": [
+  "ad_136@scope_675"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_137",
+  "ad-limit_138",
+  "ad-limit_140",
+  "case_62",
+  "delivery_1345",
+  "delivery_1346",
+  "outcome-report_2833",
+  "outcome-report_2835",
+  "scope_674",
+  "scope_675",
+  "secondary-report_1414",
+  "secondary-report_1415"
+ ],
+ "final_row": {
+  "case_id": "case_62",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_675\"},\"allocation_usd\":62}]",
+  "unallocated_budget_usd": "63",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_674\"},\"spend_usd\":447.55,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":9.72,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_675\"},\"spend_usd\":447.55,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.59,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.34,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_62\",\"detail\":\"cost per outcome on first submitted review of passing agent change; budget $125; cutoff Oct 7; first exercise test failure rate <= 12%\"},{\"source_id\":\"scope_674\",\"detail\":\"Eligible placement in Northeast (Developers preparing their first tested agent change, facebook_feed); spend cap $20.\"},{\"source_id\":\"scope_675\",\"detail\":\"Eligible placement in West Coast (Developers preparing their first tested agent change, facebook_feed); spend cap $75.\"},{\"source_id\":\"outcome-report_2833\",\"detail\":\"Northeast ad_135 (delivery_1345): 110 qualifying outcomes, reported Sep 23.\"},{\"source_id\":\"secondary-report_1414\",\"detail\":\"Northeast ad_135 (delivery_1345): first exercise test failure rate 70 of 720 over 3 days.\"},{\"source_id\":\"outcome-report_2835\",\"detail\":\"West Coast ad_136 (delivery_1346): 80 qualifying outcomes, reported Sep 23.\"},{\"source_id\":\"secondary-report_1415\",\"detail\":\"West Coast ad_136 (delivery_1346): first exercise test failure rate 60 of 580 over 3 days.\"},{\"source_id\":\"ad-limit_140\",\"detail\":\"Limit in force for ad_136 in West Coast: cap $62.\"},{\"source_id\":\"delivery_1346\",\"detail\":\"ad_136 ran in West Coast on Sep 19 and spent $447.55.\"},{\"source_id\":\"ad-limit_138\",\"detail\":\"Limit in force blocks ad_135 in Northeast: Updated operations approval for worker slots for the assigned tests and review exercise. Availability is loca…\"}]",
+  "rationale": "Fund $62 to ad_136 in West Coast. $63 stays unallocated. ad_136 has the best cost per outcome ($5.59) with first exercise test failure rate 10.34% against the <= 12% limit. Not funded: ad_135 in Northeast (ad limit in force allows no spend)."
+ }
+}

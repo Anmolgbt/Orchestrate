@@ -1,0 +1,54 @@
+{
+ "case_id": "case_250",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_161@scope_175",
+  "ad_54@scope_175"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_250",
+  "ad_161",
+  "ad_54",
+  "case_250",
+  "delivery_596",
+  "delivery_597",
+  "outcome-report_1248",
+  "outcome-report_1250",
+  "scope_175",
+  "scope_176",
+  "secondary-report_688",
+  "secondary-report_689"
+ ],
+ "final_row": {
+  "case_id": "case_250",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_161\",\"scope\":{\"scope_id\":\"scope_175\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_175\"},\"spend_usd\":291.06,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.82,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":18.75,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_161\",\"scope\":{\"scope_id\":\"scope_175\"},\"spend_usd\":291.06,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.88,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":19.09,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_250\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “See which team owns a charge before your next AI-spend review.”\",\"CTA “Learn More” → “See Details”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"arm_01 (ad_54; delivery_596): $291.06 spend, 33 qualifying outcomes ($8.82 each); 39 of 208 = 18.75% (meets the <= 20% limit). arm_02 (ad_161; delivery_597): $291.06 spend, 75 qualifying outcomes ($3.88 each); 21 of 110 = 19.09% (meets the <= 20% limit). The arms differ in copy: added “See which team owns a charge before your next AI-spend review.”; CTA “Learn More” → “See Details”. More than one element changed, so the result compares the whole ads and no single element can be credited. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_250\",\"detail\":\"cost per outcome on attended qualified token spend demo; budget $130; cutoff Jan 16; qualified demo no show rate <= 20%\"},{\"source_id\":\"scope_175\",\"detail\":\"Eligible placement in Northeast (Finance leads trying to trace AI charges to teams, linkedin_feed); spend cap $130.\"},{\"source_id\":\"outcome-report_1248\",\"detail\":\"Northeast ad_54 (delivery_596): 33 qualifying outcomes, reported Oct 8.\"},{\"source_id\":\"secondary-report_688\",\"detail\":\"Northeast ad_54 (delivery_596): qualified demo no show rate 39 of 208 over 3 days.\"},{\"source_id\":\"outcome-report_1250\",\"detail\":\"Northeast ad_161 (delivery_597): 75 qualifying outcomes, reported Oct 8.\"},{\"source_id\":\"secondary-report_689\",\"detail\":\"Northeast ad_161 (delivery_597): qualified demo no show rate 21 of 110 over 3 days.\"},{\"source_id\":\"delivery_597\",\"detail\":\"ad_161 ran in Northeast on Oct 3 and spent $291.06.\"},{\"source_id\":\"ab-test_250\",\"detail\":\"Completed A/B comparison: copy: added “See which team owns a charge before your next AI-spend review.”; CTA “Learn More” → “See Details”\"}]",
+  "rationale": "Fund $130 to ad_161 in Northeast. ad_161 has the best cost per outcome ($3.88) with qualified demo no show rate 19.09% against the <= 20% limit. 2 more bad event(s) in ad_161's cohort of 110 would break the limit."
+ }
+}

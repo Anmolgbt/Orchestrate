@@ -1,0 +1,54 @@
+{
+ "case_id": "case_337",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_149@scope_144",
+  "ad_24@scope_144"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_337",
+  "ad_149",
+  "ad_24",
+  "case_337",
+  "delivery_549",
+  "delivery_550",
+  "outcome-report_1154",
+  "outcome-report_1156",
+  "scope_144",
+  "scope_145",
+  "secondary-report_639",
+  "secondary-report_640"
+ ],
+ "final_row": {
+  "case_id": "case_337",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_149\",\"scope\":{\"scope_id\":\"scope_144\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_144\"},\"spend_usd\":525.42,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.3,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.45,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_149\",\"scope\":{\"scope_id\":\"scope_144\"},\"spend_usd\":525.42,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.37,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.26,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_337\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Find out who owns each API before your next platform review.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_24; delivery_549): $525.42 spend, 72 qualifying outcomes ($7.30 each); 35 of 470 = 7.45% (meets the <= 8% limit). arm_02 (ad_149; delivery_550): $525.42 spend, 156 qualifying outcomes ($3.37 each); 45 of 620 = 7.26% (meets the <= 8% limit). Only one thing differs (copy: added “Find out who owns each API before your next platform review.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_337\",\"detail\":\"cost per outcome on unique confirmed intended guide download; budget $140; cutoff Feb 21; failed guide delivery rate <= 8%\"},{\"source_id\":\"scope_144\",\"detail\":\"Eligible placement in United States (Platform engineering leads reviewing API ownership, linkedin_feed); spend cap $140.\"},{\"source_id\":\"outcome-report_1154\",\"detail\":\"United States ad_24 (delivery_549): 72 qualifying outcomes, reported Jan 15.\"},{\"source_id\":\"secondary-report_639\",\"detail\":\"United States ad_24 (delivery_549): failed guide delivery rate 35 of 470 over 3 days.\"},{\"source_id\":\"outcome-report_1156\",\"detail\":\"United States ad_149 (delivery_550): 156 qualifying outcomes, reported Jan 15.\"},{\"source_id\":\"secondary-report_640\",\"detail\":\"United States ad_149 (delivery_550): failed guide delivery rate 45 of 620 over 3 days.\"},{\"source_id\":\"delivery_550\",\"detail\":\"ad_149 ran in United States on Jan 12 and spent $525.42.\"},{\"source_id\":\"ab-test_337\",\"detail\":\"Completed A/B comparison: copy: added “Find out who owns each API before your next platform review.”\"}]",
+  "rationale": "Fund $140 to ad_149 in United States. ad_149 has the best cost per outcome ($3.37) with failed guide delivery rate 7.26% against the <= 8% limit."
+ }
+}

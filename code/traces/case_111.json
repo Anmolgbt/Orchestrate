@@ -1,0 +1,52 @@
+{
+ "case_id": "case_111",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_139@scope_370": "secondary 13.0% fails <= 12.0%"
+ },
+ "ranked": [
+  "ad_140@scope_370"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_111",
+  "delivery_877",
+  "delivery_878",
+  "outcome-report_1774",
+  "outcome-report_1776",
+  "scope_370",
+  "scope_371",
+  "secondary-report_946",
+  "secondary-report_947"
+ ],
+ "final_row": {
+  "case_id": "case_111",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_370\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_370\"},\"spend_usd\":440.05,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.19,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":13.0,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_370\"},\"spend_usd\":440.05,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.5,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.0,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_111\",\"detail\":\"cost per outcome on first verified assigned workflow after install; budget $130; cutoff Nov 15; workflow verification failure rate <= 12%\"},{\"source_id\":\"scope_370\",\"detail\":\"Eligible placement in Northeast (New Copilot app users who viewed the sample workflow, youtube_in_feed); spend cap $130.\"},{\"source_id\":\"outcome-report_1774\",\"detail\":\"Northeast ad_139 (delivery_877): 105 qualifying outcomes, reported Oct 6.\"},{\"source_id\":\"secondary-report_946\",\"detail\":\"Northeast ad_139 (delivery_877): workflow verification failure rate 39 of 300 over 3 days.\"},{\"source_id\":\"outcome-report_1776\",\"detail\":\"Northeast ad_140 (delivery_878): 80 qualifying outcomes, reported Oct 6.\"},{\"source_id\":\"secondary-report_947\",\"detail\":\"Northeast ad_140 (delivery_878): workflow verification failure rate 42 of 420 over 3 days.\"},{\"source_id\":\"delivery_878\",\"detail\":\"ad_140 ran in Northeast on Oct 2 and spent $440.05.\"}]",
+  "rationale": "Fund $130 to ad_140 in Northeast. ad_140 has the best cost per outcome ($5.50) with workflow verification failure rate 10% against the <= 12% limit. Not funded: ad_139 in Northeast (secondary 13.0% fails <= 12.0%)."
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "case_id": "case_227",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": 10,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: minimum confirmed outcomes"
+ },
+ "excluded": {
+  "ad_123@scope_435": "primary pending"
+ },
+ "ranked": [
+  "ad_124@scope_435"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_92",
+  "case_227",
+  "delivery_975",
+  "delivery_976",
+  "outcome-report_1999",
+  "outcome-report_2000",
+  "scope_435",
+  "secondary-report_1044",
+  "secondary-report_1045"
+ ],
+ "final_row": {
+  "case_id": "case_227",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_435\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": "78",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_435\"},\"spend_usd\":94.21,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_435\"},\"spend_usd\":94.21,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":409.79,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":5.83,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_227\",\"detail\":\"net value on retained eligible coastal collection order; budget $155; cutoff Jun 17; coastal collection return rate <= 8%\"},{\"source_id\":\"scope_435\",\"detail\":\"Eligible placement in New York (Bose shoppers who saved a Coastal Collection color, instagram_feed); spend cap $155.\"},{\"source_id\":\"outcome-report_2000\",\"detail\":\"New York ad_123 (delivery_975): outcome count pending (settles 2026-06-21), reported Jun 14.\"},{\"source_id\":\"secondary-report_1044\",\"detail\":\"New York ad_123 (delivery_975): coastal collection return rate 6 of 108 over 7 days.\"},{\"source_id\":\"outcome-report_1999\",\"detail\":\"New York ad_124 (delivery_976): 12 qualifying outcomes, reported Jun 14.\"},{\"source_id\":\"secondary-report_1045\",\"detail\":\"New York ad_124 (delivery_976): coastal collection return rate 6 of 103 over 7 days.\"},{\"source_id\":\"ad-limit_92\",\"detail\":\"Limit in force for ad_124 in New York: cap $77.\"},{\"source_id\":\"delivery_976\",\"detail\":\"ad_124 ran in New York on Jun 6 and spent $94.21.\"}]",
+  "rationale": "Fund $77 to ad_124 in New York. $78 stays unallocated. ad_124 has the best net value ($409.79) with coastal collection return rate 5.83% against the <= 8% limit. 3 more bad event(s) in ad_124's cohort of 103 would break the limit."
+ }
+}

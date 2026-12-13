@@ -1,0 +1,55 @@
+{
+ "case_id": "case_502",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_01@scope_1321",
+  "ad_05@scope_1321"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_502",
+  "delivery_2291",
+  "delivery_2292",
+  "delivery_2294",
+  "outcome-report_4812",
+  "outcome-report_4814",
+  "outcome-report_4818",
+  "outcome-report_4819",
+  "scope_1320",
+  "scope_1321",
+  "scope_1322",
+  "secondary-report_2311",
+  "secondary-report_2312"
+ ],
+ "final_row": {
+  "case_id": "case_502",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1321\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1321\"},\"spend_usd\":341.72,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.34,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1321\"},\"spend_usd\":341.72,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.12,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.23,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_502\",\"detail\":\"cost per outcome on confirmed eligible kit request; budget $120; cutoff Jan 31; kit eligibility rejection rate <= 12%\"},{\"source_id\":\"scope_1321\",\"detail\":\"Eligible placement in New York City (Households replacing missing IKEA wall anchors, facebook_feed); spend cap $120.\"},{\"source_id\":\"outcome-report_4812\",\"detail\":\"New York City ad_01 (delivery_2291): 64 qualifying outcomes, reported Jan 23.\"},{\"source_id\":\"secondary-report_2311\",\"detail\":\"New York City ad_01 (delivery_2291): kit eligibility rejection rate 16 of 176 over 3 days.\"},{\"source_id\":\"outcome-report_4814\",\"detail\":\"New York City ad_05 (delivery_2292): 48 qualifying outcomes, reported Jan 23.\"},{\"source_id\":\"secondary-report_2312\",\"detail\":\"New York City ad_05 (delivery_2292): kit eligibility rejection rate 18 of 195 over 3 days.\"},{\"source_id\":\"delivery_2291\",\"detail\":\"ad_01 ran in New York City on Jan 20 and spent $341.72.\"},{\"source_id\":\"delivery_2294\",\"detail\":\"Named in the request: ad_01 in scope_1320 (eligible=0) on Dec 30, $322.76 spent; not a usable benchmark: scope scope_1320 is not eligible for this booking; it does not report the qualifying event (landing_engaged_session, landing_page_session); \"}]",
+  "rationale": "Fund $120 to ad_01 in New York City. ad_01 has the best cost per outcome ($5.34) with kit eligibility rejection rate 9.09% against the <= 12% limit."
+ }
+}

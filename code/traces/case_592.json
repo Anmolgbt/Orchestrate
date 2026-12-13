@@ -1,0 +1,58 @@
+{
+ "case_id": "case_592",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_76@scope_315": "secondary 20.69% fails <= 18.0%"
+ },
+ "ranked": [
+  "ad_75@scope_315",
+  "ad_76@scope_316"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_51",
+  "ad-limit_52",
+  "case_592",
+  "delivery_792",
+  "delivery_793",
+  "delivery_794",
+  "outcome-report_1583",
+  "outcome-report_1585",
+  "outcome-report_1587",
+  "scope_315",
+  "scope_316",
+  "secondary-report_861",
+  "secondary-report_862",
+  "secondary-report_863"
+ ],
+ "final_row": {
+  "case_id": "case_592",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_315\"},\"allocation_usd\":69},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_316\"},\"allocation_usd\":78}]",
+  "unallocated_budget_usd": "57",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_315\"},\"spend_usd\":104.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.52,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.0,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_315\"},\"spend_usd\":104.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.47,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":20.69,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_316\"},\"spend_usd\":104.0,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.5,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.22,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_75\",\"ad_75 with one creative edit\"],\"varied\":[\"one creative element\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and dealer no show rate stays at or below 18% once both arms settle.\",\"estimated_cost_usd\":56.0,\"available_for_test_usd\":57.0,\"fits_budget\":true}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_592\",\"detail\":\"cost per outcome on attended eligible kangoo e tech test drive; budget $204; cutoff Apr 22; dealer no show rate <= 18%\"},{\"source_id\":\"scope_315\",\"detail\":\"Eligible placement in Greater London (eligible owner-operators and small fleets, facebook_feed); spend cap $103.\"},{\"source_id\":\"scope_316\",\"detail\":\"Eligible placement in West Midlands (eligible owner-operators and small fleets, facebook_feed); spend cap $78.\"},{\"source_id\":\"outcome-report_1583\",\"detail\":\"Greater London ad_75 (delivery_792): 23 qualifying outcomes, reported Apr 17.\"},{\"source_id\":\"secondary-report_861\",\"detail\":\"Greater London ad_75 (delivery_792): dealer no show rate 8 of 50 over 6 days.\"},{\"source_id\":\"outcome-report_1587\",\"detail\":\"Greater London ad_76 (delivery_794): 30 qualifying outcomes, reported Apr 17.\"},{\"source_id\":\"secondary-report_863\",\"detail\":\"Greater London ad_76 (delivery_794): dealer no show rate 12 of 58 over 6 days.\"},{\"source_id\":\"outcome-report_1585\",\"detail\":\"West Midlands ad_76 (delivery_793): 16 qualifying outcomes, reported Apr 17.\"},{\"source_id\":\"secondary-report_862\",\"detail\":\"West Midlands ad_76 (delivery_793): dealer no show rate 7 of 46 over 6 days.\"},{\"source_id\":\"ad-limit_52\",\"detail\":\"Limit in force for ad_75 in Greater London: cap $69.\"},{\"source_id\":\"delivery_792\",\"detail\":\"ad_75 ran in Greater London on Apr 11 and spent $104.\"},{\"source_id\":\"delivery_793\",\"detail\":\"ad_76 ran in West Midlands on Apr 11 and spent $104.\"}]",
+  "rationale": "Fund $69 to ad_75 in Greater London and $78 to ad_76 in West Midlands. $57 stays unallocated. ad_75 has the best cost per outcome ($4.52) with dealer no show rate 16% against the <= 18% limit."
+ }
+}

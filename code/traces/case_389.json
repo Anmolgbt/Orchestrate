@@ -1,0 +1,53 @@
+{
+ "case_id": "case_389",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_55@scope_527": "secondary 72.0% fails >= 75.0%"
+ },
+ "ranked": [
+  "ad_54@scope_527"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_389",
+  "delivery_1116",
+  "delivery_1117",
+  "outcome-report_2324",
+  "outcome-report_2326",
+  "outcome-report_2327",
+  "scope_527",
+  "scope_528",
+  "secondary-report_2509",
+  "secondary-report_2510"
+ ],
+ "final_row": {
+  "case_id": "case_389",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":75.0,\"status\":\"confirmed\",\"limit\":75.0,\"operator\":\">=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.29,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"unit\":\"percent\",\"value\":72.0,\"status\":\"confirmed\",\"limit\":75.0,\"operator\":\">=\",\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_389\",\"detail\":\"cost per outcome on attended qualified token spend demo; budget $130; cutoff Jan 15; target company share of booked demos >= 75%\"},{\"source_id\":\"scope_527\",\"detail\":\"Eligible placement in Northeast (Controllers looking for a way to assign AI spend by team, linkedin_feed); spend cap $130.\"},{\"source_id\":\"outcome-report_2327\",\"detail\":\"Northeast ad_54 (delivery_1116): 45 qualifying outcomes, reported Jan 11.\"},{\"source_id\":\"secondary-report_2509\",\"detail\":\"Northeast ad_54 (delivery_1116): target company share of booked demos 60 of 80 over 7 days.\"},{\"source_id\":\"outcome-report_2326\",\"detail\":\"Northeast ad_55 (delivery_1117): 57 qualifying outcomes, reported Jan 6.\"},{\"source_id\":\"secondary-report_2510\",\"detail\":\"Northeast ad_55 (delivery_1117): target company share of booked demos 72 of 100 over 7 days.\"},{\"source_id\":\"delivery_1116\",\"detail\":\"ad_54 ran in Northeast on Jan 1 and spent $187.77.\"}]",
+  "rationale": "Fund $130 to ad_54 in Northeast. ad_54 has the best cost per outcome ($4.17) with target company share of booked demos 75% against the >= 75% limit. 1 more bad event(s) in ad_54's cohort of 80 would break the limit."
+ }
+}

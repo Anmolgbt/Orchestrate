@@ -1,0 +1,54 @@
+{
+ "case_id": "case_131",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_09@scope_1125",
+  "ad_11@scope_1125"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_131",
+  "delivery_2021",
+  "delivery_2022",
+  "delivery_2024",
+  "outcome-report_4246",
+  "outcome-report_4248",
+  "outcome-report_4252",
+  "outcome-report_4253",
+  "scope_1125",
+  "scope_1126",
+  "secondary-report_2083",
+  "secondary-report_2084"
+ ],
+ "final_row": {
+  "case_id": "case_131",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":200,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":2.7,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":160,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"value\":4.0,\"status\":\"confirmed\",\"limit\":6.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_131\",\"detail\":\"max confirmed outcomes on net fulfilled featured apple unit; budget $125; cutoff Dec 20; late gift fulfillment rate <= 6%\"},{\"source_id\":\"scope_1125\",\"detail\":\"Eligible placement in Twin Cities (Gift buyers checking local pickup dates for Apple products, facebook_feed); spend cap $125.\"},{\"source_id\":\"outcome-report_4246\",\"detail\":\"Twin Cities ad_09 (delivery_2021): 200 qualifying outcomes, reported Dec 14.\"},{\"source_id\":\"secondary-report_2083\",\"detail\":\"Twin Cities ad_09 (delivery_2021): late gift fulfillment rate 10 of 370 over 3 days.\"},{\"source_id\":\"outcome-report_4248\",\"detail\":\"Twin Cities ad_11 (delivery_2022): 160 qualifying outcomes, reported Dec 14.\"},{\"source_id\":\"secondary-report_2084\",\"detail\":\"Twin Cities ad_11 (delivery_2022): late gift fulfillment rate 20 of 500 over 3 days.\"},{\"source_id\":\"delivery_2021\",\"detail\":\"ad_09 ran in Twin Cities on Dec 9 and spent $815.20.\"},{\"source_id\":\"delivery_2024\",\"detail\":\"Named in the request: ad_10 in scope_1124 (eligible=None) on Dec 9, $618.31 spent; not a usable benchmark: peer or other-campaign scope; it does not report the qualifying event (fulfilled_garmin_unit, outbound_click); measurement definition: Paid \"}]",
+  "rationale": "Fund $125 to ad_09 in Twin Cities. ad_09 has the best max confirmed outcomes (200) with late gift fulfillment rate 2.7% against the <= 6% limit."
+ }
+}

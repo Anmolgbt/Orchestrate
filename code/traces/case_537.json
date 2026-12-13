@@ -1,0 +1,57 @@
+{
+ "case_id": "case_537",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_55@scope_996",
+  "ad_54@scope_996",
+  "ad_55@scope_997"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_414",
+  "ad-limit_415",
+  "case_537",
+  "delivery_1829",
+  "delivery_1830",
+  "delivery_1831",
+  "outcome-report_3844",
+  "outcome-report_3846",
+  "outcome-report_3848",
+  "scope_996",
+  "scope_997",
+  "secondary-report_1898",
+  "secondary-report_1899",
+  "secondary-report_1900"
+ ],
+ "final_row": {
+  "case_id": "case_537",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_996\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_997\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "30",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_996\"},\"spend_usd\":480.15,\"qualifying_outcomes\":35,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":13.72,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.97,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_996\"},\"spend_usd\":480.15,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.39,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":15.56,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_997\"},\"spend_usd\":510.15,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":25.51,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":17.71,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_537\",\"detail\":\"cost per outcome on attended qualified token spend demo; budget $130; cutoff Jan 14; qualified demo no show rate <= 20%\"},{\"source_id\":\"scope_996\",\"detail\":\"Eligible placement in Northeast (Finance teams reviewing AI vendor bills this month, linkedin_feed); spend cap $65.\"},{\"source_id\":\"scope_997\",\"detail\":\"Eligible placement in West Coast (Finance teams reviewing AI vendor bills this month, linkedin_feed); spend cap $35.\"},{\"source_id\":\"outcome-report_3844\",\"detail\":\"Northeast ad_54 (delivery_1829): 35 qualifying outcomes, reported Jan 7.\"},{\"source_id\":\"secondary-report_1898\",\"detail\":\"Northeast ad_54 (delivery_1829): qualified demo no show rate 46 of 256 over 3 days.\"},{\"source_id\":\"outcome-report_3846\",\"detail\":\"Northeast ad_55 (delivery_1830): 65 qualifying outcomes, reported Jan 7.\"},{\"source_id\":\"secondary-report_1899\",\"detail\":\"Northeast ad_55 (delivery_1830): qualified demo no show rate 21 of 135 over 3 days.\"},{\"source_id\":\"outcome-report_3848\",\"detail\":\"West Coast ad_55 (delivery_1831): 20 qualifying outcomes, reported Jan 7.\"},{\"source_id\":\"secondary-report_1900\",\"detail\":\"West Coast ad_55 (delivery_1831): qualified demo no show rate 51 of 288 over 3 days.\"},{\"source_id\":\"ad-limit_415\",\"detail\":\"Limit in force for ad_55 in Northeast: cap $65.\"},{\"source_id\":\"delivery_1830\",\"detail\":\"ad_55 ran in Northeast on Jan 2 and spent $480.15.\"},{\"source_id\":\"delivery_1831\",\"detail\":\"ad_55 ran in West Coast on Jan 2 and spent $510.15.\"}]",
+  "rationale": "Fund $65 to ad_55 in Northeast and $35 to ad_55 in West Coast. $30 stays unallocated. ad_55 has the best cost per outcome ($7.39) with qualified demo no show rate 15.56% against the <= 20% limit."
+ }
+}

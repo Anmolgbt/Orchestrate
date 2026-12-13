@@ -1,0 +1,54 @@
+{
+ "case_id": "case_166",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_179@scope_223",
+  "ad_113@scope_223"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_166",
+  "ad_113",
+  "ad_179",
+  "case_166",
+  "delivery_669",
+  "delivery_670",
+  "outcome-report_1394",
+  "outcome-report_1396",
+  "scope_223",
+  "scope_224",
+  "secondary-report_764",
+  "secondary-report_765"
+ ],
+ "final_row": {
+  "case_id": "case_166",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_179\",\"scope\":{\"scope_id\":\"scope_223\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_223\"},\"spend_usd\":1050.3,\"qualifying_outcomes\":99,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.61,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.8,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_179\",\"scope\":{\"scope_id\":\"scope_223\"},\"spend_usd\":1050.3,\"qualifying_outcomes\":225,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.67,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":8.54,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_166\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Run the required workflow before publishing your first project.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_113; delivery_669): $1,050.30 spend, 99 qualifying outcomes ($10.61 each); 99 of 1125 = 8.8% (meets the <= 10% limit). arm_02 (ad_179; delivery_670): $1,050.30 spend, 225 qualifying outcomes ($4.67 each); 63 of 738 = 8.54% (meets the <= 10% limit). Only one thing differs (copy: added “Run the required workflow before publishing your first project.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_166\",\"detail\":\"cost per outcome on verified first published working project; budget $145; cutoff Feb 7; post publish verification failure rate <= 10%\"},{\"source_id\":\"scope_223\",\"detail\":\"Eligible placement in Northeast (New builders working from the supplied Lovable brief, youtube_in_feed); spend cap $145.\"},{\"source_id\":\"outcome-report_1394\",\"detail\":\"Northeast ad_113 (delivery_669): 99 qualifying outcomes, reported Dec 7.\"},{\"source_id\":\"secondary-report_764\",\"detail\":\"Northeast ad_113 (delivery_669): post publish verification failure rate 99 of 1125 over 3 days.\"},{\"source_id\":\"outcome-report_1396\",\"detail\":\"Northeast ad_179 (delivery_670): 225 qualifying outcomes, reported Dec 7.\"},{\"source_id\":\"secondary-report_765\",\"detail\":\"Northeast ad_179 (delivery_670): post publish verification failure rate 63 of 738 over 3 days.\"},{\"source_id\":\"delivery_670\",\"detail\":\"ad_179 ran in Northeast on Dec 3 and spent $1,050.30.\"},{\"source_id\":\"ab-test_166\",\"detail\":\"Completed A/B comparison: copy: added “Run the required workflow before publishing your first project.”\"}]",
+  "rationale": "Fund $145 to ad_179 in Northeast. ad_179 has the best cost per outcome ($4.67) with post publish verification failure rate 8.54% against the <= 10% limit."
+ }
+}

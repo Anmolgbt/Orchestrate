@@ -1,0 +1,55 @@
+{
+ "case_id": "case_314",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_139@scope_1235",
+  "ad_140@scope_1235"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_314",
+  "delivery_2173",
+  "delivery_2174",
+  "delivery_2176",
+  "outcome-report_4564",
+  "outcome-report_4566",
+  "outcome-report_4570",
+  "outcome-report_4571",
+  "scope_1234",
+  "scope_1235",
+  "scope_1236",
+  "secondary-report_2212",
+  "secondary-report_2213"
+ ],
+ "final_row": {
+  "case_id": "case_314",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1235\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1235\"},\"spend_usd\":290.04,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.53,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":10.53,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1235\"},\"spend_usd\":290.04,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.04,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"value\":9.38,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_314\",\"detail\":\"cost per outcome on first verified assigned workflow after install; budget $130; cutoff Nov 15; workflow verification failure rate <= 12%\"},{\"source_id\":\"scope_1235\",\"detail\":\"Eligible placement in Northeast (Maintainers trying the assigned workflow in a practice organization, facebook_feed); spend cap $130.\"},{\"source_id\":\"outcome-report_4564\",\"detail\":\"Northeast ad_139 (delivery_2173): 64 qualifying outcomes, reported Nov 8.\"},{\"source_id\":\"secondary-report_2212\",\"detail\":\"Northeast ad_139 (delivery_2173): workflow verification failure rate 16 of 152 over 3 days.\"},{\"source_id\":\"outcome-report_4566\",\"detail\":\"Northeast ad_140 (delivery_2174): 48 qualifying outcomes, reported Nov 8.\"},{\"source_id\":\"secondary-report_2213\",\"detail\":\"Northeast ad_140 (delivery_2174): workflow verification failure rate 21 of 224 over 3 days.\"},{\"source_id\":\"delivery_2173\",\"detail\":\"ad_139 ran in Northeast on Nov 4 and spent $290.04.\"},{\"source_id\":\"delivery_2176\",\"detail\":\"Named in the request: ad_139 in scope_1234 (eligible=0) on Oct 14, $273.92 spent; not a usable benchmark: scope scope_1234 is not eligible for this booking; it does not report the qualifying event (landing_engaged_session, landing_page_session); \"}]",
+  "rationale": "Fund $130 to ad_139 in Northeast. ad_139 has the best cost per outcome ($4.53) with workflow verification failure rate 10.53% against the <= 12% limit. 3 more bad event(s) in ad_139's cohort of 152 would break the limit."
+ }
+}

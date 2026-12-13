@@ -1,0 +1,96 @@
+{
+ "ablations": {
+  "solver_norules": {
+   "samples": {
+    "cost": {
+     "calls": 0,
+     "cost_usd": 0.0,
+     "tokens": 0
+    },
+    "modes": {
+     "solver": 37
+    },
+    "scoreboard": {
+     "allocations exact": "37/37 (100.0%)",
+     "unallocated exact": "37/37 (100.0%)",
+     "metric value+status": "270/270 (100.0%)",
+     "meets_limit": "270/270 (100.0%)",
+     "evidence recall": "714/752 (94.9%)",
+     "evidence precision": "714/718 (99.4%)",
+     "comparisons matched": "9/9 (100.0%), extra 0",
+     "feasibility fields": "6/6 (100.0%)",
+     "creative-rec presence": "32/37 (86.5%)"
+    }
+   },
+   "hand": {
+    "cost": {
+     "calls": 0,
+     "cost_usd": 0.0,
+     "tokens": 0
+    },
+    "modes": {
+     "solver": 28
+    },
+    "scoreboard": {
+     "allocations exact": "14/28 (50.0%)",
+     "unallocated exact": "18/28 (64.3%)",
+     "metric value+status": "0/0",
+     "meets_limit": "0/0",
+     "evidence recall": "0/0",
+     "evidence precision": "0/0",
+     "comparisons matched": "2/2 (100.0%), extra 0",
+     "feasibility fields": "7/7 (100.0%)",
+     "creative-rec presence": "0/0"
+    }
+   }
+  },
+  "solver": {
+   "samples": {
+    "cost": {
+     "calls": 0,
+     "cost_usd": 0.0,
+     "tokens": 0
+    },
+    "modes": {
+     "solver": 37
+    },
+    "scoreboard": {
+     "allocations exact": "37/37 (100.0%)",
+     "unallocated exact": "37/37 (100.0%)",
+     "metric value+status": "270/270 (100.0%)",
+     "meets_limit": "270/270 (100.0%)",
+     "evidence recall": "714/752 (94.9%)",
+     "evidence precision": "714/718 (99.4%)",
+     "comparisons matched": "9/9 (100.0%), extra 0",
+     "feasibility fields": "6/6 (100.0%)",
+     "creative-rec presence": "32/37 (86.5%)"
+    }
+   },
+   "hand": {
+    "cost": {
+     "calls": 0,
+     "cost_usd": 0.0,
+     "tokens": 0
+    },
+    "modes": {
+     "solver": 28
+    },
+    "scoreboard": {
+     "allocations exact": "25/28 (89.3%)",
+     "unallocated exact": "28/28 (100.0%)",
+     "metric value+status": "0/0",
+     "meets_limit": "0/0",
+     "evidence recall": "0/0",
+     "evidence precision": "0/0",
+     "comparisons matched": "2/2 (100.0%), extra 0",
+     "feasibility fields": "7/7 (100.0%)",
+     "creative-rec presence": "0/0"
+    }
+   }
+  },
+  "agent": {
+   "samples": null,
+   "hand": null
+  }
+ }
+}

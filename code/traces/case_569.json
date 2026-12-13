@@ -1,0 +1,53 @@
+{
+ "case_id": "case_569",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": 1,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {
+   "ad_50": 18.0,
+   "ad_51": 25.0
+  },
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: per-ad unit values from the question"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_51@scope_1444",
+  "ad_50@scope_1444"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_569",
+  "delivery_2454",
+  "delivery_2455",
+  "outcome-report_5144",
+  "outcome-report_5146",
+  "scope_1444",
+  "secondary-report_2465",
+  "secondary-report_2466"
+ ],
+ "final_row": {
+  "case_id": "case_569",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1444\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1444\"},\"spend_usd\":921.05,\"qualifying_outcomes\":260,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":3758.95,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.29,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1444\"},\"spend_usd\":921.05,\"qualifying_outcomes\":208,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":4278.95,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.84,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_569\",\"detail\":\"net value on retained eligible playset order; budget $125; cutoff Dec 16; late gift delivery rate <= 8%\"},{\"source_id\":\"scope_1444\",\"detail\":\"Eligible placement in Northeast (Gift shoppers browsing the Calico Critters playsets, instagram_feed); spend cap $125.\"},{\"source_id\":\"outcome-report_5144\",\"detail\":\"Northeast ad_50 (delivery_2454): 260 qualifying outcomes, reported Dec 10.\"},{\"source_id\":\"secondary-report_2465\",\"detail\":\"Northeast ad_50 (delivery_2454): late gift delivery rate 36 of 840 over 3 days.\"},{\"source_id\":\"outcome-report_5146\",\"detail\":\"Northeast ad_51 (delivery_2455): 208 qualifying outcomes, reported Dec 10.\"},{\"source_id\":\"secondary-report_2466\",\"detail\":\"Northeast ad_51 (delivery_2455): late gift delivery rate 39 of 806 over 3 days.\"},{\"source_id\":\"delivery_2455\",\"detail\":\"ad_51 ran in Northeast on Dec 3 and spent $921.05.\"}]",
+  "rationale": "Fund $125 to ad_51 in Northeast. ad_51 has the best net value ($4,278.95) with late gift delivery rate 4.84% against the <= 8% limit."
+ }
+}

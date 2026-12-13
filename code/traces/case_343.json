@@ -1,0 +1,67 @@
+{
+ "case_id": "case_343",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": 1,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {
+   "ad_81": 6.1,
+   "ad_82": 9.4
+  },
+  "shared_caps": [],
+  "booking_options": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope_id": "scope_500",
+    "price_usd": 160.0
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope_id": "scope_500",
+    "price_usd": 160.0
+   }
+  ],
+  "booking_rule": "max_projected_net_value",
+  "require_positive_net": true,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: indivisible bookings from signed limit text"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_82@scope_500",
+  "ad_81@scope_500"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_755",
+  "ad-limit_757",
+  "case_343",
+  "delivery_1075",
+  "delivery_1076",
+  "outcome-report_2230",
+  "outcome-report_2232",
+  "scope_500",
+  "scope_501",
+  "secondary-report_1144",
+  "secondary-report_1145"
+ ],
+ "final_row": {
+  "case_id": "case_343",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_500\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_500\"},\"spend_usd\":683.04,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":249.76,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":160.0,\"projected_outcomes\":41,\"projected_net_value\":57.3,\"projected_cost_per_outcome\":3.9,\"status\":\"projected\"}]},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_500\"},\"spend_usd\":683.04,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":417.76,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.23,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":160.0,\"projected_outcomes\":29,\"projected_net_value\":89.4,\"projected_cost_per_outcome\":5.52,\"status\":\"projected\"}]}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_343\",\"detail\":\"net value on fulfilled eligible first grocery order; budget $160; cutoff Jul 3; substitution rate <= 10%\"},{\"source_id\":\"scope_500\",\"detail\":\"Eligible placement in Atlanta (First-time shoppers pricing their weekly grocery basket, facebook_feed); spend cap $160.\"},{\"source_id\":\"outcome-report_2230\",\"detail\":\"Atlanta ad_81 (delivery_1075): 176 qualifying outcomes, reported Jun 26.\"},{\"source_id\":\"secondary-report_1144\",\"detail\":\"Atlanta ad_81 (delivery_1075): substitution rate 52 of 650 over 3 days.\"},{\"source_id\":\"outcome-report_2232\",\"detail\":\"Atlanta ad_82 (delivery_1076): 128 qualifying outcomes, reported Jun 26.\"},{\"source_id\":\"secondary-report_1145\",\"detail\":\"Atlanta ad_82 (delivery_1076): substitution rate 48 of 664 over 3 days.\"},{\"source_id\":\"ad-limit_757\",\"detail\":\"Limit in force for ad_82 in Atlanta: cap $160.\"},{\"source_id\":\"delivery_1076\",\"detail\":\"ad_82 ran in Atlanta on Jun 20 and spent $683.04.\"}]",
+  "rationale": "Fund $160 to ad_82 in Atlanta. ad_82 has the best net value ($417.76) with substitution rate 7.23% against the <= 10% limit."
+ }
+}

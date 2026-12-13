@@ -1,0 +1,60 @@
+{
+ "case_id": "case_588",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_219@scope_1353",
+  "ad_218@scope_1353"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_588",
+  "ad-limit_929",
+  "ad-limit_931",
+  "ad-limit_933",
+  "ad-limit_934",
+  "ad_218",
+  "ad_219",
+  "case_588",
+  "delivery_2336",
+  "delivery_2337",
+  "outcome-report_4906",
+  "outcome-report_4908",
+  "outcome-report_5272",
+  "outcome-report_5273",
+  "scope_1353",
+  "scope_1354",
+  "secondary-report_2350",
+  "secondary-report_2351"
+ ],
+ "final_row": {
+  "case_id": "case_588",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1353\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_218\",\"scope\":{\"scope_id\":\"scope_1353\"},\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.51,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1353\"},\"spend_usd\":518.14,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.57,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"value\":7.02,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_219\",\"element\":\"approved creative (keep)\",\"proposed_change\":\"Keep the delivered image and the “Shop Now” button unchanged.\",\"reference\":\"“See available sizes for the Nike Air Monarch IV before ordering.”\",\"source_id\":\"ad_219\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_588\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"media air-monarch-work-3422506447952881 → air-monarch-on-and-off-field-1362780035846833\"],\"held_fixed\":[\"eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"Offer\",\"destination\"],\"finding\":\"arm_01 (ad_218; delivery_2337): $518.14 spend, 69 qualifying outcomes ($7.51 each); 23 of 322 = 7.14% (meets the <= 10% limit). arm_02 (ad_219; delivery_2336): $518.14 spend, 93 qualifying outcomes ($5.57 each); 28 of 399 = 7.02% (meets the <= 10% limit). Only one thing differs (media air-monarch-work-3422506447952881 → air-monarch-on-and-off-field-1362780035846833), so the difference can be credited to it.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_219\",\"ad_219 with one creative edit\"],\"varied\":[\"one creative element\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and eligible air monarch iv return rate stays at or below 10% once both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_588\",\"detail\":\"cost per outcome on retained eligible air monarch iv order; budget $125; cutoff Sep 25; eligible air monarch iv return rate <= 10%\"},{\"source_id\":\"scope_1353\",\"detail\":\"Eligible placement in California (Shoppers comparing everyday trainers for walking and errands, google_display); spend cap $125.\"},{\"source_id\":\"outcome-report_5273\",\"detail\":\"California ad_218 (delivery_2337): 69 qualifying outcomes, reported Sep 25.\"},{\"source_id\":\"secondary-report_2351\",\"detail\":\"California ad_218 (delivery_2337): eligible air monarch iv return rate 23 of 322 over 7 days.\"},{\"source_id\":\"outcome-report_5272\",\"detail\":\"California ad_219 (delivery_2336): 93 qualifying outcomes, reported Sep 25.\"},{\"source_id\":\"secondary-report_2350\",\"detail\":\"California ad_219 (delivery_2336): eligible air monarch iv return rate 28 of 399 over 7 days.\"},{\"source_id\":\"ad-limit_933\",\"detail\":\"Limit in force for ad_219 in California: cap $125.\"},{\"source_id\":\"delivery_2336\",\"detail\":\"ad_219 ran in California on Jul 26 and spent $518.14.\"},{\"source_id\":\"ab-test_588\",\"detail\":\"Completed A/B comparison: media air-monarch-work-3422506447952881 → air-monarch-on-and-off-field-1362780035846833\"},{\"source_id\":\"ad_219\",\"detail\":\"Keep the delivered image and the “Shop Now” button unchanged.\"}]",
+  "rationale": "Fund $125 to ad_219 in California. ad_219 has the best cost per outcome ($5.57) with eligible air monarch iv return rate 7.02% against the <= 10% limit."
+ }
+}

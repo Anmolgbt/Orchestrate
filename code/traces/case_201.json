@@ -1,0 +1,57 @@
+{
+ "case_id": "case_201",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_41@scope_760",
+  "ad_42@scope_760",
+  "ad_42@scope_761"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_208",
+  "ad-limit_209",
+  "case_201",
+  "delivery_1476",
+  "delivery_1477",
+  "delivery_1478",
+  "outcome-report_3105",
+  "outcome-report_3107",
+  "outcome-report_3109",
+  "scope_760",
+  "scope_761",
+  "secondary-report_1545",
+  "secondary-report_1546",
+  "secondary-report_1547"
+ ],
+ "final_row": {
+  "case_id": "case_201",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_760\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_761\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "45",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_760\"},\"spend_usd\":1242.56,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.55,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.06,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_760\"},\"spend_usd\":1242.56,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.71,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_761\"},\"spend_usd\":1320.16,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":16.5,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_201\",\"detail\":\"cost per outcome on retained eligible fold8 switcher order; budget $160; cutoff Mar 25; eligible fold8 return rate <= 10%\"},{\"source_id\":\"scope_760\",\"detail\":\"Eligible placement in California (Fold8 shoppers who opened the Smart Switch guide, instagram_feed); spend cap $80.\"},{\"source_id\":\"scope_761\",\"detail\":\"Eligible placement in Texas (Fold8 shoppers who opened the Smart Switch guide, instagram_feed); spend cap $35.\"},{\"source_id\":\"outcome-report_3105\",\"detail\":\"California ad_41 (delivery_1476): 224 qualifying outcomes, reported Mar 19.\"},{\"source_id\":\"secondary-report_1545\",\"detail\":\"California ad_41 (delivery_1476): eligible fold8 return rate 84 of 1190 over 7 days.\"},{\"source_id\":\"outcome-report_3107\",\"detail\":\"California ad_42 (delivery_1477): 128 qualifying outcomes, reported Mar 19.\"},{\"source_id\":\"secondary-report_1546\",\"detail\":\"California ad_42 (delivery_1477): eligible fold8 return rate 64 of 1024 over 7 days.\"},{\"source_id\":\"outcome-report_3109\",\"detail\":\"Texas ad_42 (delivery_1478): 80 qualifying outcomes, reported Mar 19.\"},{\"source_id\":\"secondary-report_1547\",\"detail\":\"Texas ad_42 (delivery_1478): eligible fold8 return rate 75 of 1035 over 7 days.\"},{\"source_id\":\"ad-limit_208\",\"detail\":\"Limit in force for ad_41 in California: cap $80.\"},{\"source_id\":\"delivery_1476\",\"detail\":\"ad_41 ran in California on Mar 11 and spent $1,242.56.\"},{\"source_id\":\"delivery_1478\",\"detail\":\"ad_42 ran in Texas on Mar 11 and spent $1,320.16.\"}]",
+  "rationale": "Fund $80 to ad_41 in California and $35 to ad_42 in Texas. $45 stays unallocated. ad_41 has the best cost per outcome ($5.55) with eligible fold8 return rate 7.06% against the <= 10% limit."
+ }
+}

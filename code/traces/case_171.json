@@ -1,0 +1,56 @@
+{
+ "case_id": "case_171",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [
+   {
+    "requirement": "the shipped creative uses weekend retailer availability multipack video"
+   }
+  ],
+  "verify_creatives": false,
+  "notes": "rules: question-level creative requirement"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_67@scope_1151",
+  "ad_68@scope_1151"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad_67",
+  "case_171",
+  "delivery_2058",
+  "delivery_2059",
+  "outcome-report_4325",
+  "outcome-report_4327",
+  "scope_1151",
+  "scope_1152",
+  "secondary-report_2113",
+  "secondary-report_2114"
+ ],
+ "final_row": {
+  "case_id": "case_171",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1151\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1151\"},\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.6,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1151\"},\"spend_usd\":546.98,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.6,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_67\",\"element\":\"approved creative (keep)\",\"proposed_change\":\"Keep the delivered video and the “Learn more” button unchanged.\",\"reference\":\"“Getting together over the holidays?”\",\"source_id\":\"ad_67\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_171\",\"detail\":\"cost per outcome on fulfilled featured multipack order; budget $145; cutoff Dec 18; stock related cancellation rate <= 8%\"},{\"source_id\":\"scope_1151\",\"detail\":\"Eligible placement in Greater London (Adults planning drinks for a holiday gathering, facebook_feed); spend cap $145.\"},{\"source_id\":\"outcome-report_4325\",\"detail\":\"Greater London ad_67 (delivery_2058): 119 qualifying outcomes, reported Dec 9.\"},{\"source_id\":\"secondary-report_2113\",\"detail\":\"Greater London ad_67 (delivery_2058): stock related cancellation rate 21 of 420 over 3 days.\"},{\"source_id\":\"outcome-report_4327\",\"detail\":\"Greater London ad_68 (delivery_2059): 119 qualifying outcomes, reported Dec 9.\"},{\"source_id\":\"secondary-report_2114\",\"detail\":\"Greater London ad_68 (delivery_2059): stock related cancellation rate 21 of 350 over 3 days.\"},{\"source_id\":\"delivery_2058\",\"detail\":\"ad_67 ran in Greater London on Dec 4 and spent $546.98.\"},{\"source_id\":\"ad_67\",\"detail\":\"Keep the delivered video and the “Learn more” button unchanged.\"}]",
+  "rationale": "Fund $145 to ad_67 in Greater London. ad_67 has the best cost per outcome ($4.60) with stock related cancellation rate 5% against the <= 8% limit."
+ }
+}

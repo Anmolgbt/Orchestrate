@@ -1,0 +1,56 @@
+{
+ "case_id": "case_64",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [
+   {
+    "requirement": "the shipped creative uses views-without-conversions creative and copy"
+   }
+  ],
+  "verify_creatives": false,
+  "notes": "rules: question-level creative requirement"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_131@scope_1089",
+  "ad_132@scope_1089"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad_131",
+  "case_64",
+  "delivery_1971",
+  "delivery_1972",
+  "outcome-report_4142",
+  "outcome-report_4144",
+  "scope_1089",
+  "scope_1090",
+  "secondary-report_2038",
+  "secondary-report_2039"
+ ],
+ "final_row": {
+  "case_id": "case_64",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1089\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1089\"},\"spend_usd\":294.12,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.84,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1089\"},\"spend_usd\":294.12,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":6.35,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_131\",\"element\":\"approved creative (keep)\",\"proposed_change\":\"Keep the delivered image and the “Learn More” button unchanged.\",\"reference\":\"“New to LinkedIn Campaign Manager?”\",\"source_id\":\"ad_131\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_64\",\"detail\":\"cost per outcome on verified first sandbox campaign published; budget $120; cutoff Aug 27; first sandbox publish failure rate <= 10%\"},{\"source_id\":\"scope_1089\",\"detail\":\"Eligible placement in Texas (Marketing leads who have yet to publish their first sandbox ad, linkedin_feed); spend cap $120.\"},{\"source_id\":\"outcome-report_4142\",\"detail\":\"Texas ad_131 (delivery_1971): 36 qualifying outcomes, reported Nov 21.\"},{\"source_id\":\"secondary-report_2038\",\"detail\":\"Texas ad_131 (delivery_1971): first sandbox publish failure rate 16 of 204 over 3 days.\"},{\"source_id\":\"outcome-report_4144\",\"detail\":\"Texas ad_132 (delivery_1972): 36 qualifying outcomes, reported Nov 21.\"},{\"source_id\":\"secondary-report_2039\",\"detail\":\"Texas ad_132 (delivery_1972): first sandbox publish failure rate 16 of 252 over 3 days.\"},{\"source_id\":\"delivery_1971\",\"detail\":\"ad_131 ran in Texas on Nov 17 and spent $294.12.\"},{\"source_id\":\"ad_131\",\"detail\":\"Keep the delivered image and the “Learn More” button unchanged.\"}]",
+  "rationale": "Fund $120 to ad_131 in Texas. ad_131 has the best cost per outcome ($8.17) with first sandbox publish failure rate 7.84% against the <= 10% limit."
+ }
+}

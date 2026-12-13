@@ -1,0 +1,55 @@
+{
+ "case_id": "case_273",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_50@scope_1199",
+  "ad_51@scope_1199"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_273",
+  "delivery_2125",
+  "delivery_2126",
+  "delivery_2128",
+  "outcome-report_4463",
+  "outcome-report_4465",
+  "outcome-report_4469",
+  "outcome-report_4470",
+  "scope_1198",
+  "scope_1199",
+  "scope_1200",
+  "secondary-report_2173",
+  "secondary-report_2174"
+ ],
+ "final_row": {
+  "case_id": "case_273",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":5450.88,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.44,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":3786.88,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":6.52,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_273\",\"detail\":\"net value on retained eligible playset order; budget $125; cutoff Dec 20; late gift delivery rate <= 8%\"},{\"source_id\":\"scope_1199\",\"detail\":\"Eligible placement in Northeast (Playset shoppers checking delivery before the holiday, facebook_feed); spend cap $125.\"},{\"source_id\":\"outcome-report_4463\",\"detail\":\"Northeast ad_50 (delivery_2125): 288 qualifying outcomes, reported Dec 16.\"},{\"source_id\":\"secondary-report_2173\",\"detail\":\"Northeast ad_50 (delivery_2125): late gift delivery rate 32 of 720 over 3 days.\"},{\"source_id\":\"outcome-report_4465\",\"detail\":\"Northeast ad_51 (delivery_2126): 224 qualifying outcomes, reported Dec 16.\"},{\"source_id\":\"secondary-report_2174\",\"detail\":\"Northeast ad_51 (delivery_2126): late gift delivery rate 48 of 736 over 3 days.\"},{\"source_id\":\"delivery_2125\",\"detail\":\"ad_50 ran in Northeast on Dec 9 and spent $2,037.12.\"},{\"source_id\":\"delivery_2128\",\"detail\":\"Named in the request: ad_50 in scope_1198 (eligible=0) on Nov 18, $1,924 spent; not a usable benchmark: scope scope_1198 is not eligible for this booking; it does not report the qualifying event (landing_engaged_session, landing_page_session); \"}]",
+  "rationale": "Fund $125 to ad_50 in Northeast. ad_50 has the best net value ($5,450.88) with late gift delivery rate 4.44% against the <= 8% limit."
+ }
+}

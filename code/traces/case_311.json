@@ -1,0 +1,52 @@
+{
+ "case_id": "case_311",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": 8,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: minimum confirmed outcomes"
+ },
+ "excluded": {
+  "ad_131@scope_486": "primary pending"
+ },
+ "ranked": [
+  "ad_132@scope_486"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_102",
+  "case_311",
+  "delivery_1054",
+  "delivery_1055",
+  "outcome-report_2182",
+  "outcome-report_2183",
+  "scope_486",
+  "secondary-report_1123",
+  "secondary-report_1124"
+ ],
+ "final_row": {
+  "case_id": "case_311",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": "60",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_486\"},\"spend_usd\":104.7,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":7.28,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"spend_usd\":104.7,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.47,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"value\":8.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_311\",\"detail\":\"cost per outcome on verified first sandbox campaign published; budget $120; cutoff Aug 25; first sandbox publish failure rate <= 10%\"},{\"source_id\":\"scope_486\",\"detail\":\"Eligible placement in Texas (Agency buyers with a first Campaign Manager draft, linkedin_feed); spend cap $120.\"},{\"source_id\":\"outcome-report_2183\",\"detail\":\"Texas ad_131 (delivery_1054): outcome count pending (settles 2026-08-29), reported Aug 22.\"},{\"source_id\":\"secondary-report_1123\",\"detail\":\"Texas ad_131 (delivery_1054): first sandbox publish failure rate 11 of 151 over 3 days.\"},{\"source_id\":\"outcome-report_2182\",\"detail\":\"Texas ad_132 (delivery_1055): 10 qualifying outcomes, reported Aug 18.\"},{\"source_id\":\"secondary-report_1124\",\"detail\":\"Texas ad_132 (delivery_1055): first sandbox publish failure rate 7 of 86 over 3 days.\"},{\"source_id\":\"ad-limit_102\",\"detail\":\"Limit in force for ad_132 in Texas: cap $60.\"},{\"source_id\":\"delivery_1055\",\"detail\":\"ad_132 ran in Texas on Aug 14 and spent $104.70.\"}]",
+  "rationale": "Fund $60 to ad_132 in Texas. $60 stays unallocated. ad_132 has the best cost per outcome ($10.47) with first sandbox publish failure rate 8.14% against the <= 10% limit. 2 more bad event(s) in ad_132's cohort of 86 would break the limit."
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "case_id": "case_499",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_41@scope_970",
+  "ad_42@scope_971"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_392",
+  "ad-limit_393",
+  "ad-limit_395",
+  "case_499",
+  "delivery_1792",
+  "delivery_1793",
+  "outcome-report_3765",
+  "outcome-report_3767",
+  "scope_970",
+  "scope_971",
+  "secondary-report_1861",
+  "secondary-report_1862"
+ ],
+ "final_row": {
+  "case_id": "case_499",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_970\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_970\"},\"spend_usd\":1212.64,\"qualifying_outcomes\":273,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.44,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_971\"},\"spend_usd\":1212.64,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.22,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":4.88,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_499\",\"detail\":\"cost per outcome on retained eligible fold8 switcher order; budget $160; cutoff Mar 25; eligible fold8 return rate <= 10%\"},{\"source_id\":\"scope_970\",\"detail\":\"Eligible placement in California (Phone switchers checking whether their chats and photos will transfer, instagram_feed); spend cap $160.\"},{\"source_id\":\"scope_971\",\"detail\":\"Eligible placement in Texas (Phone switchers checking whether their chats and photos will transfer, instagram_feed); no scope cap.\"},{\"source_id\":\"outcome-report_3765\",\"detail\":\"California ad_41 (delivery_1792): 273 qualifying outcomes, reported Feb 20.\"},{\"source_id\":\"secondary-report_1861\",\"detail\":\"California ad_41 (delivery_1792): eligible fold8 return rate 65 of 819 over 7 days.\"},{\"source_id\":\"outcome-report_3767\",\"detail\":\"Texas ad_42 (delivery_1793): 195 qualifying outcomes, reported Feb 20.\"},{\"source_id\":\"secondary-report_1862\",\"detail\":\"Texas ad_42 (delivery_1793): eligible fold8 return rate 26 of 533 over 7 days.\"},{\"source_id\":\"ad-limit_393\",\"detail\":\"Limit in force for ad_41 in California: cap $160.\"},{\"source_id\":\"delivery_1792\",\"detail\":\"ad_41 ran in California on Feb 12 and spent $1,212.64.\"}]",
+  "rationale": "Fund $160 to ad_41 in California. ad_41 has the best cost per outcome ($4.44) with eligible fold8 return rate 7.94% against the <= 10% limit."
+ }
+}

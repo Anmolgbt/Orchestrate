@@ -1,0 +1,54 @@
+{
+ "case_id": "case_106",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_117@scope_1118",
+  "ad_118@scope_1118"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_106",
+  "delivery_2011",
+  "delivery_2012",
+  "delivery_2014",
+  "outcome-report_4225",
+  "outcome-report_4227",
+  "outcome-report_4231",
+  "outcome-report_4232",
+  "scope_1118",
+  "scope_1119",
+  "secondary-report_2074",
+  "secondary-report_2075"
+ ],
+ "final_row": {
+  "case_id": "case_106",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.15,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.02,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_106\",\"detail\":\"cost per outcome on retained eligible soundgear clips order; budget $150; cutoff Jul 18; eligible soundgear clips return rate <= 10%\"},{\"source_id\":\"scope_1118\",\"detail\":\"Eligible placement in California (Earbud shoppers looking at how Soundgear Clips fit, facebook_feed); spend cap $150.\"},{\"source_id\":\"outcome-report_4225\",\"detail\":\"California ad_117 (delivery_2011): 195 qualifying outcomes, reported Jul 14.\"},{\"source_id\":\"secondary-report_2074\",\"detail\":\"California ad_117 (delivery_2011): eligible soundgear clips return rate 29 of 348 over 7 days.\"},{\"source_id\":\"outcome-report_4227\",\"detail\":\"California ad_118 (delivery_2012): 143 qualifying outcomes, reported Jul 14.\"},{\"source_id\":\"secondary-report_2075\",\"detail\":\"California ad_118 (delivery_2012): eligible soundgear clips return rate 18 of 252 over 7 days.\"},{\"source_id\":\"delivery_2011\",\"detail\":\"ad_117 ran in California on Jul 7 and spent $1,003.99.\"},{\"source_id\":\"delivery_2014\",\"detail\":\"Named in the request: ad_122 in scope_1117 (eligible=None) on Jul 7, $338.36 spent; not a usable benchmark: peer or other-campaign scope; it does not report the qualifying event (outbound_click, retained_aeroclip_order); measurement definition: Pai\"}]",
+  "rationale": "Fund $150 to ad_117 in California. ad_117 has the best cost per outcome ($5.15) with eligible soundgear clips return rate 8.33% against the <= 10% limit."
+ }
+}

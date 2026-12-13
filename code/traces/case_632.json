@@ -1,0 +1,54 @@
+{
+ "case_id": "case_632",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_168@scope_194",
+  "ad_75@scope_194"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_632",
+  "ad_168",
+  "ad_75",
+  "case_632",
+  "delivery_625",
+  "delivery_626",
+  "outcome-report_1306",
+  "outcome-report_1308",
+  "scope_194",
+  "scope_195",
+  "secondary-report_718",
+  "secondary-report_719"
+ ],
+ "final_row": {
+  "case_id": "case_632",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.61,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":16.67,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.44,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":17.14,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_632\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Ask a participating dealer to book a Kangoo E-Tech electric test drive.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_75; delivery_625): $461.32 spend, 48 qualifying outcomes ($9.61 each); 63 of 378 = 16.67% (meets the <= 18% limit). arm_02 (ad_168; delivery_626): $461.32 spend, 104 qualifying outcomes ($4.44 each); 72 of 420 = 17.14% (meets the <= 18% limit). Only one thing differs (copy: added “Ask a participating dealer to book a Kangoo E-Tech electric test drive.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-GB.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_632\",\"detail\":\"cost per outcome on attended eligible kangoo e tech test drive; budget $155; cutoff Apr 25; dealer no show rate <= 18%\"},{\"source_id\":\"scope_194\",\"detail\":\"Eligible placement in Greater London (Small fleet buyers planning a van replacement, instagram_feed); spend cap $155.\"},{\"source_id\":\"outcome-report_1306\",\"detail\":\"Greater London ad_75 (delivery_625): 48 qualifying outcomes, reported Aug 7.\"},{\"source_id\":\"secondary-report_718\",\"detail\":\"Greater London ad_75 (delivery_625): dealer no show rate 63 of 378 over 3 days.\"},{\"source_id\":\"outcome-report_1308\",\"detail\":\"Greater London ad_168 (delivery_626): 104 qualifying outcomes, reported Aug 7.\"},{\"source_id\":\"secondary-report_719\",\"detail\":\"Greater London ad_168 (delivery_626): dealer no show rate 72 of 420 over 3 days.\"},{\"source_id\":\"delivery_626\",\"detail\":\"ad_168 ran in Greater London on Aug 1 and spent $461.32.\"},{\"source_id\":\"ab-test_632\",\"detail\":\"Completed A/B comparison: copy: added “Ask a participating dealer to book a Kangoo E-Tech electric test drive.”\"}]",
+  "rationale": "Fund $155 to ad_168 in Greater London. ad_168 has the best cost per outcome ($4.44) with dealer no show rate 17.14% against the <= 18% limit."
+ }
+}

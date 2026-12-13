@@ -1,0 +1,52 @@
+{
+ "case_id": "case_231",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_24@scope_438": "secondary 9.0% fails <= 8.0%"
+ },
+ "ranked": [
+  "ad_25@scope_438"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_231",
+  "delivery_980",
+  "delivery_981",
+  "outcome-report_2010",
+  "outcome-report_2012",
+  "scope_438",
+  "scope_439",
+  "secondary-report_1049",
+  "secondary-report_1050"
+ ],
+ "final_row": {
+  "case_id": "case_231",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_438\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_438\"},\"spend_usd\":251.19,\"qualifying_outcomes\":63,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.99,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":9.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_438\"},\"spend_usd\":251.19,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.23,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_231\",\"detail\":\"cost per outcome on unique confirmed intended guide download; budget $140; cutoff Feb 22; failed guide delivery rate <= 8%\"},{\"source_id\":\"scope_438\",\"detail\":\"Eligible placement in United States (API owners who visited the governance guide page, linkedin_feed); no scope cap.\"},{\"source_id\":\"outcome-report_2010\",\"detail\":\"United States ad_24 (delivery_980): 63 qualifying outcomes, reported Sep 2.\"},{\"source_id\":\"secondary-report_1049\",\"detail\":\"United States ad_24 (delivery_980): failed guide delivery rate 18 of 200 over 3 days.\"},{\"source_id\":\"outcome-report_2012\",\"detail\":\"United States ad_25 (delivery_981): 48 qualifying outcomes, reported Sep 2.\"},{\"source_id\":\"secondary-report_1050\",\"detail\":\"United States ad_25 (delivery_981): failed guide delivery rate 12 of 200 over 3 days.\"},{\"source_id\":\"delivery_981\",\"detail\":\"ad_25 ran in United States on Aug 30 and spent $251.19.\"}]",
+  "rationale": "Fund $140 to ad_25 in United States. ad_25 has the best cost per outcome ($5.23) with failed guide delivery rate 6% against the <= 8% limit. Not funded: ad_24 in United States (secondary 9.0% fails <= 8.0%)."
+ }
+}

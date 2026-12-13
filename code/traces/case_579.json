@@ -1,0 +1,60 @@
+{
+ "case_id": "case_579",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_210@scope_1342",
+  "ad_211@scope_1342"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_579",
+  "ad-limit_881",
+  "ad-limit_883",
+  "ad-limit_885",
+  "ad-limit_886",
+  "ad_210",
+  "ad_211",
+  "case_579",
+  "delivery_2322",
+  "delivery_2323",
+  "outcome-report_4877",
+  "outcome-report_4879",
+  "outcome-report_5256",
+  "outcome-report_5257",
+  "scope_1342",
+  "scope_1343",
+  "secondary-report_2338",
+  "secondary-report_2339"
+ ],
+ "final_row": {
+  "case_id": "case_579",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1342\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1342\"},\"spend_usd\":558.46,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1342\"},\"spend_usd\":558.46,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.21,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.56,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_210\",\"element\":\"approved creative (keep)\",\"proposed_change\":\"Keep the delivered image and the “Download” button unchanged.\",\"reference\":\"“Download the assigned Postman guide to managing API sprawl.”\",\"source_id\":\"ad_210\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_579\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"media api-platform-guide-908447204974668 → api-platform-finserv-guide-4126846444292440\"],\"held_fixed\":[\"eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\"],\"finding\":\"arm_01 (ad_211; delivery_2322): $558.46 spend, 68 qualifying outcomes ($8.21 each); 20 of 360 = 5.56% (meets the <= 8% limit). arm_02 (ad_210; delivery_2323): $558.46 spend, 92 qualifying outcomes ($6.07 each); 17 of 289 = 5.88% (meets the <= 8% limit). Only one thing differs (media api-platform-guide-908447204974668 → api-platform-finserv-guide-4126846444292440), so the difference can be credited to it.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_210\",\"ad_210 with one creative edit\"],\"varied\":[\"one creative element\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and failed guide delivery rate stays at or below 8% once both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_579\",\"detail\":\"cost per outcome on unique confirmed intended guide download; budget $140; cutoff Feb 20; failed guide delivery rate <= 8%\"},{\"source_id\":\"scope_1342\",\"detail\":\"Eligible placement in United States (Engineering managers planning an API governance review, linkedin_feed); spend cap $140.\"},{\"source_id\":\"outcome-report_5257\",\"detail\":\"United States ad_210 (delivery_2323): 92 qualifying outcomes, reported Feb 20.\"},{\"source_id\":\"secondary-report_2339\",\"detail\":\"United States ad_210 (delivery_2323): failed guide delivery rate 17 of 289 over 3 days.\"},{\"source_id\":\"outcome-report_5256\",\"detail\":\"United States ad_211 (delivery_2322): 68 qualifying outcomes, reported Feb 20.\"},{\"source_id\":\"secondary-report_2338\",\"detail\":\"United States ad_211 (delivery_2322): failed guide delivery rate 20 of 360 over 3 days.\"},{\"source_id\":\"ad-limit_886\",\"detail\":\"Limit in force for ad_210 in United States: cap $140.\"},{\"source_id\":\"delivery_2323\",\"detail\":\"ad_210 ran in United States on Nov 21 and spent $558.46.\"},{\"source_id\":\"ab-test_579\",\"detail\":\"Completed A/B comparison: media api-platform-guide-908447204974668 → api-platform-finserv-guide-4126846444292440\"},{\"source_id\":\"ad_210\",\"detail\":\"Keep the delivered image and the “Download” button unchanged.\"}]",
+  "rationale": "Fund $140 to ad_210 in United States. ad_210 has the best cost per outcome ($6.07) with failed guide delivery rate 5.88% against the <= 8% limit."
+ }
+}

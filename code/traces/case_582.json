@@ -1,0 +1,55 @@
+{
+ "case_id": "case_582",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_72@scope_1347",
+  "ad_71@scope_1348"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_582",
+  "delivery_2328",
+  "delivery_2329",
+  "delivery_2331",
+  "outcome-report_4889",
+  "outcome-report_4891",
+  "outcome-report_4895",
+  "scope_1346",
+  "scope_1347",
+  "scope_1348",
+  "scope_1349",
+  "secondary-report_2344",
+  "secondary-report_2345"
+ ],
+ "final_row": {
+  "case_id": "case_582",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1347\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1347\"},\"spend_usd\":337.76,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.63,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.5,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1348\"},\"spend_usd\":337.76,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.68,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_582\",\"detail\":\"cost per outcome on verified eligible in store purchase; budget $150; cutoff May 23; invalid campaign code rate <= 10%\"},{\"source_id\":\"scope_1347\",\"detail\":\"Eligible placement in Parbhani (People checking directions to the local Amul parlour, facebook_feed); spend cap $150.\"},{\"source_id\":\"scope_1348\",\"detail\":\"Eligible placement in Nashik (People checking directions to the local Amul parlour, facebook_feed); spend cap $150.\"},{\"source_id\":\"outcome-report_4889\",\"detail\":\"Parbhani ad_72 (delivery_2328): 60 qualifying outcomes, reported May 15.\"},{\"source_id\":\"secondary-report_2344\",\"detail\":\"Parbhani ad_72 (delivery_2328): invalid campaign code rate 12 of 160 over 3 days.\"},{\"source_id\":\"outcome-report_4891\",\"detail\":\"Nashik ad_71 (delivery_2329): 44 qualifying outcomes, reported May 15.\"},{\"source_id\":\"secondary-report_2345\",\"detail\":\"Nashik ad_71 (delivery_2329): invalid campaign code rate 20 of 260 over 3 days.\"},{\"source_id\":\"delivery_2328\",\"detail\":\"ad_72 ran in Parbhani on May 12 and spent $337.76.\"},{\"source_id\":\"delivery_2331\",\"detail\":\"Named in the request: ad_72 in scope_1346 (eligible=0) on Apr 21, $319 spent; not a usable benchmark: scope scope_1346 is not eligible for this booking; it does not report the qualifying event (outbound_click); measurement definition: Paid ou\"}]",
+  "rationale": "Fund $150 to ad_72 in Parbhani. ad_72 has the best cost per outcome ($5.63) with invalid campaign code rate 7.5% against the <= 10% limit."
+ }
+}

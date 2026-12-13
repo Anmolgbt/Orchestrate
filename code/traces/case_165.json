@@ -1,0 +1,62 @@
+{
+ "case_id": "case_165",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [
+   {
+    "ads": [
+     "ad_135",
+     "ad_136"
+    ],
+    "cap_usd": 125.0
+   }
+  ],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: shared cap in force at the cutoff"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_135@scope_1388",
+  "ad_136@scope_1389"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_501",
+  "ad-limit_502",
+  "ad-limit_503",
+  "case_165",
+  "delivery_2385",
+  "delivery_2386",
+  "outcome-report_5006",
+  "outcome-report_5008",
+  "scope_1388",
+  "scope_1389",
+  "secondary-report_2396",
+  "secondary-report_2397"
+ ],
+ "final_row": {
+  "case_id": "case_165",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"allocation_usd\":53}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"spend_usd\":438.06,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.56,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"spend_usd\":438.06,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.3,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"value\":10.47,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_135\",\"ad_135 with the proposed edit\"],\"varied\":[\"should the ad show a passing test result before the demo preview\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and first exercise test failure rate stays at or below 12% once both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_165\",\"detail\":\"cost per outcome on first submitted review of passing agent change; budget $125; cutoff Oct 6; first exercise test failure rate <= 12%\"},{\"source_id\":\"scope_1388\",\"detail\":\"Eligible placement in Northeast (Developers setting up the assigned Cursor starter repo, linkedin_feed); spend cap $125.\"},{\"source_id\":\"scope_1389\",\"detail\":\"Eligible placement in West Coast (Developers setting up the assigned Cursor starter repo, linkedin_feed); spend cap $125.\"},{\"source_id\":\"outcome-report_5006\",\"detail\":\"Northeast ad_135 (delivery_2385): 96 qualifying outcomes, reported Aug 30.\"},{\"source_id\":\"secondary-report_2396\",\"detail\":\"Northeast ad_135 (delivery_2385): first exercise test failure rate 46 of 506 over 3 days.\"},{\"source_id\":\"outcome-report_5008\",\"detail\":\"West Coast ad_136 (delivery_2386): 60 qualifying outcomes, reported Aug 30.\"},{\"source_id\":\"secondary-report_2397\",\"detail\":\"West Coast ad_136 (delivery_2386): first exercise test failure rate 27 of 258 over 3 days.\"},{\"source_id\":\"ad-limit_502\",\"detail\":\"Limit in force for ad_135 in Northeast: cap $72.\"},{\"source_id\":\"delivery_2385\",\"detail\":\"ad_135 ran in Northeast on Aug 26 and spent $438.06.\"},{\"source_id\":\"ad-limit_503\",\"detail\":\"Limit in force for ad_136 in West Coast: cap $53.\"},{\"source_id\":\"delivery_2386\",\"detail\":\"ad_136 ran in West Coast on Aug 26 and spent $438.06.\"}]",
+  "rationale": "Fund $72 to ad_135 in Northeast and $53 to ad_136 in West Coast. ad_135 has the best cost per outcome ($4.56) with first exercise test failure rate 9.09% against the <= 12% limit."
+ }
+}

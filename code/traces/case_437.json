@@ -1,0 +1,55 @@
+{
+ "case_id": "case_437",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_183@scope_237": "secondary pending"
+ },
+ "ranked": [
+  "ad_127@scope_237"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_437",
+  "ad_127",
+  "ad_183",
+  "case_437",
+  "delivery_690",
+  "delivery_691",
+  "outcome-report_1436",
+  "outcome-report_1438",
+  "scope_237",
+  "scope_238",
+  "secondary-report_787",
+  "secondary-report_788"
+ ],
+ "final_row": {
+  "case_id": "case_437",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_237\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_237\"},\"spend_usd\":652.88,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.83,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":8.79,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_183\",\"scope\":{\"scope_id\":\"scope_237\"},\"spend_usd\":652.88,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.55,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":null,\"status\":\"pending\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_437\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Look for the Affogato Creme Bar in your retailer’s current stock.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_127; delivery_690): $652.88 spend, 112 qualifying outcomes ($5.83 each); 64 of 728 = 8.79% (meets the <= 10% limit). arm_02 (ad_183; delivery_691): $652.88 spend, 184 qualifying outcomes ($3.55 each); secondary pending. Only one thing differs (copy: added “Look for the Affogato Creme Bar in your retailer’s current stock.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_437\",\"detail\":\"cost per outcome on retained order with featured creme bar; budget $160; cutoff May 8; featured bar substitution rate <= 10%\"},{\"source_id\":\"scope_237\",\"detail\":\"Eligible placement in Northeast (Shoppers looking for Creme Bars at participating retailers, facebook_feed); spend cap $160.\"},{\"source_id\":\"outcome-report_1436\",\"detail\":\"Northeast ad_127 (delivery_690): 112 qualifying outcomes, reported May 2.\"},{\"source_id\":\"secondary-report_787\",\"detail\":\"Northeast ad_127 (delivery_690): featured bar substitution rate 64 of 728 over 3 days.\"},{\"source_id\":\"outcome-report_1438\",\"detail\":\"Northeast ad_183 (delivery_691): 184 qualifying outcomes, reported May 2.\"},{\"source_id\":\"secondary-report_788\",\"detail\":\"Northeast ad_183 (delivery_691): featured bar substitution rate pending, expected May 13.\"},{\"source_id\":\"delivery_690\",\"detail\":\"ad_127 ran in Northeast on Apr 25 and spent $652.88.\"},{\"source_id\":\"ab-test_437\",\"detail\":\"Completed A/B comparison: copy: added “Look for the Affogato Creme Bar in your retailer’s current stock.”\"}]",
+  "rationale": "Fund $160 to ad_127 in Northeast. ad_127 has the best cost per outcome ($5.83) with featured bar substitution rate 8.79% against the <= 10% limit. Not funded: ad_183 in Northeast (secondary pending)."
+ }
+}

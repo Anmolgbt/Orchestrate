@@ -1,0 +1,54 @@
+{
+ "case_id": "case_640",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_189@scope_1458",
+  "ad_85@scope_1458"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_640",
+  "ad_189",
+  "ad_85",
+  "case_640",
+  "delivery_2476",
+  "delivery_2477",
+  "outcome-report_5188",
+  "outcome-report_5190",
+  "scope_1458",
+  "scope_1459",
+  "secondary-report_2487",
+  "secondary-report_2488"
+ ],
+ "final_row": {
+  "case_id": "case_640",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_189\",\"scope\":{\"scope_id\":\"scope_1458\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1458\"},\"spend_usd\":706.79,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.21,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_189\",\"scope\":{\"scope_id\":\"scope_1458\"},\"spend_usd\":706.79,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.61,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"value\":9.09,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_640\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy translated: Latin-script text → Telugu-script text\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"destination\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_85; delivery_2476): $706.79 spend, 98 qualifying outcomes ($7.21 each); 60 of 660 = 9.09% (meets the <= 10% limit). arm_02 (ad_189; delivery_2477): $706.79 spend, 196 qualifying outcomes ($3.61 each); 77 of 847 = 9.09% (meets the <= 10% limit). Only one thing differs (copy translated: Latin-script text → Telugu-script text), so the difference can be credited to it. Copy scripts: Latin, Telugu; audience language setting: te-IN.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_640\",\"detail\":\"cost per outcome on first paid delivered eligible app order; budget $120; cutoff Nov 20; first order delivery failure rate <= 10%\"},{\"source_id\":\"scope_1458\",\"detail\":\"Eligible placement in Hyderabad (New Flipkart app shoppers checking PIN-code delivery (Telugu preferred), instagram_feed); spend cap $120.\"},{\"source_id\":\"outcome-report_5188\",\"detail\":\"Hyderabad ad_85 (delivery_2476): 98 qualifying outcomes, reported Oct 16.\"},{\"source_id\":\"secondary-report_2487\",\"detail\":\"Hyderabad ad_85 (delivery_2476): first order delivery failure rate 60 of 660 over 3 days.\"},{\"source_id\":\"outcome-report_5190\",\"detail\":\"Hyderabad ad_189 (delivery_2477): 196 qualifying outcomes, reported Oct 16.\"},{\"source_id\":\"secondary-report_2488\",\"detail\":\"Hyderabad ad_189 (delivery_2477): first order delivery failure rate 77 of 847 over 3 days.\"},{\"source_id\":\"delivery_2477\",\"detail\":\"ad_189 ran in Hyderabad on Oct 11 and spent $706.79.\"},{\"source_id\":\"ab-test_640\",\"detail\":\"Completed A/B comparison: copy translated: Latin-script text → Telugu-script text\"}]",
+  "rationale": "Fund $120 to ad_189 in Hyderabad. ad_189 has the best cost per outcome ($3.61) with first order delivery failure rate 9.09% against the <= 10% limit."
+ }
+}

@@ -1,0 +1,7 @@
+anthropic>=2.20.0
+openai>=3.60
+pillow>=10.0
+pytest>=8.0
+jsonschema>=4.0
+# Optional: faster-whisper>=1.0 adds audio transcripts to the creative index (weights download from Hugging Face).
+# System tools (not pip): ffmpeg and ffprobe on PATH, used for video frame extraction.

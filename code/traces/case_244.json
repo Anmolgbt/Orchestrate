@@ -1,0 +1,54 @@
+{
+ "case_id": "case_244",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_150@scope_146",
+  "ad_24@scope_146"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_244",
+  "ad_150",
+  "ad_24",
+  "case_244",
+  "delivery_552",
+  "delivery_553",
+  "outcome-report_1160",
+  "outcome-report_1162",
+  "scope_146",
+  "scope_147",
+  "secondary-report_642",
+  "secondary-report_643"
+ ],
+ "final_row": {
+  "case_id": "case_244",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.73,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":7.45,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.1,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.84,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_244\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Find out who owns each API before your next platform review.”\",\"CTA “Download” → “Learn More”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"arm_01 (ad_24; delivery_552): $484.32 spend, 72 qualifying outcomes ($6.73 each); 28 of 376 = 7.45% (meets the <= 8% limit). arm_02 (ad_150; delivery_553): $484.32 spend, 156 qualifying outcomes ($3.10 each); 40 of 585 = 6.84% (meets the <= 8% limit). The arms differ in copy: added “Find out who owns each API before your next platform review.”; CTA “Download” → “Learn More”. More than one element changed, so the result compares the whole ads and no single element can be credited. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_244\",\"detail\":\"cost per outcome on unique confirmed intended guide download; budget $140; cutoff Feb 21; failed guide delivery rate <= 8%\"},{\"source_id\":\"scope_146\",\"detail\":\"Eligible placement in United States (Platform engineering leads reviewing API ownership, linkedin_feed); spend cap $140.\"},{\"source_id\":\"outcome-report_1160\",\"detail\":\"United States ad_24 (delivery_552): 72 qualifying outcomes, reported Jan 19.\"},{\"source_id\":\"secondary-report_642\",\"detail\":\"United States ad_24 (delivery_552): failed guide delivery rate 28 of 376 over 3 days.\"},{\"source_id\":\"outcome-report_1162\",\"detail\":\"United States ad_150 (delivery_553): 156 qualifying outcomes, reported Jan 19.\"},{\"source_id\":\"secondary-report_643\",\"detail\":\"United States ad_150 (delivery_553): failed guide delivery rate 40 of 585 over 3 days.\"},{\"source_id\":\"delivery_553\",\"detail\":\"ad_150 ran in United States on Jan 16 and spent $484.32.\"},{\"source_id\":\"ab-test_244\",\"detail\":\"Completed A/B comparison: copy: added “Find out who owns each API before your next platform review.”; CTA “Download” → “Learn More”\"}]",
+  "rationale": "Fund $140 to ad_150 in United States. ad_150 has the best cost per outcome ($3.10) with failed guide delivery rate 6.84% against the <= 8% limit."
+ }
+}

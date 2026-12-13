@@ -1,0 +1,54 @@
+{
+ "case_id": "case_378",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_175@scope_215",
+  "ad_102@scope_215"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_378",
+  "ad_102",
+  "ad_175",
+  "case_378",
+  "delivery_657",
+  "delivery_658",
+  "outcome-report_1370",
+  "outcome-report_1372",
+  "scope_215",
+  "scope_216",
+  "secondary-report_752",
+  "secondary-report_753"
+ ],
+ "final_row": {
+  "case_id": "case_378",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_175\",\"scope\":{\"scope_id\":\"scope_215\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_215\"},\"spend_usd\":637.14,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.6,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_175\",\"scope\":{\"scope_id\":\"scope_215\"},\"spend_usd\":637.14,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.93,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_378\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Picking up one tiramisu tea? Check which drinks your shop has available.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_102; delivery_657): $637.14 spend, 78 qualifying outcomes ($8.17 each); 35 of 530 = 6.6% (meets the <= 8% limit). arm_02 (ad_175; delivery_658): $637.14 spend, 162 qualifying outcomes ($3.93 each); 40 of 540 = 7.41% (meets the <= 8% limit). Only one thing differs (copy: added “Picking up one tiramisu tea? Check which drinks your shop has available.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_378\",\"detail\":\"cost per outcome on fulfilled paid featured tiramisu drink order; budget $135; cutoff Jul 25; paid pickup cancellation rate <= 8%\"},{\"source_id\":\"scope_215\",\"detail\":\"Eligible placement in Los Angeles (Customers near participating shops browsing tiramisu tea, instagram_feed); spend cap $135.\"},{\"source_id\":\"outcome-report_1370\",\"detail\":\"Los Angeles ad_102 (delivery_657): 78 qualifying outcomes, reported Jul 15.\"},{\"source_id\":\"secondary-report_752\",\"detail\":\"Los Angeles ad_102 (delivery_657): paid pickup cancellation rate 35 of 530 over 3 days.\"},{\"source_id\":\"outcome-report_1372\",\"detail\":\"Los Angeles ad_175 (delivery_658): 162 qualifying outcomes, reported Jul 15.\"},{\"source_id\":\"secondary-report_753\",\"detail\":\"Los Angeles ad_175 (delivery_658): paid pickup cancellation rate 40 of 540 over 3 days.\"},{\"source_id\":\"delivery_658\",\"detail\":\"ad_175 ran in Los Angeles on Jul 12 and spent $637.14.\"},{\"source_id\":\"ab-test_378\",\"detail\":\"Completed A/B comparison: copy: added “Picking up one tiramisu tea? Check which drinks your shop has available.”\"}]",
+  "rationale": "Fund $135 to ad_175 in Los Angeles. ad_175 has the best cost per outcome ($3.93) with paid pickup cancellation rate 7.41% against the <= 8% limit."
+ }
+}

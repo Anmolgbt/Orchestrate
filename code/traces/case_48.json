@@ -1,0 +1,54 @@
+{
+ "case_id": "case_48",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_160@scope_173",
+  "ad_54@scope_173"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_48",
+  "ad_160",
+  "ad_54",
+  "case_48",
+  "delivery_593",
+  "delivery_594",
+  "outcome-report_1242",
+  "outcome-report_1244",
+  "scope_173",
+  "scope_174",
+  "secondary-report_685",
+  "secondary-report_686"
+ ],
+ "final_row": {
+  "case_id": "case_48",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_173\"},\"spend_usd\":342.36,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.78,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":18.75,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"spend_usd\":342.36,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.42,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"value\":19.2,\"status\":\"confirmed\",\"limit\":20.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_48\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “See which team owns a charge before your next AI-spend review.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_54; delivery_593): $342.36 spend, 44 qualifying outcomes ($7.78 each); 33 of 176 = 18.75% (meets the <= 20% limit). arm_02 (ad_160; delivery_594): $342.36 spend, 100 qualifying outcomes ($3.42 each); 24 of 125 = 19.2% (meets the <= 20% limit). Only one thing differs (copy: added “See which team owns a charge before your next AI-spend review.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_48\",\"detail\":\"cost per outcome on attended qualified token spend demo; budget $130; cutoff Jan 16; qualified demo no show rate <= 20%\"},{\"source_id\":\"scope_173\",\"detail\":\"Eligible placement in Northeast (Finance leads trying to trace AI charges to teams, linkedin_feed); spend cap $130.\"},{\"source_id\":\"outcome-report_1242\",\"detail\":\"Northeast ad_54 (delivery_593): 44 qualifying outcomes, reported Oct 18.\"},{\"source_id\":\"secondary-report_685\",\"detail\":\"Northeast ad_54 (delivery_593): qualified demo no show rate 33 of 176 over 3 days.\"},{\"source_id\":\"outcome-report_1244\",\"detail\":\"Northeast ad_160 (delivery_594): 100 qualifying outcomes, reported Oct 18.\"},{\"source_id\":\"secondary-report_686\",\"detail\":\"Northeast ad_160 (delivery_594): qualified demo no show rate 24 of 125 over 3 days.\"},{\"source_id\":\"delivery_594\",\"detail\":\"ad_160 ran in Northeast on Oct 13 and spent $342.36.\"},{\"source_id\":\"ab-test_48\",\"detail\":\"Completed A/B comparison: copy: added “See which team owns a charge before your next AI-spend review.”\"}]",
+  "rationale": "Fund $130 to ad_160 in Northeast. ad_160 has the best cost per outcome ($3.42) with qualified demo no show rate 19.2% against the <= 20% limit. 2 more bad event(s) in ad_160's cohort of 125 would break the limit."
+ }
+}

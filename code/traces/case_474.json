@@ -1,0 +1,54 @@
+{
+ "case_id": "case_474",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_182@scope_231",
+  "ad_123@scope_231"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_474",
+  "ad_123",
+  "ad_182",
+  "case_474",
+  "delivery_681",
+  "delivery_682",
+  "outcome-report_1418",
+  "outcome-report_1420",
+  "scope_231",
+  "scope_232",
+  "secondary-report_777",
+  "secondary-report_778"
+ ],
+ "final_row": {
+  "case_id": "case_474",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":3725.68,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":6.61,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":6749.68,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":7.53,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_474\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Check availability for the Coastal Collection open earbuds first.”\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"arm_01 (ad_123; delivery_681): $642.32 spend, 104 qualifying outcomes ($6.18 each); 40 of 605 = 6.61% (meets the <= 8% limit). arm_02 (ad_182; delivery_682): $642.32 spend, 176 qualifying outcomes ($3.65 each); 56 of 744 = 7.53% (meets the <= 8% limit). Only one thing differs (copy: added “Check availability for the Coastal Collection open earbuds first.”), so the difference can be credited to it. Copy scripts: Latin; audience language setting: en-US.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_474\",\"detail\":\"net value on retained eligible coastal collection order; budget $155; cutoff Jun 20; coastal collection return rate <= 8%\"},{\"source_id\":\"scope_231\",\"detail\":\"Eligible placement in New York (Shoppers looking for Bose Coastal Collection stock, instagram_feed); spend cap $155.\"},{\"source_id\":\"outcome-report_1418\",\"detail\":\"New York ad_123 (delivery_681): 104 qualifying outcomes, reported Jun 11.\"},{\"source_id\":\"secondary-report_777\",\"detail\":\"New York ad_123 (delivery_681): coastal collection return rate 40 of 605 over 7 days.\"},{\"source_id\":\"outcome-report_1420\",\"detail\":\"New York ad_182 (delivery_682): 176 qualifying outcomes, reported Jun 11.\"},{\"source_id\":\"secondary-report_778\",\"detail\":\"New York ad_182 (delivery_682): coastal collection return rate 56 of 744 over 7 days.\"},{\"source_id\":\"delivery_682\",\"detail\":\"ad_182 ran in New York on Jun 3 and spent $642.32.\"},{\"source_id\":\"ab-test_474\",\"detail\":\"Completed A/B comparison: copy: added “Check availability for the Coastal Collection open earbuds first.”\"}]",
+  "rationale": "Fund $155 to ad_182 in New York. ad_182 has the best net value ($6,749.68) with coastal collection return rate 7.53% against the <= 8% limit."
+ }
+}

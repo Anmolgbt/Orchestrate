@@ -1,0 +1,58 @@
+{
+ "case_id": "case_219",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_13@scope_137",
+  "ad_146@scope_137"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ab-test_219",
+  "ad_13",
+  "ad_146",
+  "case_219",
+  "delivery_539",
+  "delivery_540",
+  "delivery_541",
+  "outcome-report_1134",
+  "outcome-report_1136",
+  "outcome-report_1138",
+  "scope_137",
+  "scope_138",
+  "scope_139",
+  "secondary-report_629",
+  "secondary-report_630",
+  "secondary-report_631"
+ ],
+ "final_row": {
+  "case_id": "case_219",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"spend_usd\":880.16,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.46,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.73,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_146\",\"scope\":{\"scope_id\":\"scope_137\"},\"spend_usd\":528.08,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":11.0,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_219\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"copy: added “Choose a pickup time in the Starbucks app before you leave.”\",\"assignment: arm_02 also pooled scope_139 (eligible=0)\"],\"held_fixed\":[],\"finding\":\"arm_01 (ad_13; delivery_539): $880.16 spend, 104 qualifying outcomes ($8.46 each); 88 of 1008 = 8.73% (meets the <= 10% limit). arm_02 (ad_146; delivery_540, delivery_541): $880.16 spend, 192 qualifying outcomes ($4.58 each); 64 of 720 = 8.89% (meets the <= 10% limit). The arms differ in copy: added “Choose a pickup time in the Starbucks app before you leave.”; assignment: arm_02 also pooled scope_139 (eligible=0). More than one element changed, so the result compares the whole ads and no single element can be credited. Copy scripts: Latin; audience language setting: en-US. Clean pool on the scopes both arms share: arm_01 (ad_13; delivery_539): $880.16 spend, 104 qualifying outcomes ($8.46 each); 88 of 1008 = 8.73% (meets the <= 10% limit). arm_02 (ad_146; delivery_540): $528.08 spend, 48 qualifying outcomes ($11 each); 32 of 400 = 8% (meets the <= 10% limit). The assignment was not clean, so the test needs a clean rerun before any credit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_219\",\"detail\":\"cost per outcome on first fulfilled attributed app order; budget $130; cutoff Jun 5; seven day uninstall rate <= 10%\"},{\"source_id\":\"scope_137\",\"detail\":\"Eligible placement in Seattle (iPhone users browsing pickup at nearby Starbucks stores, facebook_feed); spend cap $130.\"},{\"source_id\":\"outcome-report_1134\",\"detail\":\"Seattle ad_13 (delivery_539): 104 qualifying outcomes, reported Dec 8.\"},{\"source_id\":\"secondary-report_629\",\"detail\":\"Seattle ad_13 (delivery_539): seven day uninstall rate 88 of 1008 over 7 days.\"},{\"source_id\":\"outcome-report_1136\",\"detail\":\"Seattle ad_146 (delivery_540): 48 qualifying outcomes, reported Dec 8.\"},{\"source_id\":\"secondary-report_630\",\"detail\":\"Seattle ad_146 (delivery_540): seven day uninstall rate 32 of 400 over 7 days.\"},{\"source_id\":\"delivery_539\",\"detail\":\"ad_13 ran in Seattle on Dec 4 and spent $880.16.\"},{\"source_id\":\"ab-test_219\",\"detail\":\"Completed A/B comparison: copy: added “Choose a pickup time in the Starbucks app before you leave.”; assignment: arm_02 also pooled scope_139 (eligible=0)\"}]",
+  "rationale": "Fund $130 to ad_13 in Seattle. ad_13 has the best cost per outcome ($8.46) with seven day uninstall rate 8.73% against the <= 10% limit."
+ }
+}

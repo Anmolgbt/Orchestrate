@@ -1,0 +1,52 @@
+{
+ "case_id": "case_129",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": 9,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: minimum confirmed outcomes"
+ },
+ "excluded": {
+  "ad_24@scope_383": "primary pending"
+ },
+ "ranked": [
+  "ad_25@scope_383"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_84",
+  "case_129",
+  "delivery_896",
+  "delivery_897",
+  "outcome-report_1819",
+  "outcome-report_1820",
+  "scope_383",
+  "secondary-report_965",
+  "secondary-report_966"
+ ],
+ "final_row": {
+  "case_id": "case_129",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_383\"},\"allocation_usd\":70}]",
+  "unallocated_budget_usd": "70",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_383\"},\"spend_usd\":108.27,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.83,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_383\"},\"spend_usd\":108.27,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.84,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.83,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_129\",\"detail\":\"cost per outcome on unique confirmed intended guide download; budget $140; cutoff Feb 18; failed guide delivery rate <= 8%\"},{\"source_id\":\"scope_383\",\"detail\":\"Eligible placement in United States (Platform leads building a shortlist for their API catalog, instagram_feed); spend cap $140.\"},{\"source_id\":\"outcome-report_1820\",\"detail\":\"United States ad_24 (delivery_896): outcome count pending (settles 2026-02-22), reported Feb 15.\"},{\"source_id\":\"secondary-report_965\",\"detail\":\"United States ad_24 (delivery_896): failed guide delivery rate 7 of 120 over 3 days.\"},{\"source_id\":\"outcome-report_1819\",\"detail\":\"United States ad_25 (delivery_897): 11 qualifying outcomes, reported Feb 10.\"},{\"source_id\":\"secondary-report_966\",\"detail\":\"United States ad_25 (delivery_897): failed guide delivery rate 6 of 103 over 3 days.\"},{\"source_id\":\"ad-limit_84\",\"detail\":\"Limit in force for ad_25 in United States: cap $70.\"},{\"source_id\":\"delivery_897\",\"detail\":\"ad_25 ran in United States on Feb 7 and spent $108.27.\"}]",
+  "rationale": "Fund $70 to ad_25 in United States. $70 stays unallocated. ad_25 has the best cost per outcome ($9.84) with failed guide delivery rate 5.83% against the <= 8% limit. 3 more bad event(s) in ad_25's cohort of 103 would break the limit."
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "case_id": "case_364",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_123@scope_1258",
+  "ad_124@scope_1258"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_364",
+  "delivery_2204",
+  "delivery_2205",
+  "delivery_2207",
+  "outcome-report_4631",
+  "outcome-report_4633",
+  "outcome-report_4637",
+  "outcome-report_4638",
+  "scope_1257",
+  "scope_1258",
+  "scope_1259",
+  "secondary-report_2236",
+  "secondary-report_2237"
+ ],
+ "final_row": {
+  "case_id": "case_364",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1258\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1258\"},\"spend_usd\":1148.28,\"qualifying_outcomes\":266,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":10023.72,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":4.55,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1258\"},\"spend_usd\":1148.28,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":7671.72,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":6.35,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_364\",\"detail\":\"net value on retained eligible coastal collection order; budget $155; cutoff Jun 21; coastal collection return rate <= 8%\"},{\"source_id\":\"scope_1258\",\"detail\":\"Eligible placement in New York (Audio shoppers comparing available Coastal Collection colors, facebook_feed); spend cap $155.\"},{\"source_id\":\"outcome-report_4631\",\"detail\":\"New York ad_123 (delivery_2204): 266 qualifying outcomes, reported Jun 18.\"},{\"source_id\":\"secondary-report_2236\",\"detail\":\"New York ad_123 (delivery_2204): coastal collection return rate 25 of 550 over 7 days.\"},{\"source_id\":\"outcome-report_4633\",\"detail\":\"New York ad_124 (delivery_2205): 210 qualifying outcomes, reported Jun 18.\"},{\"source_id\":\"secondary-report_2237\",\"detail\":\"New York ad_124 (delivery_2205): coastal collection return rate 40 of 630 over 7 days.\"},{\"source_id\":\"delivery_2204\",\"detail\":\"ad_123 ran in New York on Jun 10 and spent $1,148.28.\"},{\"source_id\":\"delivery_2207\",\"detail\":\"Named in the request: ad_123 in scope_1257 (eligible=0) on May 20, $1,084.44 spent; not a usable benchmark: scope scope_1257 is not eligible for this booking; it does not report the qualifying event (landing_engaged_session, landing_page_session); \"}]",
+  "rationale": "Fund $155 to ad_123 in New York. ad_123 has the best net value ($10,023.72) with coastal collection return rate 4.55% against the <= 8% limit."
+ }
+}

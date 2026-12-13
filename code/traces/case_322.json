@@ -1,0 +1,51 @@
+{
+ "case_id": "case_322",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_102@scope_488",
+  "ad_101@scope_488"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_322",
+  "delivery_1058",
+  "delivery_1059",
+  "outcome-report_2191",
+  "outcome-report_2193",
+  "scope_488",
+  "scope_489",
+  "secondary-report_1127",
+  "secondary-report_1128"
+ ],
+ "final_row": {
+  "case_id": "case_322",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_488\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_488\"},\"spend_usd\":1002.1,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.69,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_488\"},\"spend_usd\":1002.1,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.34,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_322\",\"detail\":\"cost per outcome on fulfilled paid featured tiramisu drink order; budget $135; cutoff Jul 26; paid pickup cancellation rate <= 8%\"},{\"source_id\":\"scope_488\",\"detail\":\"Eligible placement in Los Angeles (Customers who viewed tiramisu tea at a participating shop, facebook_feed); spend cap $135.\"},{\"source_id\":\"outcome-report_2193\",\"detail\":\"Los Angeles ad_101 (delivery_1059): 176 qualifying outcomes, reported Jul 15.\"},{\"source_id\":\"secondary-report_1128\",\"detail\":\"Los Angeles ad_101 (delivery_1059): paid pickup cancellation rate 54 of 900 over 3 days.\"},{\"source_id\":\"outcome-report_2191\",\"detail\":\"Los Angeles ad_102 (delivery_1058): 231 qualifying outcomes, reported Jul 15.\"},{\"source_id\":\"secondary-report_1127\",\"detail\":\"Los Angeles ad_102 (delivery_1058): paid pickup cancellation rate 70 of 875 over 3 days.\"},{\"source_id\":\"delivery_1058\",\"detail\":\"ad_102 ran in Los Angeles on Jul 12 and spent $1,002.10.\"}]",
+  "rationale": "Fund $135 to ad_102 in Los Angeles. ad_102 has the best cost per outcome ($4.34) with paid pickup cancellation rate 8% against the <= 8% limit. 1 more bad event(s) in ad_102's cohort of 875 would break the limit."
+ }
+}

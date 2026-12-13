@@ -1,0 +1,57 @@
+{
+ "case_id": "case_37",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_98@scope_655",
+  "ad_97@scope_655",
+  "ad_98@scope_656"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_131",
+  "ad-limit_132",
+  "case_37",
+  "delivery_1314",
+  "delivery_1315",
+  "delivery_1316",
+  "outcome-report_2768",
+  "outcome-report_2770",
+  "outcome-report_2772",
+  "scope_655",
+  "scope_656",
+  "secondary-report_1383",
+  "secondary-report_1384",
+  "secondary-report_1385"
+ ],
+ "final_row": {
+  "case_id": "case_37",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "30",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_655\"},\"spend_usd\":1045.0,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":11.88,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":5.88,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"spend_usd\":1045.0,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.79,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":7.91,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"spend_usd\":1110.34,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":20.19,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":6.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_37\",\"detail\":\"cost per outcome on fulfilled first app order from new install; budget $130; cutoff Oct 15; seven day uninstall rate <= 10%\"},{\"source_id\":\"scope_655\",\"detail\":\"Eligible placement in Colorado (Early-access subscribers with no PUMA app purchase, facebook_feed); spend cap $65.\"},{\"source_id\":\"scope_656\",\"detail\":\"Eligible placement in Texas (Early-access subscribers with no PUMA app purchase, facebook_feed); spend cap $35.\"},{\"source_id\":\"outcome-report_2770\",\"detail\":\"Colorado ad_97 (delivery_1315): 88 qualifying outcomes, reported Sep 8.\"},{\"source_id\":\"secondary-report_1384\",\"detail\":\"Colorado ad_97 (delivery_1315): seven day uninstall rate 33 of 561 over 7 days.\"},{\"source_id\":\"outcome-report_2768\",\"detail\":\"Colorado ad_98 (delivery_1314): 154 qualifying outcomes, reported Sep 8.\"},{\"source_id\":\"secondary-report_1383\",\"detail\":\"Colorado ad_98 (delivery_1314): seven day uninstall rate 88 of 1112 over 7 days.\"},{\"source_id\":\"outcome-report_2772\",\"detail\":\"Texas ad_98 (delivery_1316): 55 qualifying outcomes, reported Sep 8.\"},{\"source_id\":\"secondary-report_1385\",\"detail\":\"Texas ad_98 (delivery_1316): seven day uninstall rate 22 of 352 over 7 days.\"},{\"source_id\":\"ad-limit_131\",\"detail\":\"Limit in force for ad_98 in Colorado: cap $65.\"},{\"source_id\":\"delivery_1314\",\"detail\":\"ad_98 ran in Colorado on Sep 4 and spent $1,045.\"},{\"source_id\":\"delivery_1316\",\"detail\":\"ad_98 ran in Texas on Sep 4 and spent $1,110.34.\"}]",
+  "rationale": "Fund $65 to ad_98 in Colorado and $35 to ad_98 in Texas. $30 stays unallocated. ad_98 has the best cost per outcome ($6.79) with seven day uninstall rate 7.91% against the <= 10% limit."
+ }
+}

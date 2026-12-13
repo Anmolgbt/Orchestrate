@@ -1,0 +1,53 @@
+{
+ "case_id": "case_366",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_28@scope_517": "primary pending"
+ },
+ "ranked": [
+  "ad_29@scope_517"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_106",
+  "case_366",
+  "delivery_1101",
+  "delivery_1102",
+  "outcome-report_2290",
+  "outcome-report_2291",
+  "scope_517",
+  "scope_518",
+  "secondary-report_1170",
+  "secondary-report_1171"
+ ],
+ "final_row": {
+  "case_id": "case_366",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_517\"},\"allocation_usd\":72}]",
+  "unallocated_budget_usd": "73",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_517\"},\"spend_usd\":518.6,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.87,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_517\"},\"spend_usd\":615.8,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.26,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_366\",\"detail\":\"cost per outcome on four distinct lines active and ports complete; budget $145; cutoff Mar 11; number transfer failure rate <= 10%\"},{\"source_id\":\"scope_517\",\"detail\":\"Eligible placement in Dallas–Fort Worth (Households that priced four lines on the plan calculator, instagram_feed); no scope cap.\"},{\"source_id\":\"outcome-report_2291\",\"detail\":\"Dallas–Fort Worth ad_28 (delivery_1101): outcome count pending (settles 2026-03-16), reported Mar 8.\"},{\"source_id\":\"secondary-report_1170\",\"detail\":\"Dallas–Fort Worth ad_28 (delivery_1101): number transfer failure rate 50 of 635 over 3 days.\"},{\"source_id\":\"outcome-report_2290\",\"detail\":\"Dallas–Fort Worth ad_29 (delivery_1102): 60 qualifying outcomes, reported Mar 8.\"},{\"source_id\":\"secondary-report_1171\",\"detail\":\"Dallas–Fort Worth ad_29 (delivery_1102): number transfer failure rate 40 of 530 over 3 days.\"},{\"source_id\":\"ad-limit_106\",\"detail\":\"Limit in force for ad_29 in Dallas–Fort Worth: cap $72.\"},{\"source_id\":\"delivery_1102\",\"detail\":\"ad_29 ran in Dallas–Fort Worth on Feb 25 and spent $615.80.\"}]",
+  "rationale": "Fund $72 to ad_29 in Dallas–Fort Worth. $73 stays unallocated. ad_29 has the best cost per outcome ($10.26) with number transfer failure rate 7.55% against the <= 10% limit. Not funded: ad_28 in Dallas–Fort Worth (primary pending)."
+ }
+}

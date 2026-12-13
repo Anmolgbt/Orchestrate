@@ -1,0 +1,29 @@
+case_id,allocations_json,unallocated_budget_usd,comparisons_json,notes
+case_36,"[{""ad_variant_id"":""ad_09"",""scope"":{""scope_id"":""scope_1379""},""allocation_usd"":125}]",0,,lead product: per-ad unit values $22/$25 from the question; ad_09 has higher net value per dollar
+case_43,"[{""ad_variant_id"":""ad_41"",""scope"":{""scope_id"":""scope_333""},""allocation_usd"":160}]",0,,min 9 outcomes does not bind; cheapest passing
+case_44,"[{""ad_variant_id"":""ad_50"",""scope"":{""scope_id"":""scope_1380""},""allocation_usd"":125}]",0,,lead product: $22 vs $25 per unit; ad_50 4.68 vs 4.16 net per dollar
+case_46,"[{""ad_variant_id"":""ad_58"",""scope"":{""scope_id"":""scope_1082""},""allocation_usd"":135}]",0,,reference extract delivery_1963 sits in ineligible scope_1081
+case_54,"[{""ad_variant_id"":""ad_41"",""scope"":{""scope_id"":""scope_336""},""allocation_usd"":150}]",10,,indivisible blocks: floor(150*108/1453.08)=11 vs floor(71*156/1453.08)=7
+case_59,"[{""ad_variant_id"":""ad_101"",""scope"":{""scope_id"":""scope_340""},""allocation_usd"":135}]",0,,reservations: 21*(9.20-0.55)-135=46.65 vs 28*(6.30-0.55)-135=26
+case_61,"[{""ad_variant_id"":""ad_64"",""scope"":{""scope_id"":""scope_1087""},""allocation_usd"":140}]",0,,placement requires the football-season first-session explainer: ad_64 (tie on CPO with ad_63)
+case_63,"[{""ad_variant_id"":""ad_28"",""scope"":{""scope_id"":""scope_345""},""allocation_usd"":131}]",14,,blocks: 15 vs 9 projected
+case_64,"[{""ad_variant_id"":""ad_132"",""scope"":{""scope_id"":""scope_1089""},""allocation_usd"":120}]",0,,placement requires views-without-conversions creative and copy: ad_132 (tie with ad_131)
+case_71,"[{""ad_variant_id"":""ad_200"",""scope"":{""scope_id"":""scope_1094""},""allocation_usd"":150}]",0,,played window 0.4-4.4s shows forward-facing outdoor running with training caption; ad_201 window 31.7-35.8s shows side profiles
+case_78,"[{""ad_variant_id"":""ad_219"",""scope"":{""scope_id"":""scope_1104""},""allocation_usd"":125}]",0,,signed handoff: white SKU only; ad_219 image is the white shoe (preliminary black spec superseded)
+case_82,"[{""ad_variant_id"":""ad_135"",""scope"":{""scope_id"":""scope_1381""},""allocation_usd"":72},{""ad_variant_id"":""ad_136"",""scope"":{""scope_id"":""scope_1382""},""allocation_usd"":38}]",15,,shared cap $110 effective 2026-10-05 covers both ads
+case_145,"[{""ad_variant_id"":""ad_92"",""scope"":{""scope_id"":""scope_389""},""allocation_usd"":125}]",0,,reservations: 18*(28-2)-125=343 vs 24*(18-2)-125=259
+case_197,"[{""ad_variant_id"":""ad_76"",""scope"":{""scope_id"":""scope_417""},""allocation_usd"":142}]",13,,blocks: 32 vs 20 projected
+case_245,"[{""ad_variant_id"":""ad_33"",""scope"":{""scope_id"":""scope_449""},""allocation_usd"":150}]",0,,reservations: 45 vs 9.6
+case_37,"[{""ad_variant_id"":""ad_98"",""scope"":{""scope_id"":""scope_655""},""allocation_usd"":65},{""ad_variant_id"":""ad_98"",""scope"":{""scope_id"":""scope_656""},""allocation_usd"":35}]",30,,room in each approved market
+case_41,"[{""ad_variant_id"":""ad_147"",""scope"":{""scope_id"":""scope_140""},""allocation_usd"":135}]",0,,repeat only in the eligible London scope
+case_55,"[{""ad_variant_id"":""ad_47"",""scope"":{""scope_id"":""scope_338""},""allocation_usd"":60}]",60,,ad_46 settled count is zero -> test proposed; ad_47 capped at $60
+case_65,"[{""ad_variant_id"":""ad_58"",""scope"":{""scope_id"":""scope_347""},""allocation_usd"":135}]",0,,Sydney scope ineligible
+case_68,"[{""ad_variant_id"":""ad_92"",""scope"":{""scope_id"":""scope_1092""},""allocation_usd"":125}]",0,,reference extract in ineligible New York scope
+case_91,"[{""ad_variant_id"":""ad_58"",""scope"":{""scope_id"":""scope_313""},""allocation_usd"":83},{""ad_variant_id"":""ad_61"",""scope"":{""scope_id"":""scope_314""},""allocation_usd"":64}]",27,"[{""status"":""proposed"",""comparison_id"":null,""estimated_cost_usd"":48,""available_for_test_usd"":27,""fits_budget"":false}]",2 x $24 media per arm vs $27 left
+case_100,"[{""ad_variant_id"":""ad_127"",""scope"":{""scope_id"":""scope_1383""},""allocation_usd"":95},{""ad_variant_id"":""ad_128"",""scope"":{""scope_id"":""scope_1384""},""allocation_usd"":65}]",0,,ad_129 fails the substitution limit
+case_38,"[{""ad_variant_id"":""ad_67"",""scope"":{""scope_id"":""scope_329""},""allocation_usd"":145}]",0,,8.00% meets <= 8% (inclusive)
+case_50,"[{""ad_variant_id"":""ad_01"",""scope"":{""scope_id"":""scope_287""},""allocation_usd"":47},{""ad_variant_id"":""ad_05"",""scope"":{""scope_id"":""scope_288""},""allocation_usd"":68}]",51,"[{""status"":""proposed"",""comparison_id"":null,""estimated_cost_usd"":50,""available_for_test_usd"":51,""fits_budget"":true,""fits_deadline"":true}]",2x$22+$6=50; Jan 28 + ceil(15/18)=1 + 2 review = Jan 31
+case_49,"[{""ad_variant_id"":""ad_72"",""scope"":{""scope_id"":""scope_666""},""allocation_usd"":150}]",0,,"eligible Parbhani scope, not the same-city ineligible one"
+case_76,"[{""ad_variant_id"":""ad_23"",""scope"":{""scope_id"":""scope_353""},""allocation_usd"":135}]",0,,">= 88% audited: ad_23 88.18% passes, ad_21 83.33% fails"
+case_293,"[{""ad_variant_id"":""ad_13"",""scope"":{""scope_id"":""scope_291""},""allocation_usd"":60},{""ad_variant_id"":""ad_12"",""scope"":{""scope_id"":""scope_292""},""allocation_usd"":60}]",0,,"fixed packages: both $60 standalones, 20 orders, combined 4/40 = 10% passes <= 10% (derived by hand arithmetic in the judge review)"
+case_442,"[{""ad_variant_id"":""ad_13"",""scope"":{""scope_id"":""scope_293""},""allocation_usd"":42},{""ad_variant_id"":""ad_12"",""scope"":{""scope_id"":""scope_294""},""allocation_usd"":58}]",20,,"fixed packages with a 12% per-market cap: Seattle standalone 3/20 = 15% fails, so the $42+$58 bundle (17 orders) (derived by hand arithmetic in the judge review)"

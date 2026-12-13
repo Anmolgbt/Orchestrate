@@ -1,0 +1,56 @@
+{
+ "case_id": "case_276",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [
+   {
+    "requirement": "the shipped creative uses AI factory build and infrastructure guide message"
+   }
+  ],
+  "verify_creatives": false,
+  "notes": "rules: question-level creative requirement"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_46@scope_1204",
+  "ad_47@scope_1204"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad_46",
+  "case_276",
+  "delivery_2133",
+  "delivery_2134",
+  "outcome-report_4480",
+  "outcome-report_4482",
+  "scope_1204",
+  "scope_1205",
+  "secondary-report_2179",
+  "secondary-report_2180"
+ ],
+ "final_row": {
+  "case_id": "case_276",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1204\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1204\"},\"spend_usd\":400.56,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.45,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":5.0,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1204\"},\"spend_usd\":400.56,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.45,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"value\":6.12,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"approved creative (keep)\",\"proposed_change\":\"Keep the delivered image and the “Learn more” button unchanged.\",\"reference\":\"“Planning an AI factory?”\",\"source_id\":\"ad_46\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_276\",\"detail\":\"cost per outcome on unique confirmed ai factory guide download; budget $120; cutoff Aug 21; failed guide delivery rate <= 8%\"},{\"source_id\":\"scope_1204\",\"detail\":\"Eligible placement in Northeast (Engineering teams comparing enterprise AI infrastructure, facebook_feed); spend cap $120.\"},{\"source_id\":\"outcome-report_4480\",\"detail\":\"Northeast ad_46 (delivery_2133): 90 qualifying outcomes, reported Apr 10.\"},{\"source_id\":\"secondary-report_2179\",\"detail\":\"Northeast ad_46 (delivery_2133): failed guide delivery rate 18 of 360 over 3 days.\"},{\"source_id\":\"outcome-report_4482\",\"detail\":\"Northeast ad_47 (delivery_2134): 90 qualifying outcomes, reported Apr 10.\"},{\"source_id\":\"secondary-report_2180\",\"detail\":\"Northeast ad_47 (delivery_2134): failed guide delivery rate 18 of 294 over 3 days.\"},{\"source_id\":\"delivery_2133\",\"detail\":\"ad_46 ran in Northeast on Apr 7 and spent $400.56.\"},{\"source_id\":\"ad_46\",\"detail\":\"Keep the delivered image and the “Learn more” button unchanged.\"}]",
+  "rationale": "Fund $120 to ad_46 in Northeast. ad_46 has the best cost per outcome ($4.45) with failed guide delivery rate 5% against the <= 8% limit."
+ }
+}

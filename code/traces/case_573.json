@@ -1,0 +1,54 @@
+{
+ "case_id": "case_573",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_113@scope_1340",
+  "ad_114@scope_1340"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_573",
+  "delivery_2318",
+  "delivery_2319",
+  "delivery_2321",
+  "outcome-report_4869",
+  "outcome-report_4871",
+  "outcome-report_4875",
+  "scope_1339",
+  "scope_1340",
+  "scope_1341",
+  "secondary-report_2335",
+  "secondary-report_2336"
+ ],
+ "final_row": {
+  "case_id": "case_573",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1340\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1340\"},\"spend_usd\":869.64,\"qualifying_outcomes\":204,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.26,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.32,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1340\"},\"spend_usd\":869.64,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.57,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_573\",\"detail\":\"cost per outcome on verified first published working project; budget $145; cutoff Feb 8; post publish verification failure rate <= 10%\"},{\"source_id\":\"scope_1340\",\"detail\":\"Eligible placement in Northeast (First-time builders getting a project ready to publish, facebook_feed); spend cap $145.\"},{\"source_id\":\"outcome-report_4869\",\"detail\":\"Northeast ad_113 (delivery_2318): 204 qualifying outcomes, reported Feb 1.\"},{\"source_id\":\"secondary-report_2335\",\"detail\":\"Northeast ad_113 (delivery_2318): post publish verification failure rate 36 of 492 over 3 days.\"},{\"source_id\":\"outcome-report_4871\",\"detail\":\"Northeast ad_114 (delivery_2319): 156 qualifying outcomes, reported Feb 1.\"},{\"source_id\":\"secondary-report_2336\",\"detail\":\"Northeast ad_114 (delivery_2319): post publish verification failure rate 36 of 564 over 3 days.\"},{\"source_id\":\"delivery_2318\",\"detail\":\"ad_113 ran in Northeast on Jan 28 and spent $869.64.\"},{\"source_id\":\"delivery_2321\",\"detail\":\"Named in the request: ad_113 in scope_1339 (eligible=0) on Jan 7, $821.28 spent; not a usable benchmark: scope scope_1339 is not eligible for this booking; it does not report the qualifying event (outbound_click); measurement definition: Paid ou\"}]",
+  "rationale": "Fund $145 to ad_113 in Northeast. ad_113 has the best cost per outcome ($4.26) with post publish verification failure rate 7.32% against the <= 10% limit."
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "case_id": "case_63",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": 1,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope_id": "scope_345",
+    "price_usd": 131.0
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope_id": "scope_345",
+    "price_usd": 62.0
+   }
+  ],
+  "booking_rule": "max_projected_outcomes",
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: indivisible bookings from signed limit text"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_29@scope_345",
+  "ad_28@scope_345"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_707",
+  "ad-limit_708",
+  "ad-limit_709",
+  "case_63",
+  "delivery_837",
+  "delivery_838",
+  "outcome-report_1679",
+  "outcome-report_1681",
+  "outcome-report_1682",
+  "scope_345",
+  "scope_346",
+  "secondary-report_906",
+  "secondary-report_907"
+ ],
+ "final_row": {
+  "case_id": "case_63",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"allocation_usd\":131}]",
+  "unallocated_budget_usd": "14",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":414.16,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":48,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":131.0,\"projected_outcomes\":15,\"projected_net_value\":null,\"projected_cost_per_outcome\":8.73,\"status\":\"projected\"}]},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":414.16,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":64,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":7.46,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":62.0,\"projected_outcomes\":9,\"projected_net_value\":null,\"projected_cost_per_outcome\":6.89,\"status\":\"projected\"}]}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_63\",\"detail\":\"max confirmed outcomes on four distinct lines active and ports complete; budget $145; cutoff Mar 13; number transfer failure rate <= 10%\"},{\"source_id\":\"scope_345\",\"detail\":\"Eligible placement in Dallas–Fort Worth (Shoppers checking whether all four phones can switch together, instagram_feed); no scope cap.\"},{\"source_id\":\"outcome-report_1682\",\"detail\":\"Dallas–Fort Worth ad_28 (delivery_837): 48 qualifying outcomes, reported Feb 23.\"},{\"source_id\":\"secondary-report_906\",\"detail\":\"Dallas–Fort Worth ad_28 (delivery_837): number transfer failure rate 36 of 468 over 3 days.\"},{\"source_id\":\"outcome-report_1681\",\"detail\":\"Dallas–Fort Worth ad_29 (delivery_838): 64 qualifying outcomes, reported Feb 21.\"},{\"source_id\":\"secondary-report_907\",\"detail\":\"Dallas–Fort Worth ad_29 (delivery_838): number transfer failure rate 20 of 268 over 3 days.\"},{\"source_id\":\"ad-limit_707\",\"detail\":\"Limit in force for ad_28 in Dallas–Fort Worth: cap $131.\"},{\"source_id\":\"delivery_837\",\"detail\":\"ad_28 ran in Dallas–Fort Worth on Feb 13 and spent $414.16.\"}]",
+  "rationale": "Fund $131 to ad_28 in Dallas–Fort Worth. $14 stays unallocated. ad_28 has the best max confirmed outcomes (48) with number transfer failure rate 7.69% against the <= 10% limit."
+ }
+}

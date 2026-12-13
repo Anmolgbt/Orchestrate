@@ -1,0 +1,57 @@
+{
+ "case_id": "case_595",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [
+   {
+    "requirement": "the shipped creative uses Panchvati, Nashik parlour wording and storefront creative"
+   }
+  ],
+  "verify_creatives": false,
+  "notes": "rules: question-level creative requirement"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_71@scope_1355",
+  "ad_72@scope_1356"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad_71",
+  "case_595",
+  "delivery_2339",
+  "delivery_2340",
+  "outcome-report_4912",
+  "outcome-report_4914",
+  "scope_1355",
+  "scope_1356",
+  "scope_1357",
+  "secondary-report_2353",
+  "secondary-report_2354"
+ ],
+ "final_row": {
+  "case_id": "case_595",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1355\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1355\"},\"spend_usd\":249.36,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.2,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1356\"},\"spend_usd\":249.36,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.2,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"approved creative (keep)\",\"proposed_change\":\"Keep the delivered image and the “Learn more” button unchanged.\",\"reference\":\"“In Panchvati, Nashik?”\",\"source_id\":\"ad_71\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_595\",\"detail\":\"cost per outcome on verified eligible in store purchase; budget $150; cutoff May 21; invalid campaign code rate <= 10%\"},{\"source_id\":\"scope_1355\",\"detail\":\"Eligible placement in Nashik (Nearby shoppers looking at the parlour flavours, facebook_feed); spend cap $150.\"},{\"source_id\":\"scope_1356\",\"detail\":\"Eligible placement in Parbhani (Nearby shoppers looking at the parlour flavours, facebook_feed); spend cap $150.\"},{\"source_id\":\"outcome-report_4912\",\"detail\":\"Nashik ad_71 (delivery_2339): 48 qualifying outcomes, reported Mar 18.\"},{\"source_id\":\"secondary-report_2353\",\"detail\":\"Nashik ad_71 (delivery_2339): invalid campaign code rate 12 of 156 over 3 days.\"},{\"source_id\":\"outcome-report_4914\",\"detail\":\"Parbhani ad_72 (delivery_2340): 48 qualifying outcomes, reported Mar 18.\"},{\"source_id\":\"secondary-report_2354\",\"detail\":\"Parbhani ad_72 (delivery_2340): invalid campaign code rate 12 of 150 over 3 days.\"},{\"source_id\":\"delivery_2339\",\"detail\":\"ad_71 ran in Nashik on Mar 15 and spent $249.36.\"},{\"source_id\":\"ad_71\",\"detail\":\"Keep the delivered image and the “Learn more” button unchanged.\"}]",
+  "rationale": "Fund $150 to ad_71 in Nashik. ad_71 has the best cost per outcome ($5.20) with invalid campaign code rate 7.69% against the <= 10% limit."
+ }
+}

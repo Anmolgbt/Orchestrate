@@ -1,0 +1,117 @@
+{
+ "case_id": "case_293",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [
+   {
+    "name": "Seattle video",
+    "items": [
+     {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_291",
+      "price_usd": 60.0,
+      "outcomes": 12,
+      "bad": 3,
+      "den": 20
+     }
+    ]
+   },
+   {
+    "name": "Boston text",
+    "items": [
+     {
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_292",
+      "price_usd": 60.0,
+      "outcomes": 8,
+      "bad": 1,
+      "den": 20
+     }
+    ]
+   },
+   {
+    "name": "Two-market bundle",
+    "items": [
+     {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_291",
+      "price_usd": 42.0,
+      "outcomes": 10,
+      "bad": 1,
+      "den": 12
+     },
+     {
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_292",
+      "price_usd": 58.0,
+      "outcomes": 7,
+      "bad": 1,
+      "den": 18
+     }
+    ]
+   }
+  ],
+  "package_conflicts": [
+   [
+    "Two-market bundle",
+    "Seattle video"
+   ],
+   [
+    "Two-market bundle",
+    "Boston text"
+   ]
+  ],
+  "package_limits": {
+   "combined_pct": 10.0
+  },
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: fixed booking packages"
+ },
+ "excluded": {
+  "ad_12@scope_291": "secondary 12.07% fails <= 10.0%"
+ },
+ "ranked": [
+  "ad_13@scope_291",
+  "ad_12@scope_292"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_15",
+  "ad-limit_16",
+  "case_293",
+  "delivery_756",
+  "delivery_757",
+  "delivery_758",
+  "outcome-report_1511",
+  "outcome-report_1513",
+  "outcome-report_1515",
+  "scope_291",
+  "scope_292",
+  "secondary-report_825",
+  "secondary-report_826",
+  "secondary-report_827"
+ ],
+ "final_row": {
+  "case_id": "case_293",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":30,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":12.07,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":23,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.0,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"package\":\"Seattle video\",\"booking_usd\":60.0,\"projected_outcomes\":12,\"projected_secondary\":[3,20],\"package_totals\":{\"outcomes\":20.0,\"bad\":4.0,\"den\":40.0,\"spend\":120.0},\"status\":\"projected\"}]},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"spend_usd\":105.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":18,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"package\":\"Boston text\",\"booking_usd\":60.0,\"projected_outcomes\":8,\"projected_secondary\":[1,20],\"package_totals\":{\"outcomes\":20.0,\"bad\":4.0,\"den\":40.0,\"spend\":120.0},\"status\":\"projected\"}]}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_293\",\"detail\":\"max confirmed outcomes on first fulfilled attributed app order; budget $120; cutoff Jun 2; seven day uninstall rate <= 10%\"},{\"source_id\":\"scope_291\",\"detail\":\"Eligible placement in Seattle (new eligible iPhone customers, facebook_feed); spend cap $80.\"},{\"source_id\":\"scope_292\",\"detail\":\"Eligible placement in Boston (new eligible iPhone customers, facebook_feed); spend cap $64.\"},{\"source_id\":\"outcome-report_1515\",\"detail\":\"Seattle ad_12 (delivery_758): 30 qualifying outcomes, reported May 26.\"},{\"source_id\":\"secondary-report_827\",\"detail\":\"Seattle ad_12 (delivery_758): seven day uninstall rate 7 of 58 over 7 days.\"},{\"source_id\":\"outcome-report_1511\",\"detail\":\"Seattle ad_13 (delivery_756): 23 qualifying outcomes, reported May 26.\"},{\"source_id\":\"secondary-report_825\",\"detail\":\"Seattle ad_13 (delivery_756): seven day uninstall rate 4 of 50 over 7 days.\"},{\"source_id\":\"outcome-report_1513\",\"detail\":\"Boston ad_12 (delivery_757): 18 qualifying outcomes, reported May 26.\"},{\"source_id\":\"secondary-report_826\",\"detail\":\"Boston ad_12 (delivery_757): seven day uninstall rate 4 of 48 over 7 days.\"},{\"source_id\":\"ad-limit_16\",\"detail\":\"Limit in force for ad_13 in Seattle: cap $62.\"},{\"source_id\":\"delivery_756\",\"detail\":\"ad_13 ran in Seattle on May 22 and spent $105.\"},{\"source_id\":\"delivery_757\",\"detail\":\"ad_12 ran in Boston on May 22 and spent $105.\"}]",
+  "rationale": "Fund $60 to ad_13 in Seattle and $60 to ad_12 in Boston. Book Boston text + Seattle video: 20 planned qualifying outcomes, seven day uninstall rate 4 of 40 (10%) against the <= 10% limit. Not funded: ad_12 in Seattle (secondary 12.07% fails <= 10.0%)."
+ }
+}

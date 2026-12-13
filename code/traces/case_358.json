@@ -1,0 +1,52 @@
+{
+ "case_id": "case_358",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_139@scope_509": "secondary 78.16% fails >= 82.0%"
+ },
+ "ranked": [
+  "ad_140@scope_509"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_358",
+  "delivery_1089",
+  "delivery_1090",
+  "outcome-report_2263",
+  "outcome-report_2265",
+  "scope_509",
+  "scope_510",
+  "secondary-report_2520",
+  "secondary-report_2521"
+ ],
+ "final_row": {
+  "case_id": "case_358",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_509\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_509\"},\"spend_usd\":496.0,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.13,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"unit\":\"percent\",\"value\":78.16,\"status\":\"confirmed\",\"limit\":82.0,\"operator\":\">=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_509\"},\"spend_usd\":496.0,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.51,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"unit\":\"percent\",\"value\":84.44,\"status\":\"confirmed\",\"limit\":82.0,\"operator\":\">=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_358\",\"detail\":\"cost per outcome on first verified assigned workflow after install; budget $130; cutoff Nov 13; correct practice org share of workflow starts >= 82%\"},{\"source_id\":\"scope_509\",\"detail\":\"Eligible placement in Northeast (Maintainers trying the assigned workflow in a practice organization, youtube_in_feed); spend cap $130.\"},{\"source_id\":\"outcome-report_2263\",\"detail\":\"Northeast ad_139 (delivery_1089): 120 qualifying outcomes, reported Nov 6.\"},{\"source_id\":\"secondary-report_2520\",\"detail\":\"Northeast ad_139 (delivery_1089): correct practice org share of workflow starts 68 of 87 over 7 days.\"},{\"source_id\":\"outcome-report_2265\",\"detail\":\"Northeast ad_140 (delivery_1090): 90 qualifying outcomes, reported Nov 6.\"},{\"source_id\":\"secondary-report_2521\",\"detail\":\"Northeast ad_140 (delivery_1090): correct practice org share of workflow starts 76 of 90 over 7 days.\"},{\"source_id\":\"delivery_1090\",\"detail\":\"ad_140 ran in Northeast on Oct 29 and spent $496.\"}]",
+  "rationale": "Fund $130 to ad_140 in Northeast. ad_140 has the best cost per outcome ($5.51) with correct practice org share of workflow starts 84.44% against the >= 82% limit. 3 more bad event(s) in ad_140's cohort of 90 would break the limit."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "case_id": "case_484",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_63@scope_957",
+  "ad_64@scope_959"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_484",
+  "delivery_1775",
+  "delivery_1777",
+  "outcome-report_3730",
+  "outcome-report_3734",
+  "scope_957",
+  "scope_958",
+  "scope_959",
+  "scope_960",
+  "secondary-report_1844",
+  "secondary-report_1846"
+ ],
+ "final_row": {
+  "case_id": "case_484",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_957\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_957\"},\"spend_usd\":796.86,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.21,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":2.67,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_959\"},\"spend_usd\":796.86,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.38,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":3.07,\"status\":\"confirmed\",\"limit\":5.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_484\",\"detail\":\"cost per outcome on eligible attributed first app open; budget $140; cutoff Sep 18; install eligibility rejection rate <= 5%\"},{\"source_id\":\"scope_957\",\"detail\":\"Eligible placement in designated area A (Eligible first-time app users following football, facebook_feed); spend cap $140.\"},{\"source_id\":\"scope_959\",\"detail\":\"Eligible placement in designated area B (Eligible first-time app users following football, facebook_feed); spend cap $140.\"},{\"source_id\":\"outcome-report_3730\",\"detail\":\"designated area A ad_63 (delivery_1775): 153 qualifying outcomes, reported Sep 3.\"},{\"source_id\":\"secondary-report_1844\",\"detail\":\"designated area A ad_63 (delivery_1775): install eligibility rejection rate 36 of 1350 over 3 days.\"},{\"source_id\":\"outcome-report_3734\",\"detail\":\"designated area B ad_64 (delivery_1777): 108 qualifying outcomes, reported Sep 3.\"},{\"source_id\":\"secondary-report_1846\",\"detail\":\"designated area B ad_64 (delivery_1777): install eligibility rejection rate 35 of 1141 over 3 days.\"},{\"source_id\":\"delivery_1775\",\"detail\":\"ad_63 ran in designated area A on Aug 31 and spent $796.86.\"}]",
+  "rationale": "Fund $140 to ad_63 in designated area A. ad_63 has the best cost per outcome ($5.21) with install eligibility rejection rate 2.67% against the <= 5% limit."
+ }
+}

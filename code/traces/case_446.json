@@ -1,0 +1,58 @@
+{
+ "case_id": "case_446",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_101@scope_323": "secondary 10.71% fails <= 8.0%"
+ },
+ "ranked": [
+  "ad_102@scope_323",
+  "ad_101@scope_324"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_63",
+  "ad-limit_64",
+  "case_446",
+  "delivery_804",
+  "delivery_805",
+  "delivery_806",
+  "outcome-report_1607",
+  "outcome-report_1609",
+  "outcome-report_1611",
+  "scope_323",
+  "scope_324",
+  "secondary-report_873",
+  "secondary-report_874",
+  "secondary-report_875"
+ ],
+ "final_row": {
+  "case_id": "case_446",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_323\"},\"allocation_usd\":51},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_324\"},\"allocation_usd\":71}]",
+  "unallocated_budget_usd": "54",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_323\"},\"spend_usd\":106.0,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.79,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":10.71,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_323\"},\"spend_usd\":106.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.05,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":4.17,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_324\"},\"spend_usd\":106.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6.67,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_102\",\"ad_102 with one creative edit\"],\"varied\":[\"one creative element\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and paid pickup cancellation rate stays at or below 8% once both arms settle.\",\"estimated_cost_usd\":54.0,\"available_for_test_usd\":54.0,\"fits_budget\":true}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_446\",\"detail\":\"cost per outcome on fulfilled paid featured tiramisu drink order; budget $176; cutoff Jul 22; paid pickup cancellation rate <= 8%\"},{\"source_id\":\"scope_323\",\"detail\":\"Eligible placement in Los Angeles (adults in participating shops’ pickup areas, facebook_feed); spend cap $86.\"},{\"source_id\":\"scope_324\",\"detail\":\"Eligible placement in Orange County (adults in participating shops’ pickup areas, facebook_feed); spend cap $71.\"},{\"source_id\":\"outcome-report_1611\",\"detail\":\"Los Angeles ad_101 (delivery_806): 28 qualifying outcomes, reported Jul 14.\"},{\"source_id\":\"secondary-report_875\",\"detail\":\"Los Angeles ad_101 (delivery_806): paid pickup cancellation rate 6 of 56 over 3 days.\"},{\"source_id\":\"outcome-report_1607\",\"detail\":\"Los Angeles ad_102 (delivery_804): 21 qualifying outcomes, reported Jul 14.\"},{\"source_id\":\"secondary-report_873\",\"detail\":\"Los Angeles ad_102 (delivery_804): paid pickup cancellation rate 2 of 48 over 3 days.\"},{\"source_id\":\"outcome-report_1609\",\"detail\":\"Orange County ad_101 (delivery_805): 15 qualifying outcomes, reported Jul 14.\"},{\"source_id\":\"secondary-report_874\",\"detail\":\"Orange County ad_101 (delivery_805): paid pickup cancellation rate 3 of 45 over 3 days.\"},{\"source_id\":\"ad-limit_64\",\"detail\":\"Limit in force for ad_102 in Los Angeles: cap $51.\"},{\"source_id\":\"delivery_804\",\"detail\":\"ad_102 ran in Los Angeles on Jul 11 and spent $106.\"},{\"source_id\":\"delivery_805\",\"detail\":\"ad_101 ran in Orange County on Jul 11 and spent $106.\"}]",
+  "rationale": "Fund $51 to ad_102 in Los Angeles and $71 to ad_101 in Orange County. $54 stays unallocated. ad_102 has the best cost per outcome ($5.05) with paid pickup cancellation rate 4.17% against the <= 8% limit."
+ }
+}

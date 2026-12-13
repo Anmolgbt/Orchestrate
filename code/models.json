@@ -1,0 +1,15 @@
+{
+  "_comment": "Models used for the submitted run (replay must use the same ids, so set them here, not in .env) and the hard spending cap for live calls. Environment variables AGENT_MODEL, ESCALATION_MODEL, VISION_MODEL, JUDGE_MODEL, LLM_BUDGET_USD override. Each role uses a different free-tier model because Gemini rate limits are counted per model.",
+  "agent": "gemini-3.8-flash",
+  "escalation": "gemini-4-hydrogen",
+  "vision": "gemini-3.6-flash",
+  "judge": "gemini-3.5-flash-lite",
+  "budget_usd": 20,
+  "prices": {
+    "gemini-3.8-flash": [0, 0, 0, 0],
+    "gemini-3.6-flash": [0, 0, 0, 0],
+    "gemini-4-hydrogen": [0, 0, 0, 0],
+    "gemini-3.5-flash-lite": [0, 0, 0, 0]
+  },
+  "_prices_comment": "USD per 1M tokens (input, cache write, cache read, output). The Gemini API free tier is billed $0 (aistudio.google.com/docs/pricing, fetched 2026-12-13). Paid list prices, input/output: gemini-3.8-flash and gemini-3.6-flash $0.75/$3.75, gemini-4-hydrogen $1.50/$7.50, gemini-3.5-flash-lite $0.30/$2.50; put them here if billing is ever enabled. For OpenAI or Anthropic, change the four model ids (their prices are built into llm.py)."
+}

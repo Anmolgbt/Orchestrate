@@ -1,0 +1,62 @@
+{
+ "case_id": "case_375",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [
+   {
+    "ads": [
+     "ad_113",
+     "ad_114"
+    ],
+    "cap_usd": 130.0
+   }
+  ],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: shared cap in force at the cutoff"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_113@scope_1415",
+  "ad_114@scope_1416"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_553",
+  "ad-limit_554",
+  "ad-limit_555",
+  "case_375",
+  "delivery_2420",
+  "delivery_2421",
+  "outcome-report_5076",
+  "outcome-report_5078",
+  "scope_1415",
+  "scope_1416",
+  "secondary-report_2431",
+  "secondary-report_2432"
+ ],
+ "final_row": {
+  "case_id": "case_375",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1415\"},\"allocation_usd\":82},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1416\"},\"allocation_usd\":48}]",
+  "unallocated_budget_usd": "15",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1415\"},\"spend_usd\":664.2,\"qualifying_outcomes\":102,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.51,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1416\"},\"spend_usd\":664.2,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.06,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"value\":7.45,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_113\",\"ad_113 with the proposed edit\"],\"varied\":[\"when should the workflow check appear in the ad\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and post publish verification failure rate stays at or below 10% once both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_375\",\"detail\":\"cost per outcome on verified first published working project; budget $145; cutoff Feb 4; post publish verification failure rate <= 10%\"},{\"source_id\":\"scope_1415\",\"detail\":\"Eligible placement in Northeast (New Lovable users with a draft they have yet to publish, youtube_in_feed); spend cap $110.\"},{\"source_id\":\"scope_1416\",\"detail\":\"Eligible placement in West Coast (New Lovable users with a draft they have yet to publish, youtube_in_feed); spend cap $90.\"},{\"source_id\":\"outcome-report_5076\",\"detail\":\"Northeast ad_113 (delivery_2420): 102 qualifying outcomes, reported Oct 4.\"},{\"source_id\":\"secondary-report_2431\",\"detail\":\"Northeast ad_113 (delivery_2420): post publish verification failure rate 42 of 546 over 3 days.\"},{\"source_id\":\"outcome-report_5078\",\"detail\":\"West Coast ad_114 (delivery_2421): 66 qualifying outcomes, reported Oct 4.\"},{\"source_id\":\"secondary-report_2432\",\"detail\":\"West Coast ad_114 (delivery_2421): post publish verification failure rate 42 of 564 over 3 days.\"},{\"source_id\":\"ad-limit_554\",\"detail\":\"Limit in force for ad_113 in Northeast: cap $82.\"},{\"source_id\":\"delivery_2420\",\"detail\":\"ad_113 ran in Northeast on Sep 30 and spent $664.20.\"},{\"source_id\":\"ad-limit_555\",\"detail\":\"Limit in force for ad_114 in West Coast: cap $63.\"},{\"source_id\":\"delivery_2421\",\"detail\":\"ad_114 ran in West Coast on Sep 30 and spent $664.20.\"}]",
+  "rationale": "Fund $82 to ad_113 in Northeast and $48 to ad_114 in West Coast. $15 stays unallocated. ad_113 has the best cost per outcome ($6.51) with post publish verification failure rate 7.69% against the <= 10% limit."
+ }
+}

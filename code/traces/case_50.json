@@ -1,0 +1,58 @@
+{
+ "case_id": "case_50",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_05@scope_287": "secondary 14.29% fails <= 12.0%"
+ },
+ "ranked": [
+  "ad_01@scope_287",
+  "ad_05@scope_288"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_09",
+  "ad-limit_10",
+  "case_50",
+  "delivery_750",
+  "delivery_751",
+  "delivery_752",
+  "outcome-report_1499",
+  "outcome-report_1501",
+  "outcome-report_1503",
+  "scope_287",
+  "scope_288",
+  "secondary-report_819",
+  "secondary-report_820",
+  "secondary-report_821"
+ ],
+ "final_row": {
+  "case_id": "case_50",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_287\"},\"allocation_usd\":47},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_288\"},\"allocation_usd\":68}]",
+  "unallocated_budget_usd": "51",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_287\"},\"spend_usd\":91.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.33,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":8.33,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_287\"},\"spend_usd\":91.0,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.25,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":14.29,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_288\"},\"spend_usd\":91.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.07,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":8.89,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_01\",\"ad_01 with one creative edit\"],\"varied\":[\"one creative element\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and kit eligibility rejection rate stays at or below 12% once both arms settle.\",\"estimated_cost_usd\":50.0,\"available_for_test_usd\":51.0,\"fits_budget\":true,\"fits_deadline\":true,\"result_date\":\"2026-01-31\",\"delivery_days\":1}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_50\",\"detail\":\"cost per outcome on confirmed eligible kit request; budget $166; cutoff Jan 27; kit eligibility rejection rate <= 12%\"},{\"source_id\":\"scope_287\",\"detail\":\"Eligible placement in New York City (eligible dresser owners, facebook_feed); spend cap $99.\"},{\"source_id\":\"scope_288\",\"detail\":\"Eligible placement in Chicago (eligible dresser owners, facebook_feed); spend cap $68.\"},{\"source_id\":\"outcome-report_1499\",\"detail\":\"New York City ad_01 (delivery_750): 21 qualifying outcomes, reported Jan 19.\"},{\"source_id\":\"secondary-report_819\",\"detail\":\"New York City ad_01 (delivery_750): kit eligibility rejection rate 4 of 48 over 3 days.\"},{\"source_id\":\"outcome-report_1503\",\"detail\":\"New York City ad_05 (delivery_752): 28 qualifying outcomes, reported Jan 19.\"},{\"source_id\":\"secondary-report_821\",\"detail\":\"New York City ad_05 (delivery_752): kit eligibility rejection rate 8 of 56 over 3 days.\"},{\"source_id\":\"outcome-report_1501\",\"detail\":\"Chicago ad_05 (delivery_751): 15 qualifying outcomes, reported Jan 19.\"},{\"source_id\":\"secondary-report_820\",\"detail\":\"Chicago ad_05 (delivery_751): kit eligibility rejection rate 4 of 45 over 3 days.\"},{\"source_id\":\"ad-limit_10\",\"detail\":\"Limit in force for ad_01 in New York City: cap $47.\"},{\"source_id\":\"delivery_750\",\"detail\":\"ad_01 ran in New York City on Jan 16 and spent $91.\"},{\"source_id\":\"delivery_751\",\"detail\":\"ad_05 ran in Chicago on Jan 16 and spent $91.\"}]",
+  "rationale": "Fund $47 to ad_01 in New York City and $68 to ad_05 in Chicago. $51 stays unallocated. ad_01 has the best cost per outcome ($4.33) with kit eligibility rejection rate 8.33% against the <= 12% limit."
+ }
+}

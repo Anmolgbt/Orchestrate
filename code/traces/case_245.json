@@ -1,0 +1,68 @@
+{
+ "case_id": "case_245",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": 1,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {
+   "ad_33": 10.5,
+   "ad_34": 7.4
+  },
+  "shared_caps": [],
+  "booking_options": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope_id": "scope_449",
+    "price_usd": 150.0
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope_id": "scope_449",
+    "price_usd": 150.0
+   }
+  ],
+  "booking_rule": "max_projected_net_value",
+  "require_positive_net": true,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: indivisible bookings from signed limit text"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_33@scope_449",
+  "ad_34@scope_449"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_743",
+  "ad-limit_745",
+  "case_245",
+  "delivery_997",
+  "delivery_998",
+  "outcome-report_2049",
+  "outcome-report_2051",
+  "outcome-report_2052",
+  "scope_449",
+  "scope_450",
+  "secondary-report_1066",
+  "secondary-report_1067"
+ ],
+ "final_row": {
+  "case_id": "case_245",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_449\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_449\"},\"spend_usd\":661.25,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":216.25,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.63,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":150.0,\"projected_outcomes\":20,\"projected_net_value\":45.0,\"projected_cost_per_outcome\":7.5,\"status\":\"projected\"}]},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_449\"},\"spend_usd\":661.25,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":70.25,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"value\":7.25,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":150.0,\"projected_outcomes\":24,\"projected_net_value\":9.6,\"projected_cost_per_outcome\":6.25,\"status\":\"projected\"}]}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_245\",\"detail\":\"net value on retained eligible stack case order; budget $150; cutoff May 15; eligible case return rate <= 10%\"},{\"source_id\":\"scope_449\",\"detail\":\"Eligible placement in Mumbai (DailyObjects visitors comparing Stack case finishes, facebook_feed); spend cap $150.\"},{\"source_id\":\"outcome-report_2052\",\"detail\":\"Mumbai ad_33 (delivery_997): 90 qualifying outcomes, reported Nov 17.\"},{\"source_id\":\"secondary-report_1066\",\"detail\":\"Mumbai ad_33 (delivery_997): eligible case return rate 36 of 472 over 7 days.\"},{\"source_id\":\"outcome-report_2051\",\"detail\":\"Mumbai ad_34 (delivery_998): 110 qualifying outcomes, reported Nov 14.\"},{\"source_id\":\"secondary-report_1067\",\"detail\":\"Mumbai ad_34 (delivery_998): eligible case return rate 25 of 345 over 7 days.\"},{\"source_id\":\"ad-limit_743\",\"detail\":\"Limit in force for ad_33 in Mumbai: cap $150.\"},{\"source_id\":\"delivery_997\",\"detail\":\"ad_33 ran in Mumbai on Nov 7 and spent $661.25.\"}]",
+  "rationale": "Fund $150 to ad_33 in Mumbai. ad_33 has the best net value ($216.25) with eligible case return rate 7.63% against the <= 10% limit."
+ }
+}

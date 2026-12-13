@@ -1,0 +1,52 @@
+{
+ "case_id": "case_215",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_82@scope_781",
+  "ad_81@scope_781"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_215",
+  "delivery_1513",
+  "delivery_1514",
+  "outcome-report_3182",
+  "outcome-report_3184",
+  "scope_780",
+  "scope_781",
+  "scope_782",
+  "secondary-report_1582",
+  "secondary-report_1583"
+ ],
+ "final_row": {
+  "case_id": "case_215",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_781\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_781\"},\"spend_usd\":479.75,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.6,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.32,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_781\"},\"spend_usd\":479.75,\"qualifying_outcomes\":115,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.17,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"unit\":\"percent\",\"value\":7.55,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_215\",\"detail\":\"cost per outcome on fulfilled eligible first grocery order; budget $160; cutoff Jul 4; substitution rate <= 10%\"},{\"source_id\":\"scope_781\",\"detail\":\"Eligible placement in Atlanta (Shoppers checking available slots for a first grocery order, facebook_feed); spend cap $160.\"},{\"source_id\":\"outcome-report_3182\",\"detail\":\"Atlanta ad_81 (delivery_1513): 50 qualifying outcomes, reported Jun 22.\"},{\"source_id\":\"secondary-report_1582\",\"detail\":\"Atlanta ad_81 (delivery_1513): substitution rate 15 of 205 over 3 days.\"},{\"source_id\":\"outcome-report_3184\",\"detail\":\"Atlanta ad_82 (delivery_1514): 115 qualifying outcomes, reported Jun 22.\"},{\"source_id\":\"secondary-report_1583\",\"detail\":\"Atlanta ad_82 (delivery_1514): substitution rate 20 of 265 over 3 days.\"},{\"source_id\":\"delivery_1514\",\"detail\":\"ad_82 ran in Atlanta on Jun 18 and spent $479.75.\"}]",
+  "rationale": "Fund $160 to ad_82 in Atlanta. ad_82 has the best cost per outcome ($4.17) with substitution rate 7.55% against the <= 10% limit."
+ }
+}

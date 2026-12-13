@@ -1,0 +1,66 @@
+{
+ "case_id": "case_586",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": 1,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope_id": "scope_638",
+    "price_usd": 139.0
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_638",
+    "price_usd": 73.0
+   }
+  ],
+  "booking_rule": "max_projected_outcomes",
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: indivisible bookings from signed limit text"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_76@scope_638",
+  "ad_75@scope_638"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_728",
+  "ad-limit_729",
+  "ad-limit_730",
+  "case_586",
+  "delivery_1287",
+  "delivery_1288",
+  "outcome-report_2705",
+  "outcome-report_2707",
+  "outcome-report_2708",
+  "scope_638",
+  "scope_639",
+  "secondary-report_1356",
+  "secondary-report_1357"
+ ],
+ "final_row": {
+  "case_id": "case_586",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"allocation_usd\":139}]",
+  "unallocated_budget_usd": "16",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"spend_usd\":454.8,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":96,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.66,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":139.0,\"projected_outcomes\":29,\"projected_net_value\":null,\"projected_cost_per_outcome\":4.79,\"status\":\"projected\"}]},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_638\"},\"spend_usd\":454.8,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":120,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"value\":15.31,\"status\":\"confirmed\",\"limit\":18.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":73.0,\"projected_outcomes\":19,\"projected_net_value\":null,\"projected_cost_per_outcome\":3.84,\"status\":\"projected\"}]}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_586\",\"detail\":\"max confirmed outcomes on attended eligible kangoo e tech test drive; budget $155; cutoff Apr 24; dealer no show rate <= 18%\"},{\"source_id\":\"scope_638\",\"detail\":\"Eligible placement in Greater London (Small fleet buyers who opened a participating dealer page, instagram_stories); no scope cap.\"},{\"source_id\":\"outcome-report_2708\",\"detail\":\"Greater London ad_75 (delivery_1287): 96 qualifying outcomes, reported Oct 11.\"},{\"source_id\":\"secondary-report_1356\",\"detail\":\"Greater London ad_75 (delivery_1287): dealer no show rate 65 of 415 over 3 days.\"},{\"source_id\":\"outcome-report_2707\",\"detail\":\"Greater London ad_76 (delivery_1288): 120 qualifying outcomes, reported Oct 7.\"},{\"source_id\":\"secondary-report_1357\",\"detail\":\"Greater London ad_76 (delivery_1288): dealer no show rate 60 of 392 over 3 days.\"},{\"source_id\":\"ad-limit_728\",\"detail\":\"Limit in force for ad_75 in Greater London: cap $139.\"},{\"source_id\":\"delivery_1287\",\"detail\":\"ad_75 ran in Greater London on Oct 1 and spent $454.80.\"}]",
+  "rationale": "Fund $139 to ad_75 in Greater London. $16 stays unallocated. ad_75 has the best max confirmed outcomes (96) with dealer no show rate 15.66% against the <= 18% limit."
+ }
+}

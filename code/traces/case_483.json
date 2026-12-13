@@ -1,0 +1,54 @@
+{
+ "case_id": "case_483",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_67@scope_1312",
+  "ad_68@scope_1312"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_483",
+  "delivery_2279",
+  "delivery_2280",
+  "delivery_2282",
+  "outcome-report_4787",
+  "outcome-report_4789",
+  "outcome-report_4793",
+  "scope_1311",
+  "scope_1312",
+  "scope_1313",
+  "secondary-report_2302",
+  "secondary-report_2303"
+ ],
+ "final_row": {
+  "case_id": "case_483",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1312\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1312\"},\"spend_usd\":999.8,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.55,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":4.44,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1312\"},\"spend_usd\":999.8,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.14,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":6.38,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_483\",\"detail\":\"cost per outcome on fulfilled featured multipack order; budget $145; cutoff Dec 20; stock related cancellation rate <= 8%\"},{\"source_id\":\"scope_1312\",\"detail\":\"Eligible placement in Greater London (Hosts checking multipack stock at participating retailers, facebook_feed); spend cap $145.\"},{\"source_id\":\"outcome-report_4787\",\"detail\":\"Greater London ad_67 (delivery_2279): 180 qualifying outcomes, reported Dec 14.\"},{\"source_id\":\"secondary-report_2302\",\"detail\":\"Greater London ad_67 (delivery_2279): stock related cancellation rate 20 of 450 over 3 days.\"},{\"source_id\":\"outcome-report_4789\",\"detail\":\"Greater London ad_68 (delivery_2280): 140 qualifying outcomes, reported Dec 14.\"},{\"source_id\":\"secondary-report_2303\",\"detail\":\"Greater London ad_68 (delivery_2280): stock related cancellation rate 30 of 470 over 3 days.\"},{\"source_id\":\"delivery_2279\",\"detail\":\"ad_67 ran in Greater London on Dec 9 and spent $999.80.\"},{\"source_id\":\"delivery_2282\",\"detail\":\"Named in the request: ad_67 in scope_1311 (eligible=0) on Nov 18, $944.20 spent; not a usable benchmark: scope scope_1311 is not eligible for this booking; it does not report the qualifying event (outbound_click); measurement definition: Paid ou\"}]",
+  "rationale": "Fund $145 to ad_67 in Greater London. ad_67 has the best cost per outcome ($5.55) with stock related cancellation rate 4.44% against the <= 8% limit."
+ }
+}

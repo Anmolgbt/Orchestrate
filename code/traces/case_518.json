@@ -1,0 +1,68 @@
+{
+ "case_id": "case_518",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": 1,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {
+   "ad_127": 8.15,
+   "ad_128": 6.1
+  },
+  "shared_caps": [],
+  "booking_options": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope_id": "scope_594",
+    "price_usd": 160.0
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope_id": "scope_594",
+    "price_usd": 160.0
+   }
+  ],
+  "booking_rule": "max_projected_net_value",
+  "require_positive_net": true,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: indivisible bookings from signed limit text"
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_127@scope_594",
+  "ad_128@scope_594"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_764",
+  "ad-limit_766",
+  "case_518",
+  "delivery_1218",
+  "delivery_1219",
+  "outcome-report_2548",
+  "outcome-report_2550",
+  "outcome-report_2551",
+  "scope_594",
+  "scope_595",
+  "secondary-report_1287",
+  "secondary-report_1288"
+ ],
+ "final_row": {
+  "case_id": "case_518",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":630.14,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":308.56,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.69,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":160.0,\"projected_outcomes\":31,\"projected_net_value\":70.95,\"projected_cost_per_outcome\":5.16,\"status\":\"projected\"}]},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":630.14,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":201.46,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":7.46,\"status\":\"confirmed\",\"limit\":10.0,\"operator\":\"<=\",\"meets_limit\":true},\"projections\":[{\"booking_usd\":160.0,\"projected_outcomes\":39,\"projected_net_value\":50.6,\"projected_cost_per_outcome\":4.1,\"status\":\"projected\"}]}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_518\",\"detail\":\"net value on retained order with featured creme bar; budget $160; cutoff May 7; featured bar substitution rate <= 10%\"},{\"source_id\":\"scope_594\",\"detail\":\"Eligible placement in Northeast (Shoppers browsing both featured Creme Bar flavors, youtube_in_feed); spend cap $160.\"},{\"source_id\":\"outcome-report_2551\",\"detail\":\"Northeast ad_127 (delivery_1218): 126 qualifying outcomes, reported May 6.\"},{\"source_id\":\"secondary-report_1287\",\"detail\":\"Northeast ad_127 (delivery_1218): featured bar substitution rate 44 of 572 over 3 days.\"},{\"source_id\":\"outcome-report_2550\",\"detail\":\"Northeast ad_128 (delivery_1219): 154 qualifying outcomes, reported May 1.\"},{\"source_id\":\"secondary-report_1288\",\"detail\":\"Northeast ad_128 (delivery_1219): featured bar substitution rate 35 of 469 over 3 days.\"},{\"source_id\":\"ad-limit_764\",\"detail\":\"Limit in force for ad_127 in Northeast: cap $160.\"},{\"source_id\":\"delivery_1218\",\"detail\":\"ad_127 ran in Northeast on Apr 26 and spent $630.14.\"}]",
+  "rationale": "Fund $160 to ad_127 in Northeast. ad_127 has the best net value ($308.56) with featured bar substitution rate 7.69% against the <= 10% limit."
+ }
+}

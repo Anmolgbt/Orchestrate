@@ -1,0 +1,59 @@
+{
+ "case_id": "case_404",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {
+  "ad_70@scope_1427": "secondary 13.04% fails <= 8.0%"
+ },
+ "ranked": [
+  "ad_67@scope_1427",
+  "ad_68@scope_1428"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_577",
+  "ad-limit_578",
+  "ad-limit_579",
+  "case_404",
+  "delivery_2433",
+  "delivery_2434",
+  "delivery_2435",
+  "outcome-report_5102",
+  "outcome-report_5104",
+  "outcome-report_5106",
+  "scope_1427",
+  "scope_1428",
+  "secondary-report_2444",
+  "secondary-report_2445",
+  "secondary-report_2446"
+ ],
+ "final_row": {
+  "case_id": "case_404",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1427\"},\"allocation_usd\":87},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1428\"},\"allocation_usd\":58}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1427\"},\"spend_usd\":1137.92,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.77,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":5.33,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_70\",\"scope\":{\"scope_id\":\"scope_1427\"},\"spend_usd\":1137.92,\"qualifying_outcomes\":232,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.9,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":13.04,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":false}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1428\"},\"spend_usd\":1137.92,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.16,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"value\":4.88,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"current ad_67\",\"ad_67 with the proposed edit\"],\"varied\":[\"should retailer availability appear before the festive montage\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"decision_rule\":\"Switch if cost per qualifying outcome falls and stock related cancellation rate stays at or below 8% once both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_404\",\"detail\":\"cost per outcome on fulfilled featured multipack order; budget $145; cutoff Dec 16; stock related cancellation rate <= 8%\"},{\"source_id\":\"scope_1427\",\"detail\":\"Eligible placement in Greater London (Grocery shoppers who opened the retailer finder for a festive pack, instagram_feed); spend cap $145.\"},{\"source_id\":\"scope_1428\",\"detail\":\"Eligible placement in West Midlands (Grocery shoppers who opened the retailer finder for a festive pack, instagram_feed); spend cap $145.\"},{\"source_id\":\"outcome-report_5102\",\"detail\":\"Greater London ad_67 (delivery_2433): 168 qualifying outcomes, reported Dec 10.\"},{\"source_id\":\"secondary-report_2444\",\"detail\":\"Greater London ad_67 (delivery_2433): stock related cancellation rate 32 of 600 over 3 days.\"},{\"source_id\":\"outcome-report_5106\",\"detail\":\"Greater London ad_70 (delivery_2435): 232 qualifying outcomes, reported Dec 10.\"},{\"source_id\":\"secondary-report_2446\",\"detail\":\"Greater London ad_70 (delivery_2435): stock related cancellation rate 120 of 920 over 3 days.\"},{\"source_id\":\"outcome-report_5104\",\"detail\":\"West Midlands ad_68 (delivery_2434): 112 qualifying outcomes, reported Dec 10.\"},{\"source_id\":\"secondary-report_2445\",\"detail\":\"West Midlands ad_68 (delivery_2434): stock related cancellation rate 32 of 656 over 3 days.\"},{\"source_id\":\"ad-limit_578\",\"detail\":\"Limit in force for ad_67 in Greater London: cap $87.\"},{\"source_id\":\"delivery_2433\",\"detail\":\"ad_67 ran in Greater London on Dec 5 and spent $1,137.92.\"},{\"source_id\":\"ad-limit_579\",\"detail\":\"Limit in force for ad_68 in West Midlands: cap $83.\"},{\"source_id\":\"delivery_2434\",\"detail\":\"ad_68 ran in West Midlands on Dec 5 and spent $1,137.92.\"}]",
+  "rationale": "Fund $87 to ad_67 in Greater London and $58 to ad_68 in West Midlands. ad_67 has the best cost per outcome ($6.77) with stock related cancellation rate 5.33% against the <= 8% limit. Not funded: ad_70 in Greater London (secondary 13.04% fails <= 8.0%)."
+ }
+}

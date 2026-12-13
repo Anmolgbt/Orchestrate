@@ -1,0 +1,52 @@
+{
+ "case_id": "case_487",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": 9,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: minimum confirmed outcomes"
+ },
+ "excluded": {
+  "ad_01@scope_576": "primary pending"
+ },
+ "ranked": [
+  "ad_05@scope_576"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_114",
+  "case_487",
+  "delivery_1190",
+  "delivery_1191",
+  "outcome-report_2490",
+  "outcome-report_2491",
+  "scope_576",
+  "secondary-report_1259",
+  "secondary-report_1260"
+ ],
+ "final_row": {
+  "case_id": "case_487",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_576\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": "60",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_576\"},\"spend_usd\":89.35,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.52,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_576\"},\"spend_usd\":89.35,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.12,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":9.88,\"status\":\"confirmed\",\"limit\":12.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_487\",\"detail\":\"cost per outcome on confirmed eligible kit request; budget $120; cutoff Jan 27; kit eligibility rejection rate <= 12%\"},{\"source_id\":\"scope_576\",\"detail\":\"Eligible placement in New York City (Dresser owners who opened the model checker, facebook_feed); no scope cap.\"},{\"source_id\":\"outcome-report_2491\",\"detail\":\"New York City ad_01 (delivery_1190): outcome count pending (settles 2026-01-31), reported Jan 24.\"},{\"source_id\":\"secondary-report_1259\",\"detail\":\"New York City ad_01 (delivery_1190): kit eligibility rejection rate 10 of 105 over 3 days.\"},{\"source_id\":\"outcome-report_2490\",\"detail\":\"New York City ad_05 (delivery_1191): 11 qualifying outcomes, reported Jan 19.\"},{\"source_id\":\"secondary-report_1260\",\"detail\":\"New York City ad_05 (delivery_1191): kit eligibility rejection rate 8 of 81 over 3 days.\"},{\"source_id\":\"ad-limit_114\",\"detail\":\"Limit in force for ad_05 in New York City: cap $60.\"},{\"source_id\":\"delivery_1191\",\"detail\":\"ad_05 ran in New York City on Jan 16 and spent $89.35.\"}]",
+  "rationale": "Fund $60 to ad_05 in New York City. $60 stays unallocated. ad_05 has the best cost per outcome ($8.12) with kit eligibility rejection rate 9.88% against the <= 12% limit. 2 more bad event(s) in ad_05's cohort of 81 would break the limit."
+ }
+}

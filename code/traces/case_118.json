@@ -1,0 +1,52 @@
+{
+ "case_id": "case_118",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": 8,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": "rules: minimum confirmed outcomes"
+ },
+ "excluded": {
+  "ad_37@scope_376": "primary pending"
+ },
+ "ranked": [
+  "ad_38@scope_376"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "ad-limit_81",
+  "case_118",
+  "delivery_885",
+  "delivery_886",
+  "outcome-report_1792",
+  "outcome-report_1793",
+  "scope_376",
+  "secondary-report_954",
+  "secondary-report_955"
+ ],
+ "final_row": {
+  "case_id": "case_118",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_376\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": "78",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_376\"},\"spend_usd\":103.95,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null,\"status\":\"pending\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":6.19,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_376\"},\"spend_usd\":103.95,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.39,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"value\":5.49,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_118\",\"detail\":\"cost per outcome on first completed eligible trade in estimate; budget $155; cutoff Nov 4; invalid estimate rate <= 8%\"},{\"source_id\":\"scope_376\",\"detail\":\"Eligible placement in California (iPhone shoppers who opened a trade-in quote, google_display); no scope cap.\"},{\"source_id\":\"outcome-report_1793\",\"detail\":\"California ad_37 (delivery_885): outcome count pending (settles 2026-11-09), reported Nov 1.\"},{\"source_id\":\"secondary-report_954\",\"detail\":\"California ad_37 (delivery_885): invalid estimate rate 6 of 97 over 3 days.\"},{\"source_id\":\"outcome-report_1792\",\"detail\":\"California ad_38 (delivery_886): 10 qualifying outcomes, reported Oct 27.\"},{\"source_id\":\"secondary-report_955\",\"detail\":\"California ad_38 (delivery_886): invalid estimate rate 5 of 91 over 3 days.\"},{\"source_id\":\"ad-limit_81\",\"detail\":\"Limit in force for ad_38 in California: cap $77.\"},{\"source_id\":\"delivery_886\",\"detail\":\"ad_38 ran in California on Oct 24 and spent $103.95.\"}]",
+  "rationale": "Fund $77 to ad_38 in California. $78 stays unallocated. ad_38 has the best cost per outcome ($10.39) with invalid estimate rate 5.49% against the <= 8% limit. 3 more bad event(s) in ad_38's cohort of 91 would break the limit."
+ }
+}

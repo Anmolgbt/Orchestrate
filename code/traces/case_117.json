@@ -1,0 +1,60 @@
+{
+ "case_id": "case_117",
+ "mode": "solver",
+ "intent": {
+  "excluded_scopes": [],
+  "excluded_ads": [],
+  "only_scopes": [],
+  "only_ads": [],
+  "max_allocations": null,
+  "min_outcomes": null,
+  "reserve_usd": 0.0,
+  "outcome_value_by_ad": {},
+  "shared_caps": [],
+  "booking_options": [],
+  "booking_rule": null,
+  "require_positive_net": false,
+  "packages": [],
+  "package_conflicts": [],
+  "package_limits": {},
+  "creative_requirements": [],
+  "verify_creatives": false,
+  "notes": ""
+ },
+ "excluded": {},
+ "ranked": [
+  "ad_23@scope_707",
+  "ad_21@scope_706",
+  "ad_23@scope_706",
+  "ad_21@scope_707"
+ ],
+ "validator": [],
+ "retrieved_ids": [
+  "case_117",
+  "delivery_1393",
+  "delivery_1394",
+  "delivery_1395",
+  "delivery_1396",
+  "outcome-report_2934",
+  "outcome-report_2936",
+  "outcome-report_2938",
+  "outcome-report_2940",
+  "scope_706",
+  "scope_707",
+  "scope_708",
+  "secondary-report_1462",
+  "secondary-report_1463",
+  "secondary-report_1464",
+  "secondary-report_1465"
+ ],
+ "final_row": {
+  "case_id": "case_117",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_706\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_706\"},\"spend_usd\":627.75,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.1,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":4.92,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_706\"},\"spend_usd\":627.75,\"qualifying_outcomes\":81,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.75,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":3.45,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_707\"},\"spend_usd\":627.75,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.72,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":5.62,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_707\"},\"spend_usd\":627.75,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.32,\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"value\":3.51,\"status\":\"confirmed\",\"limit\":8.0,\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_117\",\"detail\":\"cost per outcome on confirmed eligible gift claim; budget $135; cutoff Dec 12; rejected eligible area claim rate <= 8%\"},{\"source_id\":\"scope_706\",\"detail\":\"Eligible placement in Greater London (Gift shoppers who opened the Secret Santa poster map, facebook_feed); spend cap $135.\"},{\"source_id\":\"scope_707\",\"detail\":\"Eligible placement in Greater London (Gift shoppers who opened the Secret Santa poster map, facebook_feed); spend cap $0.\"},{\"source_id\":\"outcome-report_2934\",\"detail\":\"Greater London ad_21 (delivery_1393): 153 qualifying outcomes, reported Nov 25.\"},{\"source_id\":\"secondary-report_1462\",\"detail\":\"Greater London ad_21 (delivery_1393): rejected eligible area claim rate 24 of 488 over 3 days.\"},{\"source_id\":\"outcome-report_2936\",\"detail\":\"Greater London ad_23 (delivery_1394): 81 qualifying outcomes, reported Nov 25.\"},{\"source_id\":\"secondary-report_1463\",\"detail\":\"Greater London ad_23 (delivery_1394): rejected eligible area claim rate 9 of 261 over 3 days.\"},{\"source_id\":\"outcome-report_2938\",\"detail\":\"Greater London ad_21 (delivery_1395): 72 qualifying outcomes, reported Nov 25.\"},{\"source_id\":\"secondary-report_1464\",\"detail\":\"Greater London ad_21 (delivery_1395): rejected eligible area claim rate 30 of 534 over 3 days.\"},{\"source_id\":\"outcome-report_2940\",\"detail\":\"Greater London ad_23 (delivery_1396): 189 qualifying outcomes, reported Nov 25.\"},{\"source_id\":\"secondary-report_1465\",\"detail\":\"Greater London ad_23 (delivery_1396): rejected eligible area claim rate 18 of 513 over 3 days.\"},{\"source_id\":\"delivery_1393\",\"detail\":\"ad_21 ran in Greater London on Nov 22 and spent $627.75.\"}]",
+  "rationale": "Fund $135 to ad_21 in Greater London. ad_21 has the best cost per outcome ($4.10) with rejected eligible area claim rate 4.92% against the <= 8% limit."
+ }
+}
